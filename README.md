@@ -1,4 +1,4 @@
-<h1 align="center">AlphaScope (AAAI 2027)</h1>
+<h1 align="center">AlphaScope (AAAI&nbsp;2027)</h1>
 
 <h3 align="center">Evaluating Transparency in Text-to-RGBA Video Generation</h3>
 
