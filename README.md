@@ -1,9 +1,6 @@
-<h1 align="center">AlphaScope</h1>
+<h1 align="center">AlphaScope (AAAI 2027)</h1>
 
-<p align="center">
-  <strong>Evaluating Transparency in Text-to-RGBA Video Generation</strong><br>
-  AAAI 2027
-</p>
+<h3 align="center">Evaluating Transparency in Text-to-RGBA Video Generation</h3>
 
 <p align="center">
   Yufei Han<sup>1</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2</sup><br>
