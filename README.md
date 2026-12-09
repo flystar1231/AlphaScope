@@ -43,9 +43,9 @@ To inspect the underlying clips, download the **450-video main dataset** (1.84 G
 
 ## Main results
 
-Each row compares the three models on the same prompts. Counts in parentheses give the number with valid scores for all three models out of those assigned to that metric. Higher scores are better within each row.
+Each row compares LayerFlow (LF), TransPixeler (TP) and Wan-Alpha (WA) on the same prompts. Counts in parentheses give the number with valid scores for all three models out of those assigned to that metric. Higher scores are better within each row.
 
-| Alpha metric | Layer<wbr>Flow | Trans<wbr>Pixeler | Wan-Alpha |
+| Alpha metric | LF | TP | WA |
 | :--- | ---: | ---: | ---: |
 | ATC-I · interior stability (60/60) | 0.4703 | 0.9315 | **0.9767** |
 | ATC-B · boundary stability (59/60) | 0.5314 | 0.7665 | **0.9746** |
