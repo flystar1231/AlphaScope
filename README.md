@@ -18,14 +18,9 @@
   <a href="#citation"><strong>Cite</strong></a>
 </p>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="docs/assets/crystal-butterfly-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/crystal-butterfly.png">
-  <source media="(max-width: 600px)" srcset="docs/assets/crystal-butterfly-mobile.gif">
-  <img src="docs/assets/crystal-butterfly.gif" width="1140" alt="Three models generate a crystal butterfly fading into view. Checkerboard composites are paired with grayscale alpha mattes. Fade-in scores are 0.000 for LayerFlow, 0.000 for TransPixeler and 0.522 for Wan-Alpha.">
-</picture>
+[![AlphaScope overview. Five transparency challenges lead to annotated prompts and generated RGBA videos. The annotations determine which alpha metrics apply. Five additional metrics evaluate the composited video.](docs/assets/alphascope-overview.png)](docs/assets/alphascope-overview.pdf)
 
-*One prompt, three generators.* Each butterfly is composited over the same checkerboard. In the matte, black is transparent and white is opaque. DASC scores how closely the clip follows the requested fade-in. [View a still frame](docs/assets/crystal-butterfly.png).
+*Figure 1. AlphaScope overview.* The colored dots show which of the five prompt categories contribute to each alpha metric. [Open the full-size figure (PDF)](docs/assets/alphascope-overview.pdf).
 
 AlphaScope tests how well a generated video’s transparency holds up when the foreground moves, its edges meet a new background, or the prompt asks for opacity to change. The benchmark pairs **150 prompts** with **five alpha-specific metrics** and **five rendered-video metrics**. The prompts cover opaque objects, fine edges, transparent materials, volumetric effects and dynamic alpha events. Each prompt is scored on the properties it asks for.
 

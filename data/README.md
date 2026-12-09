@@ -11,7 +11,7 @@ The paper’s main experiment uses 150 prompts, 30 per transparency challenge. L
 | [Historical seed records](historical_seeds.csv) | Per-sample evidence, including unknown seeds and inferred process-level seeds |
 | [Per-video scores](../results/evaluations/metric_spec_1_23_0/evaluator_0_24_0/comparisons/native_model_formal_v1_23_20260726/per_video_long.csv) | Metric, model, prompt ID, evaluation status and measured value |
 
-Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics. For example, the home-page comparison uses prompt `rgba_full_0152`. Its composites show the full frames on a neutral checkerboard. Its mattes show the stored alpha channel.
+Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics. For prompt `rgba_full_0152`, the three-model comparison shows each full frame on a neutral checkerboard alongside its stored alpha channel. [View the comparison](../results/README.md#a-crystal-butterfly-fading-into-view).
 
 ```text
 alphascope-main150/

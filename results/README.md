@@ -12,6 +12,17 @@ Each metric is computed on the common set of prompts with usable outputs from al
 
 The [alpha metric definitions](../eval/docs/alphavbench_metrics_v1_23_definition.md) explain what a high score means for each property. The [formal protocol](../eval/docs/alphavbench_formal_protocol_v1_23.md) describes prompt routing and aggregation.
 
+### A crystal butterfly fading into view
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="../docs/assets/crystal-butterfly-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../docs/assets/crystal-butterfly.png">
+  <source media="(max-width: 600px)" srcset="../docs/assets/crystal-butterfly-mobile.gif">
+  <img src="../docs/assets/crystal-butterfly.gif" width="1140" alt="Three models generate a crystal butterfly fading into view. Checkerboard composites are paired with grayscale alpha mattes. Fade-in scores are 0.000 for LayerFlow, 0.000 for TransPixeler and 0.522 for Wan-Alpha.">
+</picture>
+
+Each model received prompt `rgba_full_0152`. The checkerboard shows the composite. In the alpha matte, black is transparent and white is opaque. DASC scores how closely the clip follows the requested fade-in. [View a still frame](../docs/assets/crystal-butterfly.png).
+
 ## Human agreement
 
 Each of the ten metrics was tested on 30 prompts, with three model pairs per prompt. Three raters voted on each pair. A majority for either model gives a directional preference. **Coverage** is the fraction of human-decisive tasks on which the metric also chooses a direction. **Agreement** is the fraction of those covered decisions that match the majority.
