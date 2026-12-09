@@ -40,4 +40,4 @@ python model/tools/normalize_rgba_run.py --source-dir work/native/TransPixeler_1
   --target-fps 8 --target-width 720 --target-height 480
 ```
 
-Run the evaluator on `work/normalized/TransPixeler_1234` as in the [project README](../README.md). When scoring the 300-prompt catalog, use `--config metric/config/pooled300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. The historical main table can be rescored directly using the archived, normalized inputs in the release.
+Run the evaluator on `work/normalized/TransPixeler_1234` as in the [evaluation guide](../docs/reproduce.md#evaluate-your-own-model). When scoring the 300-prompt catalog, use `--config metric/config/pooled300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. The historical main table can be rescored directly using the archived, normalized inputs in the release.
