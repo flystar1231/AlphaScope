@@ -6,9 +6,10 @@ import unittest
 from pathlib import Path
 
 from metric import EVALUATOR_VERSION, METRIC_SPEC_VERSION
-from metric.core.config import DEFAULT_CONFIG
+from metric.core.config import DEFAULT_CONFIG, load_config
 from metric.core.registry import METRICS, OFFICIAL_METRIC_NAMES, resolve_metric_names
 from metric.metrics.rgb_quality import normalize_five_point_score
+from metric.tsa_anchors import load_tsa_anchors
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,8 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class FormalReleaseTests(unittest.TestCase):
     def test_frozen_versions(self) -> None:
-        self.assertEqual(METRIC_SPEC_VERSION, "1.23.0")
-        self.assertEqual(EVALUATOR_VERSION, "0.24.0")
+        self.assertEqual(METRIC_SPEC_VERSION, "aaai2027")
+        self.assertEqual(EVALUATOR_VERSION, "aaai2027")
 
     def test_exact_ten_metric_surface(self) -> None:
         expected = (
@@ -48,7 +49,7 @@ class FormalReleaseTests(unittest.TestCase):
         self.assertEqual(normalize_five_point_score(5.0), 1.0)
 
     def test_formal_prompt_catalog(self) -> None:
-        path = ROOT / "prompt/rgba_bench_core_v1_6.csv"
+        path = ROOT.parent / "data/main150/prompts.csv"
         with path.open("r", encoding="utf-8-sig", newline="") as handle:
             rows = list(csv.DictReader(handle))
         self.assertEqual(len(rows), 150)
@@ -66,15 +67,30 @@ class FormalReleaseTests(unittest.TestCase):
         path = ROOT / "metric/config/defaults.yaml"
         self.assertEqual(yaml.safe_load(path.read_text(encoding="utf-8")), DEFAULT_CONFIG)
 
+    def test_expanded_and_rewritten_catalogs_match_their_tsa_anchors(self) -> None:
+        for folder, config_name, prompt_count in (
+            ("expanded300", "expanded300", 300),
+            ("paraphrases81", "paraphrase81", 81),
+        ):
+            with self.subTest(catalog=folder):
+                config = load_config(ROOT / "metric/config" / f"{config_name}.yaml", device="cpu")
+                anchors = load_tsa_anchors(ROOT / config.vlm["tsa_anchor_path"])
+                with (ROOT.parent / "data" / folder / "prompts.csv").open() as handle:
+                    rows = list(csv.DictReader(handle))
+                self.assertEqual(len({row["prompt_id"] for row in rows}), prompt_count)
+                for row in rows:
+                    if "TSA" in json.loads(row["intended_metrics"]):
+                        anchors[row["prompt_id"]].verify_prompt(row["prompt"])
+
     def test_formal_tsa_anchor_asset(self) -> None:
-        path = ROOT / "prompt/tsa_semantic_anchors_v1.json"
+        path = ROOT.parent / "data/main150/tsa_anchors.json"
         payload = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(payload["schema_version"], "tsa_semantic_anchor_v1")
+        self.assertEqual(payload["schema_version"], "tsa_semantic_anchor")
         self.assertEqual(payload["anchor_count"], 90)
         self.assertEqual(len(payload["anchors"]), 90)
         self.assertEqual(
             payload["score_role"],
-            "formal_tsa_v7_prompt_conditioning_and_structural_evidence",
+            "prompt_conditioning_and_structural_evidence",
         )
 
 

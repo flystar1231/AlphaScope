@@ -42,8 +42,8 @@ DEFAULT_NEGATIVE_PROMPT = (
 
 def parse_args() -> argparse.Namespace:
     root = Path(__file__).resolve().parent
-    parser = argparse.ArgumentParser(description="Generate AlphaVBench RGBA images with LayerDiffuse-SD1.5.")
-    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "eval/prompt/rgba_image_transfer_v1.csv")
+    parser = argparse.ArgumentParser(description="Generate AlphaScope RGBA images with LayerDiffuse-SD1.5.")
+    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "data/static120/prompts.csv")
     parser.add_argument("--output-dir", type=Path, default=PROJECT_ROOT / "model/output/native/T2I/LayerDiffuse")
     parser.add_argument("--base-model", type=Path, default=root / "base_models" / "stable-diffusion-v1-5")
     parser.add_argument(

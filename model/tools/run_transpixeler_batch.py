@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate an AlphaVBench prompt shard with one persistent TransPixeler pipeline."""
+"""Generate an AlphaScope prompt shard with one persistent TransPixeler pipeline."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT / "tools") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "tools"))
 
-from alphavbench_output import cleanup_tmp_outputs, output_complete, output_paths, write_standard_rgba_output
+from rgba_output import cleanup_tmp_outputs, output_complete, output_paths, write_standard_rgba_output
 
 
 JSON_COLUMNS = {"target_objects", "object_alpha_binding", "intended_metrics"}

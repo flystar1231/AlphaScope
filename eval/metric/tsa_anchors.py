@@ -1,4 +1,4 @@
-"""Frozen prompt-level semantic anchors for the formal TSA-v7 evaluator."""
+"""Frozen prompt-level semantic anchors for the formal TSA evaluator."""
 
 from __future__ import annotations
 
@@ -9,9 +9,9 @@ from pathlib import Path
 from typing import Any
 
 
-ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_ANCHOR_PATH = ROOT / "prompt/tsa_semantic_anchors_v1.json"
-ANCHOR_SCHEMA_VERSION = "tsa_semantic_anchor_v1"
+EVAL_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_ANCHOR_PATH = EVAL_ROOT.parent / "data/main150/tsa_anchors.json"
+ANCHOR_SCHEMA_VERSION = "tsa_semantic_anchor"
 ALLOWED_CONTRACTS = frozenset(
     {"transmissive_material", "diffuse_medium", "emissive_effect"}
 )

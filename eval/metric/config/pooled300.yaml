@@ -1,2 +1,1 @@
-vlm:
-  tsa_anchor_path: "../data/expanded/tsa_semantic_anchors_combined300.json"
+expanded300.yaml

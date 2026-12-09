@@ -1,4 +1,4 @@
-"""Shared dataclasses for AlphaVBench evaluation."""
+"""Shared dataclasses for AlphaScope evaluation."""
 
 from __future__ import annotations
 

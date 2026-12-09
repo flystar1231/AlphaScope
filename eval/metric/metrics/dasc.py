@@ -570,9 +570,9 @@ def compute_dasc(
             direction=HIGHER,
             details={
                 "dynamic_alpha_type": dynamic_type,
-                "definition": "structured_event_mechanism_and_partial_cycle_v6",
+                "definition": "structured_event_mechanism_and_partial_cycle",
                 "routed_signal_model": signal_model,
-                "formal_score_signal": "alpha_v6_structured_events",
+                "formal_score_signal": "alpha_structured_events",
                 "signal_model_diagnostic_only": True,
                 "optical_depth_clip": optical_depth_clip,
                 "gamma": gamma,

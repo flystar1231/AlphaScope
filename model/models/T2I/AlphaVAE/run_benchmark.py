@@ -29,8 +29,8 @@ from common.benchmark_io import (  # noqa: E402
 
 def parse_args() -> argparse.Namespace:
     root = Path(__file__).resolve().parent
-    parser = argparse.ArgumentParser(description="Generate AlphaVBench RGBA images with AlphaVAE-T2I.")
-    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "eval/prompt/rgba_image_transfer_v1.csv")
+    parser = argparse.ArgumentParser(description="Generate AlphaScope RGBA images with AlphaVAE-T2I.")
+    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "data/static120/prompts.csv")
     parser.add_argument("--output-dir", type=Path, default=PROJECT_ROOT / "model/output/native/T2I/AlphaVAE")
     parser.add_argument("--base-model", type=Path, default=T2I_ROOT / "shared" / "FLUX.1-dev")
     parser.add_argument("--vae-model", type=Path, default=root / "weights" / "finetune_VAE")

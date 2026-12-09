@@ -32,18 +32,10 @@ from metric.core.types import BenchmarkSample
 from metric.metrics.alpha_lowlevel import compute_bhi
 
 
-PROMPTS = ROOT / "prompt/rgba_image_transfer_v1.csv"
-AUDIT_ID = "bhi_static_image_transfer_v1_23_20260726"
-BHI_DEFINITION = "raw_rgba_local_composite_halo_v2"
-OUTPUT_DIR = (
-    ROOT
-    / (
-        "evaluations/"
-        f"metric_spec_{METRIC_SPEC_VERSION.replace('.', '_')}/"
-        f"evaluator_{EVALUATOR_VERSION.replace('.', '_')}/audits"
-    )
-    / AUDIT_ID
-)
+PROMPTS = ROOT.parent / "data/static120/prompts.csv"
+AUDIT_ID = "bhi"
+BHI_DEFINITION = "raw_rgba_local_composite_halo"
+OUTPUT_DIR = ROOT.parent / "results/static120" / AUDIT_ID
 MODELS = {
     "LayerDiffuse": ROOT / "media/image/LayerDiffuse",
     "AlphaVAE": ROOT / "media/image/AlphaVAE",
@@ -122,7 +114,7 @@ def _config_for_image(width: int, height: int):
 def evaluate_images() -> list[dict[str, Any]]:
     prompts = _read_prompts()
     rows: list[dict[str, Any]] = []
-    with tempfile.TemporaryDirectory(prefix="alphavbench_bhi_static_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="alphascope_bhi_") as tmp:
         temp_root = Path(tmp)
         for model, model_root in MODELS.items():
             for prompt in prompts:
@@ -398,7 +390,7 @@ button{{margin:4px;padding:7px 12px}}
 
 def build_readme(summary: dict[str, Any]) -> str:
     lines = [
-        "# BHI static-image transfer under Metric Spec 1.23",
+        "# Boundary halo incidence on still images",
         "",
         f"Metric spec: `{METRIC_SPEC_VERSION}`. Evaluator: "
         f"`{EVALUATOR_VERSION}`. Definition: `{BHI_DEFINITION}`.",

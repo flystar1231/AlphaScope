@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize an AlphaVBench RGBA output run to a fixed video spec."""
+"""Normalize an AlphaScope RGBA output run to a fixed video spec."""
 
 from __future__ import annotations
 
@@ -167,7 +167,7 @@ def run_ffmpeg(command: list[str]) -> None:
 def write_rgb_mp4(path: Path, frames: np.ndarray, fps: int, ffmpeg: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = path.with_name(f".{path.stem}.{os.getpid()}.tmp{path.suffix}")
-    with tempfile.TemporaryDirectory(prefix="alphavbench_mp4_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="alphascope_mp4_") as tmp:
         tmp_dir = Path(tmp)
         write_png_sequence(frames, tmp_dir)
         run_ffmpeg(
@@ -263,7 +263,7 @@ def normalized_generation(
         "alpha_association": "straight_unassociated",
         "compositing_operator": "source_over",
         "compositing_space": "linear_sRGB",
-        "rendered_preview_version": "linear_source_over_v1",
+        "rendered_preview_version": "linear_source_over",
     }
     return updated
 

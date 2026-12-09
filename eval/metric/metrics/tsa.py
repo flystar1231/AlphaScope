@@ -1,4 +1,4 @@
-"""Formal Transparency Semantic Alignment (TSA-v7)."""
+"""Formal Transparency Semantic Alignment (TSA)."""
 # Technical Supplement D.3 defines the semantic contracts and frozen 13-feature scoring head.
 
 from __future__ import annotations
@@ -17,8 +17,8 @@ from metric.core.video_io import (
 )
 from metric.metrics.common import result_error
 from metric.metrics.tsa_specialized import tsa_anchor_structural_features
-from metric.models.tsa_v7 import TSA_V7_FORMAL_VERSION, tsa_v7_score
-from metric.tsa_anchors import DEFAULT_ANCHOR_PATH, load_tsa_anchors
+from metric.models.tsa_head import TSA_MODEL_ID, score_tsa
+from metric.tsa_anchors import DEFAULT_ANCHOR_PATH, EVAL_ROOT, load_tsa_anchors
 
 
 HIGHER = "higher_is_better"
@@ -192,7 +192,7 @@ def compute_tsa(
     config: EvalConfig,
     context=None,
 ) -> MetricResult:
-    """Compute the frozen, human-aligned TSA-v7 score."""
+    """Compute the frozen, human-aligned TSA score."""
 
     name = "TSA"
     try:
@@ -206,8 +206,8 @@ def compute_tsa(
             raise ValueError(
                 f"prompt has no supported transparency_semantic_contract: {contract!r}"
             )
-        configured_version = str(config.vlm.get("tsa_version", TSA_V7_FORMAL_VERSION))
-        if configured_version != TSA_V7_FORMAL_VERSION:
+        configured_version = str(config.vlm.get("tsa_version", TSA_MODEL_ID))
+        if configured_version != TSA_MODEL_ID:
             raise ValueError(f"unsupported formal TSA version: {configured_version!r}")
 
         policy = str(sample.prompt_metadata.get("tsa_frame_policy", "uniform")).strip()
@@ -231,7 +231,7 @@ def compute_tsa(
             Path(str(configured_path)) if configured_path else DEFAULT_ANCHOR_PATH
         )
         if not anchor_path.is_absolute():
-            anchor_path = DEFAULT_ANCHOR_PATH.parents[1] / anchor_path
+            anchor_path = EVAL_ROOT / anchor_path
         anchors = load_tsa_anchors(anchor_path)
         try:
             anchor = anchors[sample.prompt_id]
@@ -254,7 +254,7 @@ def compute_tsa(
             ),
         )
         details: dict[str, Any] = {
-            "tsa_version": TSA_V7_FORMAL_VERSION,
+            "tsa_version": TSA_MODEL_ID,
             "transparency_semantic_contract": contract,
             "tsa_frame_policy": policy,
             "sampled_indices": indices,
@@ -265,10 +265,10 @@ def compute_tsa(
             "scoring_role": "prompt_conditioned_transparency_realization",
             "vlm": {
                 "enabled": False,
-                "reason": "formal_tsa_v7_uses_deterministic_rgba_evidence",
+                "reason": "deterministic_rgba_evidence",
             },
         }
-        score, scoring = tsa_v7_score(details)
+        score, scoring = score_tsa(details)
         details["formal_scoring"] = scoring
         details["final_score"] = score
         details["construct_boundary"] = (

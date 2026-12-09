@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a model-comparison CSV from AlphaVBench evaluation summaries."""
+"""Build a model-comparison CSV from AlphaScope evaluation summaries."""
 
 from __future__ import annotations
 

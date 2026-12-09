@@ -1,4 +1,4 @@
-"""Configuration loading for the formal Metric Spec 1.23 evaluator."""
+"""Configuration and defaults for the AlphaScope evaluator."""
 
 from __future__ import annotations
 
@@ -70,13 +70,13 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "fragment": 0.15,
     },
     "vlm": {
-        "ta_judge_prompt_id": "ta_judge_v1",
-        "naturalness_judge_prompt_id": "naturalness_judge_v2",
-        "inspection_view_id": "black_white_split_v1",
-        "tsa_version": "tsa_v7_human_aligned_v1",
-        "tsa_anchor_path": "prompt/tsa_semantic_anchors_v1.json",
+        "ta_judge_prompt_id": "text_alignment_judge",
+        "naturalness_judge_prompt_id": "naturalness_plausibility_judge",
+        "inspection_view_id": "black_white_split",
+        "tsa_version": "human_aligned_tsa",
+        "tsa_anchor_path": "../data/main150/tsa_anchors.json",
         "tsa_anchor_sample_frames": 4,
-        "tsa_position_protocol": "deterministic_rgba_evidence_v1",
+        "tsa_position_protocol": "deterministic_rgba_evidence",
         "model_key": "qwen3_vl_8b",
         "dtype": "bfloat16",
         "input_mode": "timestamped_images",

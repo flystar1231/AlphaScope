@@ -10,8 +10,8 @@ from scipy.special import expit
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/tsa"
-VOTES = ROOT / "results/evaluations/metric_spec_1_23_0/evaluator_0_24_0/human_studies/ten_metric_human_alignment_20260726/per_task.csv"
-FROZEN = ROOT / "eval/eval_model_weights/tsa_v7_formal.json"
+VOTES = ROOT / "results/human/per_task.csv"
+FROZEN = ROOT / "eval/weights/tsa.json"
 
 def fit(pairs, l2):
     left = np.asarray([p[1] for p in pairs], dtype=np.float64)

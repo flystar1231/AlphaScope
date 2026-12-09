@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run original Wan-Alpha inference and save AlphaVBench-standard outputs."""
+"""Run original Wan-Alpha inference and save AlphaScope-standard outputs."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ CODE_ROOT = Path(__file__).resolve().parents[1]
 if str(CODE_ROOT / "tools") not in sys.path:
     sys.path.insert(0, str(CODE_ROOT / "tools"))
 
-from alphavbench_output import output_complete, write_standard_rgba_output
+from rgba_output import output_complete, write_standard_rgba_output
 
 
 JSON_COLUMNS = {"target_objects", "object_alpha_binding", "intended_metrics"}
@@ -303,7 +303,7 @@ def run(args: argparse.Namespace) -> None:
             )
 
         wan_t2v_module.shard_model = shard_model_with_cpu_offload
-        logging.info("AlphaVBench-local FSDP CPU parameter offload: %s", args.fsdp_cpu_offload)
+        logging.info("AlphaScope-local FSDP CPU parameter offload: %s", args.fsdp_cpu_offload)
 
     rank = int(os.getenv("RANK", 0))
     world_size = int(os.getenv("WORLD_SIZE", 1))

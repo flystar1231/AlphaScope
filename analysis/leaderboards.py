@@ -8,8 +8,7 @@ import statistics
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-FORMAL = ROOT / "results/evaluations/metric_spec_1_23_0/evaluator_0_24_0"
-MAIN = FORMAL / "comparisons/native_model_formal_v1_23_20260726"
+MAIN = ROOT / "results/main150"
 MODELS = ("LayerFlow", "TransPixeler", "Wan-Alpha")
 METRICS = ("ATC_interior", "ATC_boundary", "BHI", "TSA", "DASC", "TA", "Naturalness",
            "Aesthetic Quality", "Motion Smoothness", "Temporal Flickering")
@@ -42,7 +41,7 @@ def summarize(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cohort", choices=("paper150", "original150", "expand150", "pooled300", "paraphrase81"), default="paper150")
+    parser.add_argument("--cohort", choices=("paper150", "original150", "expand150", "expanded300", "pooled300", "paraphrase81"), default="paper150")
     parser.add_argument("--seed", type=int, choices=(1234, 2345, 3456))
     args = parser.parse_args()
     if args.cohort == "paper150":
@@ -53,8 +52,8 @@ def main():
         seed = args.seed or 1234
         if seed != 1234 and args.cohort != "original150":
             parser.error("This cohort was evaluated at seed 1234 only.")
-        cohorts = {"original150", "expand150"} if args.cohort == "pooled300" else {args.cohort}
-        rows = (r for r in read_rows(ROOT / "results/followup/per_item.csv")
+        cohorts = {"original150", "expand150"} if args.cohort in {"expanded300", "pooled300"} else {args.cohort}
+        rows = (r for r in read_rows(ROOT / "results/seeded_runs/per_item.csv")
                 if r["cohort"] in cohorts and int(r["seed_group"]) == seed)
     summary = list(summarize(rows))
     if not summary:

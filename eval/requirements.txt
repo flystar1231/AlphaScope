@@ -1,4 +1,4 @@
-# AlphaScope Metric Spec 1.23 / Evaluator 0.24 runtime.
+# AlphaScope evaluator dependencies.
 # Install the CUDA build of PyTorch appropriate for the target machine.
 
 torch>=2.4,<3

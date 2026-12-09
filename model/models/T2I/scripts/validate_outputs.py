@@ -18,9 +18,9 @@ from common.benchmark_io import output_paths, read_prompt_csv  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Validate one model's AlphaVBench RGBA outputs.")
+    parser = argparse.ArgumentParser(description="Validate one model's AlphaScope RGBA outputs.")
     parser.add_argument("model", choices=("LayerDiffuse", "AlphaVAE", "OmniAlpha"))
-    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "eval/prompt/rgba_image_transfer_v1.csv")
+    parser.add_argument("--csv", type=Path, default=PROJECT_ROOT / "data/static120/prompts.csv")
     parser.add_argument("--output-dir", type=Path, default=None)
     parser.add_argument("--report", type=Path, default=None)
     return parser.parse_args()

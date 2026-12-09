@@ -1,6 +1,6 @@
 # Static RGBA generators
 
-The adapters use the [120-prompt static transfer catalog](../../../eval/prompt/rgba_image_transfer_v1.csv). Run setup from the repository root. For AlphaVAE and OmniAlpha, check out their upstream source next to the corresponding adapter.
+The adapters use the [120-prompt static transfer catalog](../../../data/static120/prompts.csv). Run setup from the repository root. For AlphaVAE and OmniAlpha, check out their upstream source next to the corresponding adapter.
 
 ```sh
 git clone https://github.com/o0o0o00o0/AlphaVAE.git model/models/T2I/AlphaVAE/repo

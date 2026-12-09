@@ -1,9 +1,11 @@
-"""Versioned filesystem layout for evaluation artifacts."""
+"""Output directories for evaluator runs and comparisons."""
 
 from __future__ import annotations
 
 import re
 from pathlib import Path
+
+from metric import EVALUATOR_VERSION, METRIC_SPEC_VERSION
 
 
 def _version_slug(version: str) -> str:
@@ -24,6 +26,8 @@ def evaluator_dirname(evaluator_version: str) -> str:
 def version_root(base: Path, metric_spec_version: str, evaluator_version: str) -> Path:
     """Return the directory shared by runs and audits for one exact version pair."""
 
+    if (metric_spec_version, evaluator_version) == (METRIC_SPEC_VERSION, EVALUATOR_VERSION):
+        return base
     return (
         base
         / metric_spec_dirname(metric_spec_version)

@@ -1,2 +1,2 @@
-"""Shared utilities for AlphaVBench text-to-RGBA inference adapters."""
+"""Shared utilities for AlphaScope text-to-RGBA inference adapters."""
 

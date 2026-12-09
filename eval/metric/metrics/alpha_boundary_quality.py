@@ -492,7 +492,7 @@ def compute_bhi_local_composite(
         )
         value = quality if evaluable else None
         details = {
-            "definition": "raw_rgba_local_composite_halo_v2",
+            "definition": "raw_rgba_local_composite_halo",
             "asset_source": "lossless_rgba_frames_only",
             "raw_error": raw_error,
             "quality_score": quality,

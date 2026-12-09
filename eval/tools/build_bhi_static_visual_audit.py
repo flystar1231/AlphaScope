@@ -30,7 +30,7 @@ from tools.run_static_image_bhi_transfer import OUTPUT_DIR as AUDIT_DIR
 
 
 PER_IMAGE = AUDIT_DIR / "per_image.csv"
-PROMPTS = ROOT / "prompt/rgba_image_transfer_v1.csv"
+PROMPTS = ROOT.parent / "data/static120/prompts.csv"
 MODELS = {
     "LayerDiffuse": ROOT / "media/image/LayerDiffuse",
     "AlphaVAE": ROOT / "media/image/AlphaVAE",
@@ -264,7 +264,6 @@ def main() -> None:
         )
     rows = _read_csv(PER_IMAGE)
     selected = _select_prompts(rows)
-    prompt_catalog = {row["prompt_id"]: row for row in _read_csv(PROMPTS)}
     panel_rows: list[dict[str, Any]] = []
     for prompt in selected:
         prompt_id = prompt["prompt_id"]
@@ -297,9 +296,7 @@ def main() -> None:
         "prompt_count": len(selected),
         "panel_count": len(panel_rows),
         "prompt_ids": [row["prompt_id"] for row in selected],
-        "prompt_catalog_version": prompt_catalog[next(iter(prompt_catalog))].get(
-            "prompt_id", "image_v1_1"
-        ),
+        "prompt_catalog": str(PROMPTS.relative_to(ROOT.parent)),
     }
     (AUDIT_DIR / "natural_alignment_metadata.json").write_text(
         json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

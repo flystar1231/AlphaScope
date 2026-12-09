@@ -1,16 +1,5 @@
 #!/usr/bin/env python3
-"""Run the frozen TSA-v7 head as a static RGBA cross-format transfer.
-
-This audit is intentionally narrower than the formal video leaderboard:
-
-- it evaluates only the 60 static prompts whose transparency contracts are
-  shared with the formal video prompt catalog;
-- it reuses the frozen TSA-v7 weights without fitting on image-model outputs;
-- it reports a canonical 512 px protocol for cross-model comparability and a
-  native-resolution sensitivity result;
-- it does not claim that image outputs provide a second human validation of
-  TSA or validate any temporal metric.
-"""
+"""Evaluate still RGBA images with the pretrained TSA head and video semantic anchors."""
 
 from __future__ import annotations
 
@@ -34,25 +23,17 @@ from metric.core.config import load_config
 from metric import EVALUATOR_VERSION, METRIC_SPEC_VERSION
 from metric.metrics.tsa import tsa_analytic_observations
 from metric.metrics.tsa_specialized import tsa_anchor_structural_features
-from metric.models.tsa_v7 import (
-    TSA_V7_FORMAL_VERSION,
-    load_tsa_v7_model,
-    tsa_v7_feature_vector,
-    tsa_v7_score,
+from metric.models.tsa_head import (
+    TSA_MODEL_ID,
+    load_tsa_model,
+    tsa_feature_vector,
+    score_tsa,
 )
 from metric.tsa_anchors import load_tsa_anchors
 
-IMAGE_PROMPTS = ROOT / "prompt/rgba_image_transfer_v1.csv"
-VIDEO_PROMPTS = ROOT / "prompt/rgba_bench_core_v1_6.csv"
-OUTPUT_DIR = (
-    ROOT
-    / (
-        "evaluations/"
-        f"metric_spec_{METRIC_SPEC_VERSION.replace('.', '_')}/"
-        f"evaluator_{EVALUATOR_VERSION.replace('.', '_')}/audits"
-    )
-    / "tsa_static_image_transfer_v1_23_20260726"
-)
+IMAGE_PROMPTS = ROOT.parent / "data/static120/prompts.csv"
+VIDEO_PROMPTS = ROOT.parent / "data/main150/prompts.csv"
+OUTPUT_DIR = ROOT.parent / "results/static120/tsa"
 MODELS = {
     "LayerDiffuse": ROOT / "media/image/LayerDiffuse",
     "AlphaVAE": ROOT / "media/image/AlphaVAE",
@@ -206,11 +187,11 @@ def evaluate() -> list[dict[str, Any]]:
                     "observations": observations,
                     "vlm": {
                         "enabled": False,
-                        "reason": "formal_tsa_v7_uses_frozen_deterministic_rgba_evidence",
+                        "reason": "frozen_rgba_evidence",
                     },
                 }
-                score, scoring = tsa_v7_score(details)
-                vector = tsa_v7_feature_vector(details)
+                score, scoring = score_tsa(details)
+                vector = tsa_feature_vector(details)
                 rows.append(
                     {
                         "protocol": protocol,
@@ -392,9 +373,9 @@ def build_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
             "per_prompt_spearman": rank_correlation,
         }
 
-    _, model_payload = load_tsa_v7_model()
+    _, model_payload = load_tsa_model()
     return {
-        "audit_id": "tsa_static_image_transfer_v1_23_20260726",
+        "audit_id": "tsa",
         "metric_spec_version": METRIC_SPEC_VERSION,
         "evaluator_version": EVALUATOR_VERSION,
         "formal_video_leaderboard": False,
@@ -402,12 +383,12 @@ def build_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "metric": "TSA",
         "public_score_range": [0.0, 1.0],
         "direction": "higher_is_better",
-        "tsa_version": TSA_V7_FORMAL_VERSION,
+        "tsa_version": TSA_MODEL_ID,
         "formal_model_id": model_payload["formal_model_id"],
         "frozen_head_refit_on_images": False,
         "image_human_labels_used": False,
-        "prompt_catalog": str(IMAGE_PROMPTS.relative_to(ROOT)),
-        "source_video_prompt_catalog": str(VIDEO_PROMPTS.relative_to(ROOT)),
+        "prompt_catalog": str(IMAGE_PROMPTS.relative_to(ROOT.parent)),
+        "source_video_prompt_catalog": str(VIDEO_PROMPTS.relative_to(ROOT.parent)),
         "model_count": len(MODELS),
         "generated_image_count": 150 * len(MODELS),
         "routed_prompt_count": 60,
@@ -473,9 +454,9 @@ def _format_report(summary: dict[str, Any]) -> str:
     primary = summary["protocols"][PRIMARY_PROTOCOL]
     native = summary["protocols"]["native"]
     lines = [
-        "# TSA-v7 static RGBA cross-format transfer",
+        "# TSA static RGBA cross-format transfer",
         "",
-        "This audit applies the frozen video-validated TSA-v7 head to the 60 "
+        "This audit applies the frozen video-validated TSA head to the 60 "
         "image prompts that preserve the same transparent-material or "
         "volumetric-effect semantic contracts. No image-model output or image "
         "human label is used to refit the metric.",
@@ -483,7 +464,7 @@ def _format_report(summary: dict[str, Any]) -> str:
         "",
         "## Primary result (canonical 512×512)",
         "",
-        "| Model | TSA-v7 | Median | Prompt wins | Transparent material | Volumetric VFX |",
+        "| Model | TSA | Median | Prompt wins | Transparent material | Volumetric VFX |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for model in MODELS:

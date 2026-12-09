@@ -110,7 +110,7 @@ class AlphaBoundaryQualityTests(unittest.TestCase):
             "maximum_oklab_residual_on_black_and_white_composites",
         )
         self.assertEqual(
-            results["full"].details["definition"], "raw_rgba_local_composite_halo_v2"
+            results["full"].details["definition"], "raw_rgba_local_composite_halo"
         )
         self.assertEqual(
             results["full"].details["spatial_reducer"]["type"], "boundary_mean"

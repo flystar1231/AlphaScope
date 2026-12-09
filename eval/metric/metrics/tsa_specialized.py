@@ -1,4 +1,4 @@
-"""Prompt-anchored structural evidence for formal TSA-v7."""
+"""Prompt-anchored structural evidence for formal TSA."""
 
 from __future__ import annotations
 
@@ -88,7 +88,7 @@ def tsa_anchor_structural_features(
     *,
     support_threshold: float = 0.01,
 ) -> dict[str, Any]:
-    """Extract the frozen TSA-v7 structural feature set."""
+    """Extract the frozen TSA structural feature set."""
 
     import cv2
     import numpy as np

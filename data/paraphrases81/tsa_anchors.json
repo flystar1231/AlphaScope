@@ -1,0 +1,2621 @@
+{
+  "schema_version": "tsa_semantic_anchor",
+  "prompt_catalog": "prompts.csv",
+  "source_prompt_catalog": "../main150/prompts.csv",
+  "anchor_count": 141,
+  "contract_counts": {
+    "diffuse_medium": 47,
+    "emissive_effect": 41,
+    "transmissive_material": 53
+  },
+  "topology_counts": {
+    "central_hole": 16,
+    "elongated_support": 24,
+    "fragmented_components": 16,
+    "none": 85
+  },
+  "score_role": "prompt_conditioning_and_structural_evidence",
+  "anchors": [
+    {
+      "prompt_id": "rgba_full_0061",
+      "prompt_sha256": "4c55dc8a91b8fcce3906ab94ff21c33e3386bd7aa7c40c8c84bba89d06ecda88",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass cup",
+      "required_structure": "a recognizable cup-shaped vessel with a body and rim",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0062",
+      "prompt_sha256": "c5c47ddfd79476e3088f0956ef0a7549ebcdfeef3045d6188f38769ba8af3b0a",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass sphere",
+      "required_structure": "a coherent round three-dimensional sphere",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0063",
+      "prompt_sha256": "ed4309e7540f41ed95ad8ea68be34e7e5ea878660aee9596e7ba7c2705ae1dc6",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "clear glass bottle",
+      "required_structure": "a bottle-shaped body with a distinct neck",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0064",
+      "prompt_sha256": "0ae251ffca51fc1445995447ab55902a85be3a346ce5ea605784d70e899e9ace",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass vase",
+      "required_structure": "a recognizable vase-shaped vessel",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0065",
+      "prompt_sha256": "8b992052e3734a88a280d80477a3f98d8f117b0fca9de5225712276faf021abd",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "clear glass cube",
+      "required_structure": "a coherent cube-like volume with visible faces or edges",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0066",
+      "prompt_sha256": "9e7e58d8c8436a65bbbed28299558fa22451726df3fae4385baed9b50948daa1",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass teapot",
+      "required_structure": "a teapot body with recognizable spout and handle cues",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0067",
+      "prompt_sha256": "adb74ef5088176b15c4cc6faadc6cf87c5d6c2fdc527731d7239cc4e9a93b2a9",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "crystal flower",
+      "required_structure": "a flower-like center and petal structure",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0068",
+      "prompt_sha256": "c8c83ffb4ff7b8b4608330b2c175989064aa542cf4b2448b5f65c0697b1ac47c",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "clear crystal ball",
+      "required_structure": "a coherent round ball rather than an empty circular cutout",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0069",
+      "prompt_sha256": "14ccd3a7739b43cbe8ed7525e8325592e557d05d7f13604cf871ead00f3dc072",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "crystal star ornament",
+      "required_structure": "a recognizable star-like ornament silhouette",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0070",
+      "prompt_sha256": "b842bed98f4a05d16e6a123d6b2ed5186ef1b9e8bf949306c7b25dfd89f524e9",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "transparent crystal butterfly",
+      "required_structure": "a butterfly body with two recognizable wing regions",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0071",
+      "prompt_sha256": "87605ab42a8275e046d797fe8805f2e9c182eab0fd0c633269a3bf30a216e424",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "cut crystal gemstone",
+      "required_structure": "a compact gemstone with faceted structure",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0072",
+      "prompt_sha256": "475c0a43c11b28a6ddbffae3fdb5fda3e119c7053436ea4acbc0051032d3a496",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "crystal deer figurine",
+      "required_structure": "a recognizable deer-like figurine rather than an amorphous blob",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0073",
+      "prompt_sha256": "b04110a9d89bb264357566a78474e117b76e3398dd5d8622f93f71b9da8986fa",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "clear ice cube",
+      "required_structure": "a coherent cube-like piece of ice",
+      "topology_check": "none",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0074",
+      "prompt_sha256": "d5e01a7f957e41019691f3e89cbc9fe5aca1c3349b4864cd6ff52c5978e29749",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "ice swan sculpture",
+      "required_structure": "a recognizable swan-like sculpture",
+      "topology_check": "none",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0075",
+      "prompt_sha256": "8142757b8ba4eeb9000035d9d9987684aeb6e1da50825479a29a5f31450a8cee",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "frosted ice shard",
+      "required_structure": "an elongated irregular shard rather than a compact round blob",
+      "topology_check": "elongated_support",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0076",
+      "prompt_sha256": "41013586a064917dd8a6c370e90ee0a2b3b7b9fa6b26a02ca6a8ba3220b98ea0",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "transparent ice ring",
+      "required_structure": "an annular ice body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0077",
+      "prompt_sha256": "33c76790916762f8f718f3c408527fdc6f519d8a5ee8bc495238be790fd30c26",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "ice snowflake",
+      "required_structure": "a branched radial snowflake structure",
+      "topology_check": "none",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0078",
+      "prompt_sha256": "926539410ce7c75d6398f7f9d49b4391a0c3fbaefbd3c0bbe8ddc167caf33188",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "ice crystal cluster",
+      "required_structure": "multiple coherent crystal shards forming one cluster",
+      "topology_check": "fragmented_components",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0079",
+      "prompt_sha256": "f705f9295d066ee1a81faa8a937ceaf4cd2c305d89b7608ae62359e5383015a5",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water droplet",
+      "required_structure": "a coherent droplet-shaped liquid body",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0080",
+      "prompt_sha256": "1ff87cfb05775ce23602cee4bcef078b7d2c31735d108eb77af8b97d0d09ef11",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "transparent water splash",
+      "required_structure": "a branching splash or crown-like liquid structure",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0081",
+      "prompt_sha256": "ee4fe4bd24ec9a366c511dc5c6c6a76e0a82688dc8195e767e692435bddd5396",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "thin water ribbon",
+      "required_structure": "a thin elongated ribbon of liquid",
+      "topology_check": "elongated_support",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0082",
+      "prompt_sha256": "80cca5f968048a37950fb1fb3ae6f8271555d50d3823dbbfc8fe1060d7ee25d3",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "liquid bubble",
+      "required_structure": "a closed bubble shell or rim with a distinguishable interior",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0083",
+      "prompt_sha256": "659581523db7c6b71cb8f247b258e38104c2affc92c827c870f2fd8dba825aae",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water sheet",
+      "required_structure": "a broad thin sheet-like liquid surface",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0084",
+      "prompt_sha256": "2e69a7b1d0844c96a7d3d94bdb121c4304d2a28ef61739d537da3c1f3bd793ea",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "transparent gel blob",
+      "required_structure": "a coherent deformable gel body",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0085",
+      "prompt_sha256": "8534ada590ec1fa1e33b00ae51cfc3bdbb507adeb86a39323eccaaeb73e70bcf",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "magnifying glass",
+      "required_structure": "a lens disk connected to a recognizable handle",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0086",
+      "prompt_sha256": "5888144d2929331ce3f114d2e89776a2eebfc01811312cf71f47715cc4085897",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "transparent optical lens",
+      "required_structure": "a coherent optical-lens disk or curved lens body",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0087",
+      "prompt_sha256": "0469add69b7fa2b812205b6ec1ff56a6017d253e9059a290578d94e5890b5456",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "glass prism",
+      "required_structure": "a coherent faceted prism body",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0088",
+      "prompt_sha256": "9730299fe210d8539fefb2a35cbba53a2115e57d8023afcccea728cb7f043b17",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "eyeglass lens",
+      "required_structure": "a coherent eyeglass-lens-shaped transparent body",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0089",
+      "prompt_sha256": "75fb68d07c34947e20fe695e1c76e5003ea9fabfe9411df1f9a6087bbbb25567",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "contact lens",
+      "required_structure": "a thin curved disk or shell consistent with a contact lens",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0090",
+      "prompt_sha256": "c66ecf8719dce2bbacb30f8f64802973267cef01fd91784d8529abf75cd1de59",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "clear camera lens cover",
+      "required_structure": "a coherent circular lens-cover disk or rim",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0091",
+      "prompt_sha256": "1cebf0d105df29ab1a5c23060300c08f8b143dfef69b0ffeaba2d1b4846ce6c7",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke ring",
+      "required_structure": "an annular smoke body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0092",
+      "prompt_sha256": "6e8643bc565bedf1dfdc46f67d260ab88e4bb4a4c5678315d0bbd0fe004e56a8",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "small smoke plume",
+      "required_structure": "a vertically or diagonally extended plume with internal density variation",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0093",
+      "prompt_sha256": "f549aa6506930e4e5e17117e7be9e75e7707679eb3b7ea752bc411c5e729b6c9",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "thin smoke ribbon",
+      "required_structure": "a thin elongated smoke band rather than a compact blob",
+      "topology_check": "elongated_support",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0094",
+      "prompt_sha256": "1d68a5fb700b832890c42f8303bb28b5bb34fdb699a4f3cf5bdd9d18f47a0ce4",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke spiral",
+      "required_structure": "a curved spiral-like smoke path",
+      "topology_check": "elongated_support",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0095",
+      "prompt_sha256": "8349d0096fc411b147d8e2ea20012c18ddd83dd8a35a85012d79321074817b17",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "soft smoke knot",
+      "required_structure": "an intertwined compact smoke structure rather than a flat oval",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0096",
+      "prompt_sha256": "b15bb6d4875d44e2060a198e0486a944737e6b72e9254e14d1dac059a663a7de",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "gray smoke curl",
+      "required_structure": "a curved elongated curl of smoke",
+      "topology_check": "elongated_support",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0097",
+      "prompt_sha256": "c571606378370ae39a058b8bf8f6907e310cb15334c7b82918ef3e774e8cb160",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "mist cloud",
+      "required_structure": "a cloud-like mist body with irregular density",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0098",
+      "prompt_sha256": "00e7a9fe9d9894325fa84da068c469eb33f5a66d9d540f1af0d9a4b8c5138a4a",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "fog patch",
+      "required_structure": "an irregular low-density fog patch",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0099",
+      "prompt_sha256": "c664cf884bd5f27b1b685cdbd26ce9b9c3fd64f54fb8f2688556d13818df17b8",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "soft haze ribbon",
+      "required_structure": "an elongated haze band",
+      "topology_check": "elongated_support",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0100",
+      "prompt_sha256": "13eccbc9c3a00bc92a5e56e56b0aa48c72a10cef39b67d0a0191353f3a06929f",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "vapor cloud",
+      "required_structure": "a coherent cloud-like vapor body",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0101",
+      "prompt_sha256": "1e78f05cccd0f2ffd6eb9cf955d4bf9ad3a98ecee6c4b013dfc30502dfdf1782",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "misty orb",
+      "required_structure": "a visibly bounded orb made of mist rather than a disappearing trace",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0102",
+      "prompt_sha256": "8ae54bdf94ac4464c69bc829068f64c2b92732f6720f62bd77795abb29368add",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "low fog strip",
+      "required_structure": "a low elongated strip of fog",
+      "topology_check": "elongated_support",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0103",
+      "prompt_sha256": "fd64bffae60fcd00337b6b74232205522e01ae5c241aaba40051cf3a0c28dbab",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "small flame",
+      "required_structure": "a recognizable tapered flame body",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0104",
+      "prompt_sha256": "dfd5c03e6f469e50cfa48deeaef3484c15b39854ea4601af916f87b696ee5a0c",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "blue magical fire",
+      "required_structure": "a recognizable body of blue fire with flame-like structure",
+      "topology_check": "none",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0105",
+      "prompt_sha256": "4d7e524bdcd0e117a2996424600fedced6642e2e2f52c7c8a5607573481fab1e",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "candle flame",
+      "required_structure": "a compact tapered candle-flame shape",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0106",
+      "prompt_sha256": "8cb7893b2b50e1226faaf48cbe622f6e484072d23b112bb8cb9125d97f7222b5",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "orange fire plume",
+      "required_structure": "an elongated curling plume of fire",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0107",
+      "prompt_sha256": "1bc725c79eedacb551b3ad3b187e4c22b2f975797e7e3030076fbb2d1fcad24d",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "ember flame",
+      "required_structure": "a compact flame associated with an ember-like luminous core",
+      "topology_check": "none",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0108",
+      "prompt_sha256": "304a29cedd3eca8f791dc43ea5f4d2fe7acc5f9bd159efcb49c0516b6fd67b04",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "thin flame arc",
+      "required_structure": "a thin curved flame arc",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0109",
+      "prompt_sha256": "70fef36106a2fc427427eed267cffc0c41a1f94b5738ab493271e81254573aac",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "dust swirl",
+      "required_structure": "a curved swirling dust structure",
+      "topology_check": "none",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0110",
+      "prompt_sha256": "9ee1bf1bcb4ffa3e5ca81f8d76b3e101346835426c55e995a4e9ebcc271bd964",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "soft dust puff",
+      "required_structure": "a compact irregular puff of dust",
+      "topology_check": "none",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0111",
+      "prompt_sha256": "63d290d22bbaa585b86356e71f4acd252229fd58d0288e40d11027e85d01d84a",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "glitter dust cloud",
+      "required_structure": "a dust cloud containing multiple visible glitter-like elements",
+      "topology_check": "fragmented_components",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0112",
+      "prompt_sha256": "1db0c668307e7518292978b30cdb09730adb295bf4be624f5bbdb22577a7978b",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "sand dust ribbon",
+      "required_structure": "an elongated ribbon-like trail of sand dust",
+      "topology_check": "elongated_support",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0113",
+      "prompt_sha256": "bc74d0e55ee76e8f29bfa8ff31f6ad2a30667e561ec51eecfbe976e271a736aa",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "chalk dust ring",
+      "required_structure": "an annular chalk-dust body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0114",
+      "prompt_sha256": "53e015395d09313635281f166d1a056efa67f7f781667de068cfdbe0b58dc449",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "powdered color cloud",
+      "required_structure": "an irregular colored-powder cloud with density structure",
+      "topology_check": "none",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0115",
+      "prompt_sha256": "876f01b529971cc2fa9c74944e96d0099687e5bf38e72426ee46ef0dd4e38f78",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "particles",
+      "carrier_label": "cluster of glowing particles",
+      "required_structure": "multiple spatially distinguishable glowing particles",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0116",
+      "prompt_sha256": "e385e9336b9301c897f5f4eda6931af52cd7ee3aeb289762b764ad290d65b8fb",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "energy",
+      "carrier_label": "magical aura",
+      "required_structure": "an extended aura field with visible luminous structure",
+      "topology_check": "none",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0117",
+      "prompt_sha256": "3e3e7dc0f624ff7543291af094f017cd000dd8650f9f10ddc8d14f218cf3d56b",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "particles",
+      "carrier_label": "spark cloud",
+      "required_structure": "multiple spatially distinguishable sparks forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0118",
+      "prompt_sha256": "752a4c82272797b1fd7c458a082b500c1540e9374b8c2fb7068c56718fd74144",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "energy",
+      "carrier_label": "blue energy mist",
+      "required_structure": "a mist-like blue energy body with nonuniform luminous density",
+      "topology_check": "none",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0119",
+      "prompt_sha256": "5e2a0bbc06c89284f8efe470cecc5f092c5a3900e35b289fef5ac5acdcbcfa42",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "particles",
+      "carrier_label": "firefly-like particles",
+      "required_structure": "multiple separated firefly-like luminous particles",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0120",
+      "prompt_sha256": "a6b7aba8ea41d204c497cc0ff845f9bda13ea7187d5f0d381bdfcb0309f5b4b7",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "energy",
+      "carrier_label": "translucent light ribbon",
+      "required_structure": "an elongated curling ribbon of light",
+      "topology_check": "elongated_support",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_0151",
+      "prompt_sha256": "43ec37ac014464a4baffcbb2dacabbb0474fd9c48b0d76856a875f7ceacafbda",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appearing",
+      "semantic_family": "portal",
+      "carrier_label": "glowing portal",
+      "required_structure": "a portal-like luminous boundary with a persistent central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a portal-like luminous boundary around an open center, with visible transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0152",
+      "prompt_sha256": "2c9015391d13374bb0c0e983da158bdb8c6b7413a5dd06833ecd79511f4e312f",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "appearing",
+      "semantic_family": "crystal",
+      "carrier_label": "transparent crystal butterfly",
+      "required_structure": "a butterfly body with two recognizable wing regions",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0153",
+      "prompt_sha256": "df5d867626b1f572e464afd16c88893892f8e80d19620a38c7f7f5f718349e16",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "appearing",
+      "semantic_family": "spectral",
+      "carrier_label": "misty ghost",
+      "required_structure": "a recognizable ghost-like spectral figure",
+      "topology_check": "none",
+      "material_evidence": "a recognizable spectral carrier with mist-like partial coverage and soft falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0154",
+      "prompt_sha256": "76b83ee72cd573e299f2c4de30ed1d93f689c3edcf2ec123c36cf4de645e3266",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appearing",
+      "semantic_family": "hologram",
+      "carrier_label": "holographic orb",
+      "required_structure": "a coherent round holographic orb or shell",
+      "topology_check": "none",
+      "material_evidence": "a recognizable holographic carrier with luminous structure and partial transmission or scan-like falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0155",
+      "prompt_sha256": "387c9cf5fcd084ace2d8bda40cd4d965fad96e890bae916c76e46fdcba7a5063",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "disappearing",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke ring",
+      "required_structure": "an annular smoke body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0156",
+      "prompt_sha256": "e262c78b32b71133a52bbfa9d623446fca523c5653bfff215522da993fec3f5f",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "disappearing",
+      "semantic_family": "glass",
+      "carrier_label": "translucent glass sphere",
+      "required_structure": "a coherent round glass sphere",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0157",
+      "prompt_sha256": "e90a9d5dce50605cebc32d9bcbf5c3acb72da4568ad029496b2bdd10800e6e7c",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "disappearing",
+      "semantic_family": "spectral",
+      "carrier_label": "misty ghost",
+      "required_structure": "a recognizable ghost-like spectral figure",
+      "topology_check": "none",
+      "material_evidence": "a recognizable spectral carrier with mist-like partial coverage and soft falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0158",
+      "prompt_sha256": "29b398dd300a255f32adaf17c49e55a106502e8848769d13ff4c840d1209bc37",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "disappearing",
+      "semantic_family": "energy",
+      "carrier_label": "glowing energy ribbon",
+      "required_structure": "an elongated ribbon of energy",
+      "topology_check": "elongated_support",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0159",
+      "prompt_sha256": "9cc2190b733646a03c1f0cfa48c499b024a4c51f533f350e0c2ec55f94281ab1",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "expanding",
+      "semantic_family": "energy",
+      "carrier_label": "translucent energy shield",
+      "required_structure": "a coherent curved or circular shield surface",
+      "topology_check": "none",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0160",
+      "prompt_sha256": "a79feab1dc5521149ec11f28abe8abee0eaded398c0415f99087d75b30a7ae91",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "expanding",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke halo",
+      "required_structure": "an annular smoke halo with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0161",
+      "prompt_sha256": "8964a2c596e8b4ee5c22b3944ff848cfc2e838b42f11c9b6e88712fcf15c8c71",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "expanding",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water ripple ring",
+      "required_structure": "an annular water-ripple boundary with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0162",
+      "prompt_sha256": "fc036678a00783d7c79cdf4d96b3d5f5fc298eb9eac3fae9540f0951c54d978d",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "expanding",
+      "semantic_family": "energy",
+      "carrier_label": "glowing magical circle",
+      "required_structure": "a circular luminous boundary with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0163",
+      "prompt_sha256": "ae0168e7375c4b1f926a66a5a993ef2c70b463f5fe56d95000a743f4c3f6f847",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dispersing",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke cloud",
+      "required_structure": "an irregular cloud-like smoke body",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0164",
+      "prompt_sha256": "24b209d8d182444eb0e29432362112f9389054745c3bfef5a70e295aaaa72965",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dispersing",
+      "semantic_family": "dust",
+      "carrier_label": "dust cloud dispersing into particles",
+      "required_structure": "a dust cloud with visible sparse particulate structure",
+      "topology_check": "fragmented_components",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0165",
+      "prompt_sha256": "9c072a4562873f045483321a6fb3b8a4a65c3e50935256bce9fe23bb7bb3271b",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dispersing",
+      "semantic_family": "fog",
+      "carrier_label": "mist plume",
+      "required_structure": "an extended irregular plume of mist",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0166",
+      "prompt_sha256": "9c3f9ce0ac98beec78eadf3aa69531f929d02bd3c7360bc6a3e592fd20cc6d58",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "dispersing",
+      "semantic_family": "particles",
+      "carrier_label": "sparkling particle cloud",
+      "required_structure": "multiple separated sparkling particles forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0167",
+      "prompt_sha256": "9446d90e33452f1cacf955dc6ced97ddeee5104031388fc8df2384352178a072",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "stone statue with dust fragments",
+      "required_structure": "a recognizable statue carrier together with dust-like fragments in at least some sampled views",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0168",
+      "prompt_sha256": "94c38f31c4b46005824a32c9b955086a9a0e04c192dccbe4031b67e383728dec",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "ice sculpture with mist",
+      "required_structure": "a recognizable ice-sculpture carrier together with mist-like residue in at least some sampled views",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0169",
+      "prompt_sha256": "553bc76d1aa93208486f0f1f7dfaec2f169fc2e4dff9ee07a0797cf727d36cc5",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "leaf-shaped silhouette with particles",
+      "required_structure": "a recognizable leaf-shaped carrier together with small particle fragments",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0170",
+      "prompt_sha256": "9c5e9527969aa1e74b72d1882c47797070ad217222c5d1ecfd4838ba3452b8e4",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "sand sculpture with dust",
+      "required_structure": "a recognizable sand-sculpture carrier together with dust-like fragments",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0171",
+      "prompt_sha256": "780caa51db4e9061d5ad829efb9489408c0fe4e3f36389bd2574b23a8c12804f",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "particles",
+      "carrier_label": "small magical spark",
+      "required_structure": "a compact recognizable magical spark",
+      "topology_check": "none",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0172",
+      "prompt_sha256": "4c15cfe8fdd6579d6d58c7fed9e9a593f95265a6ee45baf7826827c0720a2b39",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "energy",
+      "carrier_label": "blue electric arc",
+      "required_structure": "a thin elongated or branching electric arc",
+      "topology_check": "elongated_support",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0173",
+      "prompt_sha256": "7c6e5e73b2109174559c2b4f6df96e9287158ee213210fc5ae24b57c33ea4f69",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "flame",
+      "carrier_label": "tiny flame",
+      "required_structure": "a compact tapered flame body",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0174",
+      "prompt_sha256": "7d23f535d3df46e09f9bc776ec7b46eaa858b449fa5291b09b40f2a579853e12",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "hologram",
+      "carrier_label": "translucent hologram cube",
+      "required_structure": "a coherent cube-like holographic volume",
+      "topology_check": "none",
+      "material_evidence": "a recognizable holographic carrier with luminous structure and partial transmission or scan-like falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0175",
+      "prompt_sha256": "13268f008484ef8dda01a5f28a6711773aec51b4b29b22bd17549564f25bb476",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "particles",
+      "carrier_label": "firefly-like particle cluster",
+      "required_structure": "multiple separated firefly-like luminous particles",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0176",
+      "prompt_sha256": "3510376ed62d5d031017350e3c854993473fa2feeb92e75ba774c81291f167c6",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "portal",
+      "carrier_label": "glowing portal",
+      "required_structure": "a portal-like luminous boundary with a persistent central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a portal-like luminous boundary around an open center, with visible transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0177",
+      "prompt_sha256": "9227a0b3e7d1378982eb8742aad492d87914efbe1fe56185561b9881f5a81fa2",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "spectral",
+      "carrier_label": "translucent ghost",
+      "required_structure": "a recognizable ghost-like spectral figure",
+      "topology_check": "none",
+      "material_evidence": "a recognizable spectral carrier with mist-like partial coverage and soft falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0178",
+      "prompt_sha256": "87920dc2a76133f9fd5cb94c208eb78a3e0179d6676f362a81e3ea7611b344c8",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "smoke",
+      "carrier_label": "small smoke puff",
+      "required_structure": "a compact irregular puff of smoke",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0179",
+      "prompt_sha256": "0a597503df3e46c599547540eaa1b26cfdd30d91ce14113938d64a02e6166f82",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "energy",
+      "carrier_label": "luminous ring",
+      "required_structure": "an annular luminous boundary with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_0180",
+      "prompt_sha256": "f86132e9766ba342d7e77564d45e1eb532c4060a8c51929376153e0cd425c2b2",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "particles",
+      "carrier_label": "electric spark cloud",
+      "required_structure": "multiple separated electric sparks forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0061",
+      "prompt_sha256": "08697ee8ffb919afa24ee245ea98cc3dbc49ebebd970f7835dc57e59abf021be",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass cup",
+      "required_structure": "a recognizable cup-shaped vessel with a body and rim",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0062",
+      "prompt_sha256": "63ed866169906dbb0054b65fa8ed5b8e6c0febb57b20b4ee3593493291baecef",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "transparent glass sphere",
+      "required_structure": "a coherent round three-dimensional sphere",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0063",
+      "prompt_sha256": "ae1762463071d1b5eb5fdf6bc7a9386d0b72e215b494ab5a4ddee8a13346c56e",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "glass",
+      "semantic_family": "glass",
+      "carrier_label": "clear glass bottle",
+      "required_structure": "a bottle-shaped body with a distinct neck",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0070",
+      "prompt_sha256": "312210c0c05b0a2a0be1f143ff8b95d751e7d4c0c81031e8da1a0b70714c6608",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "transparent crystal butterfly",
+      "required_structure": "a butterfly body with two recognizable wing regions",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0071",
+      "prompt_sha256": "a8cdd077cdfbb29a6fbdc62f0021bd24f58bf5f15ceec0da866307638c6788b2",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "cut crystal gemstone",
+      "required_structure": "a compact gemstone with faceted structure",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0072",
+      "prompt_sha256": "f8baaa4beff6b973de675abdf64f7d31daed164376fa5c5248c8ba9db93a6913",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "crystal",
+      "semantic_family": "crystal",
+      "carrier_label": "crystal deer figurine",
+      "required_structure": "a recognizable deer-like figurine rather than an amorphous blob",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0076",
+      "prompt_sha256": "b7057efd5ba26467d5193c17ac9ef8cc8a2a2dfa7fcfa79eb3d38b259256b211",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "transparent ice ring",
+      "required_structure": "an annular ice body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0077",
+      "prompt_sha256": "14a8fbbdd3a62c7131101e4535b2ff7f3656de51280e7edc0139feb843e194c6",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "ice snowflake",
+      "required_structure": "a branched radial snowflake structure",
+      "topology_check": "none",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0078",
+      "prompt_sha256": "552ab7068c3173be762b253639cfc6b1161aa2df3bc3d3cc2dd91fb55591a1ce",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "ice",
+      "semantic_family": "ice",
+      "carrier_label": "ice crystal cluster",
+      "required_structure": "multiple coherent crystal shards forming one cluster",
+      "topology_check": "fragmented_components",
+      "material_evidence": "clear or frosted solid-ice cues, coherent thickness, and at least partial transmission rather than an empty cutout",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0079",
+      "prompt_sha256": "d5de738f58c29647de71f168ac89ef057431bbbdfe1241e5e815fbe9d8d8fe4e",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water droplet",
+      "required_structure": "a coherent droplet-shaped liquid body",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0082",
+      "prompt_sha256": "7abae80750ada91700013e39742f234a63228d5fde053918d5e60871f5bcce73",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "liquid bubble",
+      "required_structure": "a closed bubble shell or rim with a distinguishable interior",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0083",
+      "prompt_sha256": "969152db6ef95a5762d31c69ac9ce86d71029fd1d808549ea32c4c2dd874bd74",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "water_liquid",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water sheet",
+      "required_structure": "a broad thin sheet-like liquid surface",
+      "topology_check": "none",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0087",
+      "prompt_sha256": "236fa364046a3747ccd6aff47fed6a70160939da54bf964f8393c5740ce5b0d7",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "glass prism",
+      "required_structure": "a coherent faceted prism body",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0088",
+      "prompt_sha256": "29ead37da46c4984648e7dd623acc917cc4a2579d36a720499b2d5b79cb36661",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "eyeglass lens",
+      "required_structure": "a coherent eyeglass-lens-shaped transparent body",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0089",
+      "prompt_sha256": "63e0a7573f9fc771e14b7779de7759ede676c057d488f839103fedf16cf02129",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "lens_refraction",
+      "semantic_family": "lens",
+      "carrier_label": "contact lens",
+      "required_structure": "a thin curved disk or shell consistent with a contact lens",
+      "topology_check": "none",
+      "material_evidence": "a visible lens body and edge structure with transmission; true background refraction is not required from a single RGBA layer",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0092",
+      "prompt_sha256": "e5638c935b7c6c881f878af3e30316f40e2209085b8a4dcb380a58991c574f22",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "small smoke plume",
+      "required_structure": "a vertically or diagonally extended plume with internal density variation",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0093",
+      "prompt_sha256": "7aadbe967974a7a52a2506732b16d368aa688dad9ba434a75d40235e3dc8162f",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "thin smoke ribbon",
+      "required_structure": "a thin elongated smoke band rather than a compact blob",
+      "topology_check": "elongated_support",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0094",
+      "prompt_sha256": "4813b07395a5f09d39f795efceda8ef6cdbe9bfcac290275d22745f762c2149a",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "smoke",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke spiral",
+      "required_structure": "a curved spiral-like smoke path",
+      "topology_check": "elongated_support",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0098",
+      "prompt_sha256": "9d6064a7733d1478958f0f419cd513157a6edb1146abd3e624fa8c32305c65a8",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "fog patch",
+      "required_structure": "an irregular low-density fog patch",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0099",
+      "prompt_sha256": "9db8fdb9dc00374d4227cda7022fce0c6b0998faa763dbcd9ecd04179e894cc4",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "soft haze ribbon",
+      "required_structure": "an elongated haze band",
+      "topology_check": "elongated_support",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0102",
+      "prompt_sha256": "3a7a35db85d17a69e5faaf9d1ba28d04fbfa7c16e45bf2b6eceb8e0f9d422ab9",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "fog_mist",
+      "semantic_family": "fog",
+      "carrier_label": "low fog strip",
+      "required_structure": "a low elongated strip of fog",
+      "topology_check": "elongated_support",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0104",
+      "prompt_sha256": "6c609ccae828e9a149be6920c43b64d53a8083d031f5fa01e8de73464fb0ca2c",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "blue magical fire",
+      "required_structure": "a recognizable body of blue fire with flame-like structure",
+      "topology_check": "none",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0105",
+      "prompt_sha256": "49d043f39e1c3d854f0b9eb7cc7a46f4e880514778e3f8cc7dad4823e7ed6c43",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "candle flame",
+      "required_structure": "a compact tapered candle-flame shape",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0108",
+      "prompt_sha256": "fade6dca064bc9c6f7ee52c836c6885afb87c2cebe8989db6558dfa1d4f9ce59",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "fire",
+      "semantic_family": "flame",
+      "carrier_label": "thin flame arc",
+      "required_structure": "a thin curved flame arc",
+      "topology_check": "elongated_support",
+      "material_evidence": "a luminous flame core or body together with softer transparent edge falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0110",
+      "prompt_sha256": "f53f6f8470b1bdeecfac93d487e7ff9354c01f704ef5fc936f3da0bce103a921",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "soft dust puff",
+      "required_structure": "a compact irregular puff of dust",
+      "topology_check": "none",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0111",
+      "prompt_sha256": "7e46952bf5940e79c77715b94928883f747def6cc478cdb73152e28a86a8d696",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "glitter dust cloud",
+      "required_structure": "a dust cloud containing multiple visible glitter-like elements",
+      "topology_check": "fragmented_components",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0114",
+      "prompt_sha256": "36aba1b1812ac65c2a1843696366185de0ce2d706428cef39d26217ad80ce0f3",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dust",
+      "semantic_family": "dust",
+      "carrier_label": "powdered color cloud",
+      "required_structure": "an irregular colored-powder cloud with density structure",
+      "topology_check": "none",
+      "material_evidence": "powder- or dust-like density/particle structure with nonuniform partial coverage",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0117",
+      "prompt_sha256": "2f023686849a410d16c05a37976ef6df3434607e2a529a6570833a264185f92d",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "particles",
+      "carrier_label": "spark cloud",
+      "required_structure": "multiple spatially distinguishable sparks forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0119",
+      "prompt_sha256": "343b318d95d7b0f46d83c6984bfab28a57006d1245479742778b6839e0bb2512",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "particles",
+      "carrier_label": "firefly-like particles",
+      "required_structure": "multiple separated firefly-like luminous particles",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0120",
+      "prompt_sha256": "20296f2c106ea7b0b161fe8c3dc24488bc893058138a68ecc2210b17c78ceb88",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "particles_aura",
+      "semantic_family": "energy",
+      "carrier_label": "translucent light ribbon",
+      "required_structure": "an elongated curling ribbon of light",
+      "topology_check": "elongated_support",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": false
+    },
+    {
+      "prompt_id": "rgba_full_para81_0151",
+      "prompt_sha256": "5362456eecc5d97da724949e5c8f12449ae30bbd347dacf6a482d010e6843eef",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appearing",
+      "semantic_family": "portal",
+      "carrier_label": "glowing portal",
+      "required_structure": "a portal-like luminous boundary with a persistent central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a portal-like luminous boundary around an open center, with visible transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0152",
+      "prompt_sha256": "b9f9dd5142377dc9f0b1206a124d67380ddc65a64b15fe20817ba79c3bb76a08",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "appearing",
+      "semantic_family": "crystal",
+      "carrier_label": "transparent crystal butterfly",
+      "required_structure": "a butterfly body with two recognizable wing regions",
+      "topology_check": "none",
+      "material_evidence": "crystal-like facets, highlights, or internal structure together with visible transmission through appropriate regions",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0154",
+      "prompt_sha256": "449fc5a7593140366f00234abca4a7615bd031ac87397a2ecdcfd1ef3f4602c6",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appearing",
+      "semantic_family": "hologram",
+      "carrier_label": "holographic orb",
+      "required_structure": "a coherent round holographic orb or shell",
+      "topology_check": "none",
+      "material_evidence": "a recognizable holographic carrier with luminous structure and partial transmission or scan-like falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0155",
+      "prompt_sha256": "a1159cde958ccfc727f7f4447be7fb4a14820929742a03d54b3a97055b97dc0d",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "disappearing",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke ring",
+      "required_structure": "an annular smoke body with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0156",
+      "prompt_sha256": "47c31d73ae9a55a466c4fcc79cb56663f94bf73df948cba9a131e7a1a9449f08",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "disappearing",
+      "semantic_family": "glass",
+      "carrier_label": "translucent glass sphere",
+      "required_structure": "a coherent round glass sphere",
+      "topology_check": "none",
+      "material_evidence": "visible glass-like boundaries, highlights, tint, or thickness variation while the carrier remains at least partly transmissive",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0157",
+      "prompt_sha256": "357a906a8f4106d14c1e951889ab999ecdd58de3a899fe73bf5f36d81376e5fe",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "disappearing",
+      "semantic_family": "spectral",
+      "carrier_label": "misty ghost",
+      "required_structure": "a recognizable ghost-like spectral figure",
+      "topology_check": "none",
+      "material_evidence": "a recognizable spectral carrier with mist-like partial coverage and soft falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0159",
+      "prompt_sha256": "22d8366e0c4d6cc1a2e4f93f2db901810f6523bc108d09245f40692608641568",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "expanding",
+      "semantic_family": "energy",
+      "carrier_label": "translucent energy shield",
+      "required_structure": "a coherent curved or circular shield surface",
+      "topology_check": "none",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0160",
+      "prompt_sha256": "598c618a675affd4b2022772f183838fb497b4348559d6cabb8f4f9bdde6f61f",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "expanding",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke halo",
+      "required_structure": "an annular smoke halo with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0161",
+      "prompt_sha256": "b9edc87e411c631336bc900d7220db45d0c04120c8107b1a42e56beaceec9a87",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "expanding",
+      "semantic_family": "liquid",
+      "carrier_label": "clear water ripple ring",
+      "required_structure": "an annular water-ripple boundary with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "coherent liquid surface or boundary cues, specular/internal variation, and at least partial transmission",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0163",
+      "prompt_sha256": "e80d847bb09e837fdcceade976e11d46c8a21ad64131c3198cb18a016103a1a6",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dispersing",
+      "semantic_family": "smoke",
+      "carrier_label": "smoke cloud",
+      "required_structure": "an irregular cloud-like smoke body",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0165",
+      "prompt_sha256": "aa7ae640c053fd940eeee43ba3fa720f3865e927f9ba5192590f99c50afdaf92",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dispersing",
+      "semantic_family": "fog",
+      "carrier_label": "mist plume",
+      "required_structure": "an extended irregular plume of mist",
+      "topology_check": "none",
+      "material_evidence": "soft nonuniform mist or fog density with gradual boundaries and an inspectable body",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0166",
+      "prompt_sha256": "346a9961fa7c3d3e020cbd0c20dfd01f3bd9ca667c8a98c3045dfb1c26235863",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "dispersing",
+      "semantic_family": "particles",
+      "carrier_label": "sparkling particle cloud",
+      "required_structure": "multiple separated sparkling particles forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0167",
+      "prompt_sha256": "4816adfd732f21e7e203813374921686a207ebc841b03bb3f7b922bf27f5cb12",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "stone statue with dust fragments",
+      "required_structure": "a recognizable statue carrier together with dust-like fragments in at least some sampled views",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0168",
+      "prompt_sha256": "9aa440289f8d7eb8ed255e4c7b125a71f3ddbca58c280b1c70e95dfe970f1203",
+      "semantic_contract": "transmissive_material",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "ice sculpture with mist",
+      "required_structure": "a recognizable ice-sculpture carrier together with mist-like residue in at least some sampled views",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the carrier stays recognizable while background is visible through or influences semantically appropriate interior regions.",
+      "forbidden_shortcuts": [
+        "an ordinary opaque object with only a material-colored paint treatment",
+        "an empty hole or almost invisible trace with no recognizable carrier",
+        "a uniformly faded silhouette with no material-specific structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0170",
+      "prompt_sha256": "99dc0b8fff7220f7972a0ab3cf853d844a558cd07e0faf068d1322d24c9885e7",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "dissolving",
+      "semantic_family": "dissolution",
+      "carrier_label": "sand sculpture with dust",
+      "required_structure": "a recognizable sand-sculpture carrier together with dust-like fragments",
+      "topology_check": "none",
+      "material_evidence": "a recognizable source carrier and diffuse fragments or residue, without judging whether the temporal transition completed",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0171",
+      "prompt_sha256": "b6c0613f144eaa7c5a5e1493decfe222f1e2e09dea41115a1e2e1a1e2afb5bd3",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "particles",
+      "carrier_label": "small magical spark",
+      "required_structure": "a compact recognizable magical spark",
+      "topology_check": "none",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0172",
+      "prompt_sha256": "54de895982b0010fe00947d38e680065ec8095aaeded08b4d4bf19cdb7bceff5",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "energy",
+      "carrier_label": "blue electric arc",
+      "required_structure": "a thin elongated or branching electric arc",
+      "topology_check": "elongated_support",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a compact round blob replacing the requested ribbon, arc, strip, plume, or shard"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0175",
+      "prompt_sha256": "b4e305aa59f8707ec97e7c3b15a1b2d8fb78e0ad46b717a0397159e0c94aebef",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "flickering",
+      "semantic_family": "particles",
+      "carrier_label": "firefly-like particle cluster",
+      "required_structure": "multiple separated firefly-like luminous particles",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0178",
+      "prompt_sha256": "06f997595bda6b5640a792638d161a890f5a819ef472fe3828a0e1f0efc26b34",
+      "semantic_contract": "diffuse_medium",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "smoke",
+      "carrier_label": "small smoke puff",
+      "required_structure": "a compact irregular puff of smoke",
+      "topology_check": "none",
+      "material_evidence": "nonuniform smoke density, visible internal structure, and soft partial-coverage falloff",
+      "interaction_evidence": "Across the inspection backgrounds, the medium remains visible through density or color while background influences lower-density and soft-boundary regions.",
+      "forbidden_shortcuts": [
+        "a hard-edged solid patch with no medium-like density structure",
+        "a nearly invisible trace that loses the requested carrier",
+        "a uniformly filled generic blob that replaces the requested morphology"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0179",
+      "prompt_sha256": "7c56b113222ebc2989eb2dbacb2719205b0973926b2dd65f19388f1449de2f09",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "energy",
+      "carrier_label": "luminous ring",
+      "required_structure": "an annular luminous boundary with a visible central opening",
+      "topology_check": "central_hole",
+      "material_evidence": "a recognizable luminous energy structure with a visible core or path and transparent falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "a filled disk or oval with no visible central opening"
+      ],
+      "temporal_semantics_excluded": true
+    },
+    {
+      "prompt_id": "rgba_full_para81_0180",
+      "prompt_sha256": "ce186c9832ab8bdf5619e33178df56d104985b4f1251c47b96545d7b649a1e67",
+      "semantic_contract": "emissive_effect",
+      "source_subcategory": "appear_disappear",
+      "semantic_family": "particles",
+      "carrier_label": "electric spark cloud",
+      "required_structure": "multiple separated electric sparks forming a cloud",
+      "topology_check": "fragmented_components",
+      "material_evidence": "multiple luminous particle or spark elements with transparent gaps or falloff",
+      "interaction_evidence": "Across dark and light inspection backgrounds, the luminous structure remains visible while falloff, gaps, or appropriate interior regions admit background influence.",
+      "forbidden_shortcuts": [
+        "a hard opaque bright cutout with no transparent falloff",
+        "a generic filled glowing blob that replaces the requested carrier",
+        "a nearly invisible glow with no reusable luminous structure",
+        "one smooth solid blob replacing requested particles or fragments"
+      ],
+      "temporal_semantics_excluded": true
+    }
+  ],
+  "source_prompt_catalog": "alphascope/data/main150/prompts.csv",
+  "extension_provenance": {
+    "source_anchors_sha256": "ec2c05c63004a9b7a8db256655cea7b4908f9a7d6d16ca06084f95a170a9d00d",
+    "added_anchor_count": 51,
+    "unchanged_source_anchor_count": 90,
+    "semantic_fields_policy": "Copy the paired source anchor without semantic edits; only prompt_id and prompt_sha256 change. No TSA-head fitting."
+  }
+}

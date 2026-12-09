@@ -1,9 +1,7 @@
-# AlphaVBench experiment reproduction environment.
+# AlphaScope experiment reproduction environment.
 #
-# This single requirements file pins the shared stack used by the local
-# TransPixeler, Wan-Alpha, LayerFlow, LD_AD adapters and the AlphaVBench
-# evaluator base runtime. Install the CUDA torch wheels appropriate for the
-# machine if pip does not select the desired CUDA build automatically.
+# Shared dependencies for generation. Install the PyTorch build that matches
+# the CUDA environment used by the generator.
 #
 # VBench and SAM2 are evaluator add-ons with package metadata that conflicts
 # with this shared generation stack, so they cannot be safely expressed in this

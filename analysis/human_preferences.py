@@ -9,7 +9,7 @@ import statistics
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-STUDY = ROOT / "results/evaluations/metric_spec_1_23_0/evaluator_0_24_0/human_studies/ten_metric_human_alignment_20260726"
+STUDY = ROOT / "results/human"
 METRICS = ("ATC_interior", "ATC_boundary", "BHI", "TSA", "DASC", "TA", "Naturalness",
            "Aesthetic Quality", "Motion Smoothness", "Temporal Flickering")
 VOTES = ("model_1_vote_count", "model_2_vote_count", "tie_vote_count", "uncertain_vote_count")

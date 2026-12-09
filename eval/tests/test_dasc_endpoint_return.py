@@ -71,11 +71,11 @@ class DASCEndpointReturnTest(unittest.TestCase):
         self.assertEqual(incomplete_cycle["partial_stage_weight"], 0.10)
         self.assertEqual(
             complete.details["definition"],
-            "structured_event_mechanism_and_partial_cycle_v6",
+            "structured_event_mechanism_and_partial_cycle",
         )
         self.assertEqual(
             complete.details["formal_score_signal"],
-            "alpha_v6_structured_events",
+            "alpha_structured_events",
         )
 
 

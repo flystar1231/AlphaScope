@@ -15,7 +15,7 @@ def main() -> int:
     root = Path(__file__).resolve().parents[2]
     vendor = root / "model/models/LayerFlow"
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--prompt-csv", type=Path, default=root / "eval/prompt/rgba_bench_core_v1_6.csv")
+    parser.add_argument("--prompt-csv", type=Path, default=root / "data/main150/prompts.csv")
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=1234)
     parser.add_argument("--fixed-seed-per-prompt", action="store_true",
@@ -37,7 +37,7 @@ def main() -> int:
             parser.error(f"Missing input file: {path}")
     command = [
         sys.executable, "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1",
-        str(vendor / "alphavbench/generate_alphavbench.py"),
+        str(vendor / "alphascope/generate.py"),
         "--prompt_csv", str(args.prompt_csv.resolve()),
         "--output_dir", str(args.output_dir.resolve()),
         "--start_index", str(args.start_index), "--seed", str(args.seed),

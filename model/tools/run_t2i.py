@@ -15,7 +15,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model", choices=("LayerDiffuse", "AlphaVAE", "OmniAlpha"))
     parser.add_argument("--gpu", default="0")
-    parser.add_argument("--prompt-csv", type=Path, default=root / "eval/prompt/rgba_image_transfer_v1.csv")
+    parser.add_argument("--prompt-csv", type=Path, default=root / "data/static120/prompts.csv")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     args, extra = parser.parse_known_args()

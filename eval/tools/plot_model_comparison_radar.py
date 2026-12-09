@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw a radar chart for an AlphaVBench model-comparison CSV."""
+"""Draw a radar chart for an AlphaScope model-comparison CSV."""
 
 from __future__ import annotations
 
@@ -458,7 +458,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("csv_path", type=Path, help="Model-comparison CSV path.")
     parser.add_argument("--svg", type=Path, help="Output SVG path.")
     parser.add_argument("--png", type=Path, help="Output PNG path. Requires Pillow.")
-    parser.add_argument("--title", default="AlphaVBench v1.1.4 Model Comparison Radar")
+    parser.add_argument("--title", default="AlphaScope model comparison")
     return parser.parse_args()
 
 

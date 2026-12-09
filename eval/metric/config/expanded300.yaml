@@ -1,0 +1,2 @@
+vlm:
+  tsa_anchor_path: "../data/expanded300/tsa_anchors.json"

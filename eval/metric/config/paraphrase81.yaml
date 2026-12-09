@@ -1,2 +1,2 @@
 vlm:
-  tsa_anchor_path: "../data/paraphrases/tsa_semantic_anchors_with_paraphrases.json"
+  tsa_anchor_path: "../data/paraphrases81/tsa_anchors.json"

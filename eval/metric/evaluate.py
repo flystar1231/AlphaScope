@@ -84,10 +84,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--eval-root",
         type=Path,
-        default=Path("evaluations"),
+        default=Path("../work/evaluations"),
         help=(
-            "Base output root. Results are automatically written below "
-            "metric_spec_<version>/evaluator_<version>/runs/."
+            "Evaluation output root. The paper configuration writes to "
+            "runs/<eval-name>/."
         ),
     )
     parser.add_argument(

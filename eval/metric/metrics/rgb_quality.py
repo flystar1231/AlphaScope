@@ -42,13 +42,13 @@ def _vlm_input(sample: BenchmarkSample, config: EvalConfig, context):
     import numpy as np
 
     inspection_view_id = str(
-        config.vlm.get("inspection_view_id", "black_white_split_v1")
+        config.vlm.get("inspection_view_id", "black_white_split")
     )
     key = f"vlm_input::{inspection_view_id}::{sample.prompt_id}"
     if key in context.runtime_cache:
         return context.runtime_cache[key]
 
-    if inspection_view_id != "black_white_split_v1":
+    if inspection_view_id != "black_white_split":
         raise ValueError(f"unsupported VLM inspection view: {inspection_view_id}")
 
     frame_paths = sorted(sample.assets["rgba_frames"].glob("*.png"))
@@ -79,11 +79,11 @@ def _vlm_scores(
 
     frames, indices, temporal_metadata = _vlm_input(sample, config, context)
     if metric == "TA":
-        prompt_id = str(config.vlm.get("ta_judge_prompt_id", "ta_judge_v1"))
+        prompt_id = str(config.vlm.get("ta_judge_prompt_id", "text_alignment_judge"))
         judge_prompt = render_ta_prompt(prompt_id, sample.prompt)
     elif metric == "Naturalness":
         prompt_id = str(
-            config.vlm.get("naturalness_judge_prompt_id", "naturalness_judge_v2")
+            config.vlm.get("naturalness_judge_prompt_id", "naturalness_plausibility_judge")
         )
         judge_prompt = render_naturalness_prompt(prompt_id)
     else:

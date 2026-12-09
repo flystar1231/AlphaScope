@@ -1,4 +1,4 @@
-"""AlphaVBench metric evaluator package."""
+"""AlphaScope metric evaluator package."""
 
-EVALUATOR_VERSION = "0.24.0"
-METRIC_SPEC_VERSION = "1.23.0"
+EVALUATOR_VERSION = "aaai2027"
+METRIC_SPEC_VERSION = "aaai2027"

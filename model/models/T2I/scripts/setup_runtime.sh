@@ -32,9 +32,7 @@ touch "${ROOT}/runtime/alphavae/.complete"
   pillow==11.3.0 \
   ftfy==6.3.1
 
-# Keep the shared alphavbench conda environment unchanged. Its flash-attn build
-# lacks private symbols required by OmniAlpha's pinned Diffusers revision, so
-# this isolated overlay deliberately falls back to PyTorch SDPA.
+# Use PyTorch SDPA for the pinned OmniAlpha Diffusers revision.
 if ! grep -q '_CAN_USE_FLASH_ATTN = False' \
   "${ROOT}/runtime/omnialpha/diffusers/models/attention_dispatch.py"; then
   patch -d "${ROOT}/runtime/omnialpha" -p1 < \

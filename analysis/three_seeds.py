@@ -19,10 +19,10 @@ def catalog(path):
     return set(ids)
 
 def verify_seeds():
-    original = catalog(ROOT / "eval/prompt/rgba_bench_core_v1_6.csv")
-    expanded = catalog(ROOT / "data/expanded/prompt_catalog.csv")
-    pooled = catalog(ROOT / "data/expanded/prompt_catalog_combined300.csv")
-    paraphrases = catalog(ROOT / "data/paraphrases/prompt_catalog.csv")
+    original = catalog(ROOT / "data/main150/prompts.csv")
+    expanded = catalog(ROOT / "data/expanded300/new_prompts.csv")
+    pooled = catalog(ROOT / "data/expanded300/prompts.csv")
+    paraphrases = catalog(ROOT / "data/paraphrases81/prompts.csv")
     if len(original) != 150 or len(expanded) != 150 or len(paraphrases) != 81:
         raise ValueError("Unexpected catalog size")
     if original & expanded or original | expanded != pooled:
@@ -32,7 +32,7 @@ def verify_seeds():
                                    ("expand150", expanded, (1234,)), ("paraphrase81", paraphrases, (1234,))):
         expected.update((cohort, pid, model, seed) for pid in prompts for model in MODELS for seed in seeds)
     seen = set()
-    for row in read_rows(ROOT / "data/followup_seeds.csv"):
+    for row in read_rows(ROOT / "data/seeds.csv"):
         key = (row["cohort"], row["prompt_id"], row["model"], int(row["seed_group"]))
         if key in seen or int(row["actual_seed"]) != key[-1]:
             raise ValueError(f"Repeated or mismatched seed record: {key}")
@@ -42,7 +42,7 @@ def verify_seeds():
 
 def summarize():
     groups = defaultdict(lambda: defaultdict(dict))
-    for r in read_rows(ROOT / "results/followup/per_item.csv"):
+    for r in read_rows(ROOT / "results/seeded_runs/per_item.csv"):
         if r["cohort"] != "original150" or r["status"] != "ok":
             continue
         key = (r["model"], int(r["actual_seed"]))
@@ -63,7 +63,7 @@ def summarize():
 def main():
     verify_seeds()
     rows = list(summarize())
-    reference = {(r["metric"], r["model"]): r for r in read_rows(ROOT / "results/followup/analysis/seed_mean_sd.csv")}
+    reference = {(r["metric"], r["model"]): r for r in read_rows(ROOT / "results/three_seeds/means.csv")}
     reproduced = {(r["metric"], r["model"]): r for r in rows}
     for key, expected in reference.items():
         for field, value in expected.items():

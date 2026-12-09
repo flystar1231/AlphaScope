@@ -1,4 +1,4 @@
-"""Canonical AlphaVBench output path resolver."""
+"""Canonical AlphaScope output path resolver."""
 
 from __future__ import annotations
 
@@ -26,6 +26,6 @@ def assert_canonical_run_dir(run_dir: Path) -> None:
     if missing:
         joined = ", ".join(missing)
         raise FileNotFoundError(
-            f"{run_dir} is not a canonical AlphaVBench run directory. Missing: {joined}. "
+            f"{run_dir} is not a canonical AlphaScope run directory. Missing: {joined}. "
             "Pass the directory that directly contains metadata/ and rgba_frames/."
         )
