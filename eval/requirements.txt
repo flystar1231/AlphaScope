@@ -1,0 +1,31 @@
+# AlphaScope Metric Spec 1.23 / Evaluator 0.24 runtime.
+# Install the CUDA build of PyTorch appropriate for the target machine.
+
+torch>=2.4,<3
+torchvision>=0.19,<1
+numpy>=1.26,<3
+pillow>=10.4
+opencv-python>=4.10
+scipy>=1.15
+PyYAML>=6.0
+packaging>=24
+safetensors>=0.5
+accelerate>=1.1
+
+# Qwen3-VL support is required for TA and Naturalness.
+transformers>=4.57,<5
+tokenizers>=0.21
+sentencepiece>=0.2
+
+# VBench is installed separately because its package metadata can force
+# incompatible downgrades:
+#   pip install --no-deps vbench==0.1.5
+decord>=0.6
+openai-clip>=1.0.1
+pyiqa>=0.1.15
+timm>=1.0
+easydict>=1.13
+ftfy>=6.3
+
+# Validation.
+pytest>=8

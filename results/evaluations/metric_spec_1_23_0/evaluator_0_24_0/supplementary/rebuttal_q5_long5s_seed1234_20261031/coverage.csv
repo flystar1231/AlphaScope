@@ -1,0 +1,11 @@
+model,metric,window,status,count
+TransPixeler,BHI,early_2s,ok,60
+TransPixeler,BHI,full_5s,ok,60
+TransPixeler,BHI,late_2s,ok,60
+TransPixeler,DASC,early_2s,ok,30
+TransPixeler,DASC,full_5s,ok,30
+Wan-Alpha,BHI,early_2s,ok,60
+Wan-Alpha,BHI,full_5s,ok,60
+Wan-Alpha,BHI,late_2s,ok,60
+Wan-Alpha,DASC,early_2s,ok,30
+Wan-Alpha,DASC,full_5s,ok,30

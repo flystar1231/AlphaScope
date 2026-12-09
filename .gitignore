@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+/work/
+/eval/media/
+/model/model_weights/
+/model/output/
+/eval/metric/models/qwen3_vl/
+/eval/metric/models/vbench/
+/model/models/T2I/**/weights/
+/model/models/T2I/**/base_models/
+/model/models/T2I/**/repo/
+/model/models/T2I/runtime/
+/model/models/T2I/.cache/
+/model/models/T2I/shared/
+alphascope-main150.tar.gz

@@ -1,0 +1,7 @@
+metric,left_model,right_model,prompt_count,mean_difference,bootstrap_95_low,bootstrap_95_high,interpretation
+BHI,LayerDiffuse,AlphaVAE,59,-0.00422486623071,-0.0671496624649,0.0571637365875,approximately_tied
+BHI,LayerDiffuse,OmniAlpha,59,0.0612346375899,0.00234579353953,0.121735584288,resolved
+BHI,AlphaVAE,OmniAlpha,59,0.0654595038207,0.0087540427148,0.119455437861,resolved
+TSA,LayerDiffuse,AlphaVAE,60,-0.049789554926,-0.0906862707144,-0.0101785801428,resolved
+TSA,LayerDiffuse,OmniAlpha,60,-0.0515932852753,-0.0828653641234,-0.02042581299,resolved
+TSA,AlphaVAE,OmniAlpha,60,-0.00180373034928,-0.0382577473589,0.0353703571843,approximately_tied

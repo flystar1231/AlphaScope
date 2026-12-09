@@ -1,0 +1,11 @@
+metric,direction,sample_count,subset_mode,individual_ok_counts,LayerFlow,TransPixeler,Wan-Alpha,best_model,best_value
+ATC_interior,higher_is_better,60,common_prompt_intersection,"{""LayerFlow"": 60, ""TransPixeler"": 60, ""Wan-Alpha"": 60}",0.443514,0.974177,0.972981,TransPixeler,0.974177
+ATC_boundary,higher_is_better,59,common_prompt_intersection,"{""LayerFlow"": 59, ""TransPixeler"": 60, ""Wan-Alpha"": 60}",0.563391,0.859910,0.987759,Wan-Alpha,0.987759
+BHI,higher_is_better,59,common_prompt_intersection,"{""LayerFlow"": 60, ""TransPixeler"": 59, ""Wan-Alpha"": 60}",0.378242,0.726106,0.622960,TransPixeler,0.726106
+TSA,higher_is_better,90,common_prompt_intersection,"{""LayerFlow"": 90, ""TransPixeler"": 90, ""Wan-Alpha"": 90}",0.434619,0.528692,0.562170,Wan-Alpha,0.562170
+DASC,higher_is_better,30,common_prompt_intersection,"{""LayerFlow"": 30, ""TransPixeler"": 30, ""Wan-Alpha"": 30}",0.123080,0.189407,0.240865,Wan-Alpha,0.240865
+TA,higher_is_better,150,common_prompt_intersection,"{""LayerFlow"": 150, ""TransPixeler"": 150, ""Wan-Alpha"": 150}",0.700000,0.786667,0.771667,TransPixeler,0.786667
+Naturalness,higher_is_better,150,common_prompt_intersection,"{""LayerFlow"": 150, ""TransPixeler"": 150, ""Wan-Alpha"": 150}",0.878333,0.950000,0.955000,Wan-Alpha,0.955000
+Aesthetic Quality,higher_is_better,150,common_prompt_intersection,"{""LayerFlow"": 150, ""TransPixeler"": 150, ""Wan-Alpha"": 150}",0.402952,0.453352,0.518240,Wan-Alpha,0.518240
+Motion Smoothness,higher_is_better,120,common_prompt_intersection,"{""LayerFlow"": 120, ""TransPixeler"": 120, ""Wan-Alpha"": 120}",0.960725,0.987016,0.993979,Wan-Alpha,0.993979
+Temporal Flickering,higher_is_better,106,common_prompt_intersection,"{""LayerFlow"": 106, ""TransPixeler"": 106, ""Wan-Alpha"": 106}",0.959796,0.984614,0.991589,Wan-Alpha,0.991589

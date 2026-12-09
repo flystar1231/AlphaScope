@@ -1,0 +1,7 @@
+metric,model_1,model_2,human_decisive,fd_correct,atc_correct
+ATC_interior,LayerFlow,TransPixeler,24,15,21
+ATC_interior,LayerFlow,Wan-Alpha,28,22,25
+ATC_interior,TransPixeler,Wan-Alpha,13,11,5
+ATC_boundary,LayerFlow,TransPixeler,26,16,18
+ATC_boundary,LayerFlow,Wan-Alpha,22,19,21
+ATC_boundary,TransPixeler,Wan-Alpha,24,19,18

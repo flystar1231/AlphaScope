@@ -1,0 +1,7 @@
+metric,window,direction,n_common_all_models_windows,mean_difference,ci95_low,ci95_high
+ATC_interior,early_2s,Wan-Alpha minus TransPixeler,60,0.021411774196324333,-0.008725011065212018,0.05825386727325809
+ATC_interior,full_5s,Wan-Alpha minus TransPixeler,60,0.01800466070946936,-0.01491909766872588,0.05580939411980115
+ATC_interior,late_2s,Wan-Alpha minus TransPixeler,60,0.016063559136089516,-0.016098437258022114,0.05358541837195811
+ATC_boundary,early_2s,Wan-Alpha minus TransPixeler,60,0.15508205116944632,0.11273261121641512,0.2005067579525307
+ATC_boundary,full_5s,Wan-Alpha minus TransPixeler,60,0.17201284783927268,0.127077865207094,0.2198136136301052
+ATC_boundary,late_2s,Wan-Alpha minus TransPixeler,60,0.14972039334201082,0.10643962355148835,0.19460340443082674

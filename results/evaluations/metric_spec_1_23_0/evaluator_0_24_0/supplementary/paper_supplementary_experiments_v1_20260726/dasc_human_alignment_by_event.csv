@@ -1,0 +1,8 @@
+event_type,prompt_count,task_count,human_decisive_count,automatic_comparable_count,directional_agreement_count,directional_agreement_rate
+appear_disappear,5,15,11,11,8,0.727272727273
+appearing,4,12,8,7,7,1
+disappearing,4,12,5,4,2,0.5
+dispersing,4,12,11,11,9,0.818181818182
+dissolving,4,12,9,9,7,0.777777777778
+expanding,4,12,10,9,8,0.888888888889
+flickering,5,15,11,11,8,0.727272727273

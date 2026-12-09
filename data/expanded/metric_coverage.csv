@@ -1,0 +1,11 @@
+metric,original,added,combined
+ATC_boundary,60,60,120
+ATC_interior,60,60,120
+Aesthetic Quality,150,150,300
+BHI,60,60,120
+DASC,30,30,60
+Motion Smoothness,120,120,240
+Naturalness,150,150,300
+TA,150,150,300
+TSA,90,90,180
+Temporal Flickering,106,106,212

@@ -1,0 +1,91 @@
+cohort,metric,model,n_common,mean
+original150,ATC_interior,LayerFlow,59,0.4199856566887241
+original150,ATC_interior,TransPixeler,59,0.9576092831954659
+original150,ATC_interior,Wan-Alpha,59,0.979384039034886
+expand150,ATC_interior,LayerFlow,60,0.4435137481996054
+expand150,ATC_interior,TransPixeler,60,0.9741770405279209
+expand150,ATC_interior,Wan-Alpha,60,0.9729806446790222
+combined300,ATC_interior,LayerFlow,119,0.4318485599715215
+combined300,ATC_interior,TransPixeler,119,0.9659627742874599
+combined300,ATC_interior,Wan-Alpha,119,0.9761554368386522
+original150,ATC_boundary,LayerFlow,60,0.5425520143981933
+original150,ATC_boundary,TransPixeler,60,0.8314316821084594
+original150,ATC_boundary,Wan-Alpha,60,0.9865137332779057
+expand150,ATC_boundary,LayerFlow,59,0.5633912793574672
+expand150,ATC_boundary,TransPixeler,59,0.8599096747852764
+expand150,ATC_boundary,Wan-Alpha,59,0.9877592448023161
+combined300,ATC_boundary,LayerFlow,119,0.5528840869410266
+combined300,ATC_boundary,TransPixeler,119,0.8455510230154526
+combined300,ATC_boundary,Wan-Alpha,119,0.9871312557984118
+original150,BHI,LayerFlow,59,0.37881920128250585
+original150,BHI,TransPixeler,59,0.751665086249548
+original150,BHI,Wan-Alpha,59,0.7103736138968602
+expand150,BHI,LayerFlow,59,0.3782418021763366
+expand150,BHI,TransPixeler,59,0.7261062380347804
+expand150,BHI,Wan-Alpha,59,0.6229603308691799
+combined300,BHI,LayerFlow,118,0.37853050172942115
+combined300,BHI,TransPixeler,118,0.738885662142164
+combined300,BHI,Wan-Alpha,118,0.66666697238302
+original150,TSA,LayerFlow,90,0.3950681914247423
+original150,TSA,TransPixeler,90,0.5460445016685346
+original150,TSA,Wan-Alpha,90,0.5476627968745232
+expand150,TSA,LayerFlow,90,0.4346187059814082
+expand150,TSA,TransPixeler,90,0.5286922438545137
+expand150,TSA,Wan-Alpha,90,0.5621703280549066
+combined300,TSA,LayerFlow,180,0.4148434487030754
+combined300,TSA,TransPixeler,180,0.5373683727615242
+combined300,TSA,Wan-Alpha,180,0.5549165624647149
+original150,DASC,LayerFlow,30,0.0859327022866446
+original150,DASC,TransPixeler,30,0.1735390741054809
+original150,DASC,Wan-Alpha,30,0.19891546517019096
+expand150,DASC,LayerFlow,30,0.1230799136160478
+expand150,DASC,TransPixeler,30,0.18940716009566144
+expand150,DASC,Wan-Alpha,30,0.24086517430348517
+combined300,DASC,LayerFlow,60,0.10450630795134619
+combined300,DASC,TransPixeler,60,0.18147311710057115
+combined300,DASC,Wan-Alpha,60,0.21989031973683806
+original150,TA,LayerFlow,150,0.785
+original150,TA,TransPixeler,150,0.9466666666666667
+original150,TA,Wan-Alpha,150,0.855
+expand150,TA,LayerFlow,150,0.7
+expand150,TA,TransPixeler,150,0.7866666666666666
+expand150,TA,Wan-Alpha,150,0.7716666666666666
+combined300,TA,LayerFlow,300,0.7425
+combined300,TA,TransPixeler,300,0.8666666666666667
+combined300,TA,Wan-Alpha,300,0.8133333333333334
+original150,Naturalness,LayerFlow,150,0.8483333333333334
+original150,Naturalness,TransPixeler,150,0.945
+original150,Naturalness,Wan-Alpha,150,0.9616666666666667
+expand150,Naturalness,LayerFlow,150,0.8783333333333333
+expand150,Naturalness,TransPixeler,150,0.95
+expand150,Naturalness,Wan-Alpha,150,0.955
+combined300,Naturalness,LayerFlow,300,0.8633333333333333
+combined300,Naturalness,TransPixeler,300,0.9475
+combined300,Naturalness,Wan-Alpha,300,0.9583333333333334
+original150,Aesthetic Quality,LayerFlow,150,0.4105782949924469
+original150,Aesthetic Quality,TransPixeler,150,0.46957109520832696
+original150,Aesthetic Quality,Wan-Alpha,150,0.5255256758133571
+expand150,Aesthetic Quality,LayerFlow,150,0.4029520190755526
+expand150,Aesthetic Quality,TransPixeler,150,0.4533518568674723
+expand150,Aesthetic Quality,Wan-Alpha,150,0.5182403828700384
+combined300,Aesthetic Quality,LayerFlow,300,0.40676515703399974
+combined300,Aesthetic Quality,TransPixeler,300,0.46146147603789966
+combined300,Aesthetic Quality,Wan-Alpha,300,0.5218830293416977
+original150,Motion Smoothness,LayerFlow,120,0.9683823615415815
+original150,Motion Smoothness,TransPixeler,120,0.9867920351422462
+original150,Motion Smoothness,Wan-Alpha,120,0.9945496083168349
+expand150,Motion Smoothness,LayerFlow,120,0.9607252320668493
+expand150,Motion Smoothness,TransPixeler,120,0.9870163125190919
+expand150,Motion Smoothness,Wan-Alpha,120,0.9939792877927921
+combined300,Motion Smoothness,LayerFlow,240,0.9645537968042155
+combined300,Motion Smoothness,TransPixeler,240,0.9869041738306692
+combined300,Motion Smoothness,Wan-Alpha,240,0.9942644480548135
+original150,Temporal Flickering,LayerFlow,106,0.9669130646472411
+original150,Temporal Flickering,TransPixeler,106,0.9827107900625098
+original150,Temporal Flickering,Wan-Alpha,106,0.9929141601591013
+expand150,Temporal Flickering,LayerFlow,106,0.9597963847189624
+expand150,Temporal Flickering,TransPixeler,106,0.9846141685579072
+expand150,Temporal Flickering,Wan-Alpha,106,0.9915887331559046
+combined300,Temporal Flickering,LayerFlow,212,0.9633547246831018
+combined300,Temporal Flickering,TransPixeler,212,0.9836624793102086
+combined300,Temporal Flickering,Wan-Alpha,212,0.9922514466575031

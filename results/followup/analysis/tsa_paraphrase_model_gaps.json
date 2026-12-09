@@ -1,0 +1,100 @@
+{
+  "n_tsa_source_pairs": 51,
+  "n_all_source_pairs": 81,
+  "score_range": [
+    0,
+    1
+  ],
+  "seed": 1234,
+  "model_gap_direction": "Wan-Alpha minus TransPixeler",
+  "means": {
+    "original_TransPixeler": 0.5530926781174202,
+    "original_Wan_Alpha": 0.5510172448633353,
+    "paraphrase_TransPixeler": 0.5352149304405881,
+    "paraphrase_Wan_Alpha": 0.5537357435662512
+  },
+  "comparisons": {
+    "original_gap": {
+      "mean": -0.0020754332540849026,
+      "ci95": [
+        -0.027676349291618333,
+        0.023452783067452174
+      ]
+    },
+    "paraphrase_gap": {
+      "mean": 0.01852081312566303,
+      "ci95": [
+        -0.004036888759294393,
+        0.041379610673745196
+      ]
+    },
+    "gap_change": {
+      "mean": 0.02059624637974793,
+      "ci95": [
+        0.0014578838158037964,
+        0.03976446793767096
+      ]
+    }
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "rng_seed": 20261030,
+    "strata": "subcategory",
+    "unit": "source prompt; preserve both models and both wordings together",
+    "interval": "percentile",
+    "scope": "conditional on actual seed 1234; not an equivalence test; no multiplicity adjustment"
+  },
+  "source_prompt_ids": [
+    "rgba_full_0061",
+    "rgba_full_0062",
+    "rgba_full_0063",
+    "rgba_full_0070",
+    "rgba_full_0071",
+    "rgba_full_0072",
+    "rgba_full_0076",
+    "rgba_full_0077",
+    "rgba_full_0078",
+    "rgba_full_0079",
+    "rgba_full_0082",
+    "rgba_full_0083",
+    "rgba_full_0087",
+    "rgba_full_0088",
+    "rgba_full_0089",
+    "rgba_full_0092",
+    "rgba_full_0093",
+    "rgba_full_0094",
+    "rgba_full_0098",
+    "rgba_full_0099",
+    "rgba_full_0102",
+    "rgba_full_0104",
+    "rgba_full_0105",
+    "rgba_full_0108",
+    "rgba_full_0110",
+    "rgba_full_0111",
+    "rgba_full_0114",
+    "rgba_full_0117",
+    "rgba_full_0119",
+    "rgba_full_0120",
+    "rgba_full_0151",
+    "rgba_full_0152",
+    "rgba_full_0154",
+    "rgba_full_0155",
+    "rgba_full_0156",
+    "rgba_full_0157",
+    "rgba_full_0159",
+    "rgba_full_0160",
+    "rgba_full_0161",
+    "rgba_full_0163",
+    "rgba_full_0165",
+    "rgba_full_0166",
+    "rgba_full_0167",
+    "rgba_full_0168",
+    "rgba_full_0170",
+    "rgba_full_0171",
+    "rgba_full_0172",
+    "rgba_full_0175",
+    "rgba_full_0178",
+    "rgba_full_0179",
+    "rgba_full_0180"
+  ]
+}

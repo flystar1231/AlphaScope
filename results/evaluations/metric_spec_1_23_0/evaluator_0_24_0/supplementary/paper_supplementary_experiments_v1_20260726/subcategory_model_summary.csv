@@ -1,0 +1,520 @@
+metric,subcategory,model,common_prompt_count,mean,standard_deviation,bootstrap_95_low,bootstrap_95_high,analysis_role
+ATC_interior,articulated_subject,LayerFlow,6,0.222704213479,0.0782406150129,0.172359339848,0.286285526242,descriptive_small_cell
+ATC_interior,articulated_subject,TransPixeler,6,0.966494784147,0.0550016623722,0.922409185288,0.998737530436,descriptive_small_cell
+ATC_interior,articulated_subject,Wan-Alpha,6,0.970216337693,0.0351538468256,0.943132625324,0.993177266999,descriptive_small_cell
+ATC_interior,crystal,LayerFlow,6,0.580850760924,0.246971769635,0.420122232996,0.781002171123,descriptive_small_cell
+ATC_interior,crystal,TransPixeler,6,0.964602950463,0.0856538951238,0.894538585803,0.999987921922,descriptive_small_cell
+ATC_interior,crystal,Wan-Alpha,6,0.918193951668,0.122725334467,0.822004816062,0.995537253752,descriptive_small_cell
+ATC_interior,glass,LayerFlow,6,0.826452995989,0.182463521677,0.685328047293,0.949096896327,descriptive_small_cell
+ATC_interior,glass,TransPixeler,6,0.999994420347,9.41336337706e-06,0.999986855182,0.999999972737,descriptive_small_cell
+ATC_interior,glass,Wan-Alpha,6,0.978010235472,0.0405618816888,0.944344271956,0.996953418586,descriptive_small_cell
+ATC_interior,ice,LayerFlow,6,0.634648778227,0.269455041949,0.445540740446,0.833751711683,descriptive_small_cell
+ATC_interior,ice,TransPixeler,6,0.95749133993,0.0583534372944,0.908771286635,0.990035839422,descriptive_small_cell
+ATC_interior,ice,Wan-Alpha,6,0.978842195557,0.0238348882174,0.962038766937,0.995211378525,descriptive_small_cell
+ATC_interior,lens_refraction,LayerFlow,6,0.712811915978,0.212553361762,0.557065899852,0.867346650552,descriptive_small_cell
+ATC_interior,lens_refraction,TransPixeler,6,0.913503977416,0.21186893181,0.740513421837,0.999999999345,descriptive_small_cell
+ATC_interior,lens_refraction,Wan-Alpha,6,0.989281755742,0.0225963945825,0.97050471177,0.999937637546,descriptive_small_cell
+ATC_interior,living_subject,LayerFlow,6,0.273349023424,0.119096791132,0.193114739059,0.363289307969,descriptive_small_cell
+ATC_interior,living_subject,TransPixeler,6,0.98514328007,0.0293284598504,0.960730527647,0.999845958223,descriptive_small_cell
+ATC_interior,living_subject,Wan-Alpha,6,0.987527555943,0.0196702479038,0.972778316979,0.999926153272,descriptive_small_cell
+ATC_interior,rigid_object,LayerFlow,6,0.301111866026,0.262089735529,0.125316281941,0.491994561286,descriptive_small_cell
+ATC_interior,rigid_object,TransPixeler,6,0.974051594955,0.0633870331823,0.922273254154,0.999999530428,descriptive_small_cell
+ATC_interior,rigid_object,Wan-Alpha,6,0.989325890776,0.017650643491,0.975129809903,0.999577630952,descriptive_small_cell
+ATC_interior,rotating_object,LayerFlow,6,0.212919166871,0.0738076385063,0.160335465797,0.264552721401,descriptive_small_cell
+ATC_interior,rotating_object,TransPixeler,6,0.977547269126,0.0532634327247,0.9338569775,0.999972477729,descriptive_small_cell
+ATC_interior,rotating_object,Wan-Alpha,6,0.994676539259,0.0086519835401,0.987771449251,0.999790186405,descriptive_small_cell
+ATC_interior,simple_moving_object,LayerFlow,6,0.433201859416,0.212407137119,0.286782237192,0.593524051933,descriptive_small_cell
+ATC_interior,simple_moving_object,TransPixeler,6,0.875760031296,0.278097656447,0.647724957969,0.996656493044,descriptive_small_cell
+ATC_interior,simple_moving_object,Wan-Alpha,6,0.985254980845,0.0313494809612,0.959236783449,0.999740169318,descriptive_small_cell
+ATC_interior,water_liquid,LayerFlow,6,0.504731747274,0.263421392537,0.331161926162,0.710119872419,descriptive_small_cell
+ATC_interior,water_liquid,TransPixeler,6,0.70067399199,0.169353854437,0.595089110795,0.840999530451,descriptive_small_cell
+ATC_interior,water_liquid,Wan-Alpha,6,0.97522502271,0.0319355387551,0.948755418882,0.995455864659,descriptive_small_cell
+ATC_boundary,dust,LayerFlow,6,0.55245196189,0.0937950104676,0.483072129529,0.616825723202,descriptive_small_cell
+ATC_boundary,dust,TransPixeler,6,0.543141326865,0.362762339391,0.291234558974,0.797829742137,descriptive_small_cell
+ATC_boundary,dust,Wan-Alpha,6,0.976909247986,0.0155966114729,0.965211906028,0.987654829163,descriptive_small_cell
+ATC_boundary,fabric_edge,LayerFlow,6,0.551267981136,0.212252742349,0.387380584413,0.696188177099,descriptive_small_cell
+ATC_boundary,fabric_edge,TransPixeler,6,0.742872807505,0.292549095698,0.535676079211,0.94923613399,descriptive_small_cell
+ATC_boundary,fabric_edge,Wan-Alpha,6,0.985190291882,0.0174443983785,0.9709918569,0.994712493517,descriptive_small_cell
+ATC_boundary,feather,LayerFlow,6,0.586291332004,0.264816770932,0.381705767994,0.76111509722,descriptive_small_cell
+ATC_boundary,feather,TransPixeler,6,0.711837038912,0.336998099018,0.456213907314,0.940207221992,descriptive_small_cell
+ATC_boundary,feather,Wan-Alpha,6,0.908707247304,0.119154559184,0.810664962009,0.968488739666,descriptive_small_cell
+ATC_boundary,fire,LayerFlow,6,0.325593881455,0.205811320785,0.188583021765,0.486607247599,descriptive_small_cell
+ATC_boundary,fire,TransPixeler,6,0.668370673795,0.281100484388,0.465585506097,0.870347291712,descriptive_small_cell
+ATC_boundary,fire,Wan-Alpha,6,0.978781299514,0.0344755061896,0.950264711769,0.995714225189,descriptive_small_cell
+ATC_boundary,fog_mist,LayerFlow,6,0.471908163695,0.0562860713602,0.42597072314,0.507893592983,descriptive_small_cell
+ATC_boundary,fog_mist,TransPixeler,6,0.872697432469,0.128761552018,0.774126757133,0.960989696081,descriptive_small_cell
+ATC_boundary,fog_mist,Wan-Alpha,6,0.995254972996,0.00383388927061,0.992446856351,0.997932378839,descriptive_small_cell
+ATC_boundary,fur,LayerFlow,6,0.528002022444,0.0966256215467,0.453203309799,0.592965662182,descriptive_small_cell
+ATC_boundary,fur,TransPixeler,6,0.900024428186,0.153922236308,0.773056414115,0.979539598157,descriptive_small_cell
+ATC_boundary,fur,Wan-Alpha,6,0.962831104942,0.0375857385134,0.933169511197,0.98854961994,descriptive_small_cell
+ATC_boundary,hair,LayerFlow,6,0.510605838514,0.303095197224,0.284698625107,0.713348352191,descriptive_small_cell
+ATC_boundary,hair,TransPixeler,6,0.845401023334,0.300048592826,0.597808059667,0.983797819305,descriptive_small_cell
+ATC_boundary,hair,Wan-Alpha,6,0.980864578357,0.0181014418376,0.966292016357,0.992310613604,descriptive_small_cell
+ATC_boundary,particles_aura,LayerFlow,5,0.499061799069,0.150920158267,0.381609513225,0.616514084913,descriptive_small_cell
+ATC_boundary,particles_aura,TransPixeler,5,0.679819952722,0.324281363049,0.399803312133,0.88986904117,descriptive_small_cell
+ATC_boundary,particles_aura,Wan-Alpha,5,0.995165347089,0.00773883925444,0.988273397976,0.99923661623,descriptive_small_cell
+ATC_boundary,plant_fine_edge,LayerFlow,6,0.770009548041,0.0276908882167,0.751864380764,0.791842659691,descriptive_small_cell
+ATC_boundary,plant_fine_edge,TransPixeler,6,0.966571652218,0.0427535823433,0.933530838465,0.995035558708,descriptive_small_cell
+ATC_boundary,plant_fine_edge,Wan-Alpha,6,0.969571655906,0.0225580369081,0.953174864546,0.985831374614,descriptive_small_cell
+ATC_boundary,smoke,LayerFlow,6,0.513281376274,0.105249746305,0.43533832424,0.589662722352,descriptive_small_cell
+ATC_boundary,smoke,TransPixeler,6,0.7202419973,0.228553994477,0.553627408435,0.888776963729,descriptive_small_cell
+ATC_boundary,smoke,Wan-Alpha,6,0.996182079105,0.0025867432782,0.99433969818,0.998092675558,descriptive_small_cell
+BHI,articulated_subject,LayerFlow,6,0.43499104174,0.212513623973,0.263193636683,0.56578538204,descriptive_small_cell
+BHI,articulated_subject,TransPixeler,6,0.634752650721,0.240686380827,0.444423062532,0.796535505907,descriptive_small_cell
+BHI,articulated_subject,Wan-Alpha,6,0.638800420334,0.231221083425,0.483189140089,0.8057224044,descriptive_small_cell
+BHI,fabric_edge,LayerFlow,6,0.354170410511,0.115961958387,0.269004874444,0.439696953642,descriptive_small_cell
+BHI,fabric_edge,TransPixeler,6,0.889844444687,0.0887179389525,0.826835950394,0.954197535867,descriptive_small_cell
+BHI,fabric_edge,Wan-Alpha,6,0.733669516028,0.232929125464,0.555857242633,0.886697039287,descriptive_small_cell
+BHI,feather,LayerFlow,6,0.210694817962,0.190665691515,0.0796273944451,0.343603840332,descriptive_small_cell
+BHI,feather,TransPixeler,6,0.700446164448,0.207331296572,0.535171005703,0.845024137342,descriptive_small_cell
+BHI,feather,Wan-Alpha,6,0.71224945216,0.148081541713,0.607858670539,0.814666478587,descriptive_small_cell
+BHI,fur,LayerFlow,6,0.425193237638,0.265124931309,0.237671942598,0.619521338753,descriptive_small_cell
+BHI,fur,TransPixeler,6,0.749070425082,0.0910720439863,0.687995551988,0.819180840565,descriptive_small_cell
+BHI,fur,Wan-Alpha,6,0.893099575678,0.0646332118275,0.842996556588,0.938211633764,descriptive_small_cell
+BHI,hair,LayerFlow,6,0.477531941682,0.179329643346,0.350260490265,0.613992828247,descriptive_small_cell
+BHI,hair,TransPixeler,6,0.586799324992,0.286150839094,0.371582164854,0.793214493291,descriptive_small_cell
+BHI,hair,Wan-Alpha,6,0.736269023023,0.300916733425,0.494836563054,0.915899912333,descriptive_small_cell
+BHI,living_subject,LayerFlow,6,0.362776921161,0.137125235812,0.268731104482,0.471223212303,descriptive_small_cell
+BHI,living_subject,TransPixeler,6,0.617743421428,0.130313095752,0.527464673623,0.713784226586,descriptive_small_cell
+BHI,living_subject,Wan-Alpha,6,0.6945185296,0.0486615496918,0.657004526051,0.727343339016,descriptive_small_cell
+BHI,plant_fine_edge,LayerFlow,5,0.306490222627,0.229306638375,0.126295043651,0.47997148193,descriptive_small_cell
+BHI,plant_fine_edge,TransPixeler,5,0.499000983087,0.227283691257,0.333759239595,0.664242726578,descriptive_small_cell
+BHI,plant_fine_edge,Wan-Alpha,5,0.67326392708,0.206159118977,0.512310345321,0.834217508838,descriptive_small_cell
+BHI,rigid_object,LayerFlow,6,0.513065985611,0.274422096201,0.308184698154,0.709153971045,descriptive_small_cell
+BHI,rigid_object,TransPixeler,6,0.746798808278,0.119928681754,0.651756226784,0.824481621681,descriptive_small_cell
+BHI,rigid_object,Wan-Alpha,6,0.70578458696,0.0343063302661,0.681168403492,0.72938912279,descriptive_small_cell
+BHI,rotating_object,LayerFlow,6,0.386090570376,0.31152265621,0.164121374573,0.606351854159,descriptive_small_cell
+BHI,rotating_object,TransPixeler,6,0.618800181142,0.255468635275,0.430912638928,0.802624814643,descriptive_small_cell
+BHI,rotating_object,Wan-Alpha,6,0.693865610284,0.232111269177,0.502534874478,0.812104962924,descriptive_small_cell
+BHI,simple_moving_object,LayerFlow,6,0.450851312394,0.0780394583784,0.392453742828,0.504646301397,descriptive_small_cell
+BHI,simple_moving_object,TransPixeler,6,0.535012918905,0.172169704492,0.403669742584,0.650290429428,descriptive_small_cell
+BHI,simple_moving_object,Wan-Alpha,6,0.597041641858,0.1833284546,0.466398756873,0.729183886648,descriptive_small_cell
+TSA,appear_disappear,LayerFlow,5,0.406019206966,0.0977912960122,0.333177908682,0.492134235186,descriptive_small_cell
+TSA,appear_disappear,TransPixeler,5,0.61541173837,0.0959365949523,0.53969010175,0.69113337499,descriptive_small_cell
+TSA,appear_disappear,Wan-Alpha,5,0.566863000708,0.112776079959,0.477127475424,0.653923682683,descriptive_small_cell
+TSA,appearing,LayerFlow,4,0.397491866015,0.0186168967306,0.38283992367,0.41214380836,descriptive_small_cell
+TSA,appearing,TransPixeler,4,0.554642268519,0.107809561543,0.493840796232,0.663160939638,descriptive_small_cell
+TSA,appearing,Wan-Alpha,4,0.516350555997,0.0953367833797,0.429648154901,0.581714720707,descriptive_small_cell
+TSA,crystal,LayerFlow,6,0.368631790724,0.0702332833795,0.319447168925,0.422197374581,descriptive_small_cell
+TSA,crystal,TransPixeler,6,0.498622099981,0.0444344807651,0.463072768554,0.526653481463,descriptive_small_cell
+TSA,crystal,Wan-Alpha,6,0.523439868295,0.0584674691326,0.477269123974,0.56263032473,descriptive_small_cell
+TSA,disappearing,LayerFlow,4,0.368576162368,0.141115025634,0.227836887075,0.47470880543,descriptive_small_cell
+TSA,disappearing,TransPixeler,4,0.530318845733,0.0947946997561,0.455717868529,0.623170560219,descriptive_small_cell
+TSA,disappearing,Wan-Alpha,4,0.57767807711,0.12906034946,0.480532748348,0.688017531982,descriptive_small_cell
+TSA,dispersing,LayerFlow,4,0.440896980476,0.231570909075,0.291671379258,0.658387737521,descriptive_small_cell
+TSA,dispersing,TransPixeler,4,0.399932804343,0.0476662088215,0.357022381525,0.444391406692,descriptive_small_cell
+TSA,dispersing,Wan-Alpha,4,0.757452209926,0.113201112213,0.665064510365,0.861676624699,descriptive_small_cell
+TSA,dissolving,LayerFlow,4,0.43243993789,0.234445042809,0.295455763767,0.664222813229,descriptive_small_cell
+TSA,dissolving,TransPixeler,4,0.446271757122,0.0474708734686,0.411831812961,0.488534473944,descriptive_small_cell
+TSA,dissolving,Wan-Alpha,4,0.42153533021,0.0811759889002,0.352593654507,0.490477005913,descriptive_small_cell
+TSA,dust,LayerFlow,6,0.429982705366,0.182852124901,0.321630268875,0.586162680576,descriptive_small_cell
+TSA,dust,TransPixeler,6,0.532191940098,0.105018326282,0.458050101947,0.610358799596,descriptive_small_cell
+TSA,dust,Wan-Alpha,6,0.595273375733,0.143057578987,0.485645877456,0.690892653397,descriptive_small_cell
+TSA,expanding,LayerFlow,4,0.468903008953,0.125448392337,0.366400291678,0.571405726228,descriptive_small_cell
+TSA,expanding,TransPixeler,4,0.565072364267,0.117359546208,0.470482252378,0.659662476156,descriptive_small_cell
+TSA,expanding,Wan-Alpha,4,0.74602621376,0.126777663166,0.668183464662,0.873886651513,descriptive_small_cell
+TSA,fire,LayerFlow,6,0.353164694479,0.114116527113,0.279656849067,0.44282179724,descriptive_small_cell
+TSA,fire,TransPixeler,6,0.631145007085,0.104288056853,0.553366447671,0.702156110951,descriptive_small_cell
+TSA,fire,Wan-Alpha,6,0.554149907472,0.0647733125453,0.510664010999,0.598839742711,descriptive_small_cell
+TSA,flickering,LayerFlow,5,0.490452750788,0.280902393314,0.280798660934,0.724581392385,descriptive_small_cell
+TSA,flickering,TransPixeler,5,0.670875639133,0.0850267015991,0.603992355711,0.737758922555,descriptive_small_cell
+TSA,flickering,Wan-Alpha,5,0.553599845513,0.182271533639,0.42063166401,0.686568027016,descriptive_small_cell
+TSA,fog_mist,LayerFlow,6,0.292664381665,0.11335284453,0.211189228009,0.371031509594,descriptive_small_cell
+TSA,fog_mist,TransPixeler,6,0.507189649511,0.0946580780671,0.447476322585,0.583819606696,descriptive_small_cell
+TSA,fog_mist,Wan-Alpha,6,0.672372468578,0.0555812087033,0.630832849017,0.71045314533,descriptive_small_cell
+TSA,glass,LayerFlow,6,0.394561038339,0.0598569345551,0.34986496229,0.43544205898,descriptive_small_cell
+TSA,glass,TransPixeler,6,0.534255469278,0.0547601112773,0.496285394322,0.575253877035,descriptive_small_cell
+TSA,glass,Wan-Alpha,6,0.564129957335,0.112269055628,0.488179602828,0.652166235021,descriptive_small_cell
+TSA,ice,LayerFlow,6,0.46948258653,0.118338391624,0.393477885677,0.565589235392,descriptive_small_cell
+TSA,ice,TransPixeler,6,0.579576953499,0.0882070350416,0.519590258438,0.646971310537,descriptive_small_cell
+TSA,ice,Wan-Alpha,6,0.59505495418,0.132506613506,0.504288887462,0.697416961969,descriptive_small_cell
+TSA,lens_refraction,LayerFlow,6,0.405062785618,0.0469306443318,0.369117972584,0.435963609722,descriptive_small_cell
+TSA,lens_refraction,TransPixeler,6,0.462370813245,0.0398365482259,0.433250476595,0.490143654798,descriptive_small_cell
+TSA,lens_refraction,Wan-Alpha,6,0.510670835198,0.0888232512906,0.448576007461,0.582255900839,descriptive_small_cell
+TSA,particles_aura,LayerFlow,6,0.433690878575,0.19672246174,0.29777194052,0.581687685281,descriptive_small_cell
+TSA,particles_aura,TransPixeler,6,0.498560565104,0.125405693726,0.39519659693,0.576587425359,descriptive_small_cell
+TSA,particles_aura,Wan-Alpha,6,0.580848149212,0.132537092657,0.491616573959,0.681137824838,descriptive_small_cell
+TSA,smoke,LayerFlow,6,0.391547923263,0.0890897635878,0.329450833087,0.455999683246,descriptive_small_cell
+TSA,smoke,TransPixeler,6,0.581989500078,0.12339004454,0.490844844403,0.669991810697,descriptive_small_cell
+TSA,smoke,Wan-Alpha,6,0.713713530492,0.0311332003082,0.691330682823,0.736180603872,descriptive_small_cell
+TSA,water_liquid,LayerFlow,6,0.356783032988,0.0642935295896,0.307342443623,0.396526997692,descriptive_small_cell
+TSA,water_liquid,TransPixeler,6,0.564776626162,0.0465834929794,0.532104977689,0.59719117824,descriptive_small_cell
+TSA,water_liquid,Wan-Alpha,6,0.573379708703,0.10383944025,0.498915630846,0.650464754828,descriptive_small_cell
+DASC,appear_disappear,LayerFlow,5,0.072158400549,0.0259329018599,0.0485891886893,0.0871915353295,descriptive_small_cell
+DASC,appear_disappear,TransPixeler,5,0.0360539192741,0.0373209054214,0.00987656078021,0.0659971546435,descriptive_small_cell
+DASC,appear_disappear,Wan-Alpha,5,0.106518782301,0.0145892448397,0.0974222738314,0.119572056684,descriptive_small_cell
+DASC,appearing,LayerFlow,4,0,0,0,0,descriptive_small_cell
+DASC,appearing,TransPixeler,4,0.000124416307497,0.000248832614994,0,0.00037324892249,descriptive_small_cell
+DASC,appearing,Wan-Alpha,4,0.784407366415,0.208580155292,0.616627054599,0.952187678231,descriptive_small_cell
+DASC,disappearing,LayerFlow,4,0.165754889347,0.0567735618472,0.119055230599,0.212454548094,descriptive_small_cell
+DASC,disappearing,TransPixeler,4,0.00113826604921,0.00226814986601,0,0.00340535940757,descriptive_small_cell
+DASC,disappearing,Wan-Alpha,4,0,0,0,0,descriptive_small_cell
+DASC,dispersing,LayerFlow,4,5.36566286896e-05,0.000107313257379,0,0.000160969886069,descriptive_small_cell
+DASC,dispersing,TransPixeler,4,0.00391524791892,0.00293386602152,0.00125852744059,0.00612982045356,descriptive_small_cell
+DASC,dispersing,Wan-Alpha,4,0.163761957335,0.226322275014,0.0240126033344,0.383982224755,descriptive_small_cell
+DASC,dissolving,LayerFlow,4,0.0548268839278,0.107625124646,0.000251172078206,0.162307174947,descriptive_small_cell
+DASC,dissolving,TransPixeler,4,0.00471318600804,0.00563265045955,0.000937031367835,0.0103390883988,descriptive_small_cell
+DASC,dissolving,Wan-Alpha,4,0.143371166365,0.128002795749,0.0437637942815,0.245872584091,descriptive_small_cell
+DASC,expanding,LayerFlow,4,0,0,0,0,descriptive_small_cell
+DASC,expanding,TransPixeler,4,0.069941203419,0.0882367054042,0.000101757414592,0.139780649423,descriptive_small_cell
+DASC,expanding,Wan-Alpha,4,0.481052339042,0.279419391714,0.212692149491,0.670082992756,descriptive_small_cell
+DASC,flickering,LayerFlow,5,0.585563877945,0.473543923421,0.219610303095,0.936103824939,descriptive_small_cell
+DASC,flickering,TransPixeler,5,0.761582586828,0.31569623557,0.479047822606,0.969492019227,descriptive_small_cell
+DASC,flickering,Wan-Alpha,5,0.189704736202,0.361066330493,0.00514197623332,0.518073109402,descriptive_small_cell
+TA,appear_disappear,LayerFlow,5,0.55,0.410791918129,0.25,0.85,descriptive_small_cell
+TA,appear_disappear,TransPixeler,5,0.7,0.410791918129,0.4,1,descriptive_small_cell
+TA,appear_disappear,Wan-Alpha,5,0.75,0.306186217848,0.5,0.95,descriptive_small_cell
+TA,appearing,LayerFlow,4,0.75,0.353553390593,0.4375,1,descriptive_small_cell
+TA,appearing,TransPixeler,4,0.8125,0.375,0.4375,1,descriptive_small_cell
+TA,appearing,Wan-Alpha,4,0.8125,0.375,0.4375,1,descriptive_small_cell
+TA,articulated_subject,LayerFlow,6,0.75,0.273861278753,0.541666666667,0.916666666667,descriptive_small_cell
+TA,articulated_subject,TransPixeler,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,articulated_subject,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,crystal,LayerFlow,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,crystal,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,crystal,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,disappearing,LayerFlow,4,0.625,0.433012701892,0.25,1,descriptive_small_cell
+TA,disappearing,TransPixeler,4,0.75,0.353553390593,0.4375,1,descriptive_small_cell
+TA,disappearing,Wan-Alpha,4,0.4375,0.375,0.25,0.8125,descriptive_small_cell
+TA,dispersing,LayerFlow,4,1,0,1,1,descriptive_small_cell
+TA,dispersing,TransPixeler,4,0.8125,0.375,0.4375,1,descriptive_small_cell
+TA,dispersing,Wan-Alpha,4,0.8125,0.375,0.4375,1,descriptive_small_cell
+TA,dissolving,LayerFlow,4,0.4375,0.375,0.25,0.8125,descriptive_small_cell
+TA,dissolving,TransPixeler,4,1,0,1,1,descriptive_small_cell
+TA,dissolving,Wan-Alpha,4,0.625,0.433012701892,0.25,1,descriptive_small_cell
+TA,dust,LayerFlow,6,0.833333333333,0.30276503541,0.583333333333,1,descriptive_small_cell
+TA,dust,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,dust,Wan-Alpha,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,expanding,LayerFlow,4,0.8125,0.375,0.4375,1,descriptive_small_cell
+TA,expanding,TransPixeler,4,1,0,1,1,descriptive_small_cell
+TA,expanding,Wan-Alpha,4,1,0,1,1,descriptive_small_cell
+TA,fabric_edge,LayerFlow,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,fabric_edge,TransPixeler,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,fabric_edge,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,feather,LayerFlow,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,feather,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,feather,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,fire,LayerFlow,6,0.833333333333,0.30276503541,0.583333333333,1,descriptive_small_cell
+TA,fire,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,fire,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,flickering,LayerFlow,5,0.7,0.410791918129,0.4,1,descriptive_small_cell
+TA,flickering,TransPixeler,5,1,0,1,1,descriptive_small_cell
+TA,flickering,Wan-Alpha,5,0.85,0.335410196625,0.55,1,descriptive_small_cell
+TA,fog_mist,LayerFlow,6,0.666666666667,0.516397779494,0.333333333333,1,descriptive_small_cell
+TA,fog_mist,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,fog_mist,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,fur,LayerFlow,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,fur,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+TA,fur,Wan-Alpha,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+TA,glass,LayerFlow,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,glass,TransPixeler,6,0.5,0.387298334621,0.25,0.75,descriptive_small_cell
+TA,glass,Wan-Alpha,6,0.625,0.410791918129,0.375,0.875,descriptive_small_cell
+TA,hair,LayerFlow,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,hair,TransPixeler,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,hair,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,ice,LayerFlow,6,0.625,0.410791918129,0.375,0.875,descriptive_small_cell
+TA,ice,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,ice,Wan-Alpha,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,lens_refraction,LayerFlow,6,0.5,0.387298334621,0.25,0.75,descriptive_small_cell
+TA,lens_refraction,TransPixeler,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,lens_refraction,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,living_subject,LayerFlow,6,0.791666666667,0.292261298613,0.541666666667,0.958333333333,descriptive_small_cell
+TA,living_subject,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,living_subject,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,particles_aura,LayerFlow,6,0.833333333333,0.408248290464,0.5,1,descriptive_small_cell
+TA,particles_aura,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+TA,particles_aura,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,plant_fine_edge,LayerFlow,6,1,0,1,1,descriptive_small_cell
+TA,plant_fine_edge,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,plant_fine_edge,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,rigid_object,LayerFlow,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,rigid_object,TransPixeler,6,0.708333333333,0.367990036097,0.458333333333,0.958333333333,descriptive_small_cell
+TA,rigid_object,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,rotating_object,LayerFlow,6,0.583333333333,0.376386326355,0.333333333333,0.833333333333,descriptive_small_cell
+TA,rotating_object,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,rotating_object,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,simple_moving_object,LayerFlow,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+TA,simple_moving_object,TransPixeler,6,0.833333333333,0.30276503541,0.583333333333,1,descriptive_small_cell
+TA,simple_moving_object,Wan-Alpha,6,0.75,0.387298334621,0.5,1,descriptive_small_cell
+TA,smoke,LayerFlow,6,1,0,1,1,descriptive_small_cell
+TA,smoke,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,smoke,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+TA,water_liquid,LayerFlow,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+TA,water_liquid,TransPixeler,6,1,0,1,1,descriptive_small_cell
+TA,water_liquid,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+Naturalness,appear_disappear,LayerFlow,5,0.9,0.136930639376,0.8,1,descriptive_small_cell
+Naturalness,appear_disappear,TransPixeler,5,0.95,0.111803398875,0.85,1,descriptive_small_cell
+Naturalness,appear_disappear,Wan-Alpha,5,0.95,0.111803398875,0.85,1,descriptive_small_cell
+Naturalness,appearing,LayerFlow,4,0.9375,0.125,0.8125,1,descriptive_small_cell
+Naturalness,appearing,TransPixeler,4,0.875,0.25,0.625,1,descriptive_small_cell
+Naturalness,appearing,Wan-Alpha,4,0.8125,0.239356776939,0.625,1,descriptive_small_cell
+Naturalness,articulated_subject,LayerFlow,6,0.708333333333,0.245798020063,0.541666666667,0.875,descriptive_small_cell
+Naturalness,articulated_subject,TransPixeler,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,articulated_subject,Wan-Alpha,6,0.833333333333,0.129099444874,0.75,0.916666666667,descriptive_small_cell
+Naturalness,crystal,LayerFlow,6,0.875,0.209165006634,0.708333333333,1,descriptive_small_cell
+Naturalness,crystal,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,crystal,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,disappearing,LayerFlow,4,0.8125,0.239356776939,0.625,1,descriptive_small_cell
+Naturalness,disappearing,TransPixeler,4,0.8125,0.239356776939,0.625,1,descriptive_small_cell
+Naturalness,disappearing,Wan-Alpha,4,0.9375,0.125,0.8125,1,descriptive_small_cell
+Naturalness,dispersing,LayerFlow,4,0.8125,0.125,0.75,0.9375,descriptive_small_cell
+Naturalness,dispersing,TransPixeler,4,1,0,1,1,descriptive_small_cell
+Naturalness,dispersing,Wan-Alpha,4,0.8125,0.239356776939,0.625,1,descriptive_small_cell
+Naturalness,dissolving,LayerFlow,4,0.9375,0.125,0.8125,1,descriptive_small_cell
+Naturalness,dissolving,TransPixeler,4,0.875,0.25,0.625,1,descriptive_small_cell
+Naturalness,dissolving,Wan-Alpha,4,0.75,0.204124145232,0.5625,0.9375,descriptive_small_cell
+Naturalness,dust,LayerFlow,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,dust,TransPixeler,6,0.833333333333,0.204124145232,0.666666666667,0.958333333333,descriptive_small_cell
+Naturalness,dust,Wan-Alpha,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,expanding,LayerFlow,4,0.9375,0.125,0.8125,1,descriptive_small_cell
+Naturalness,expanding,TransPixeler,4,1,0,1,1,descriptive_small_cell
+Naturalness,expanding,Wan-Alpha,4,0.75,0.288675134595,0.5,1,descriptive_small_cell
+Naturalness,fabric_edge,LayerFlow,6,0.833333333333,0.258198889747,0.666666666667,1,descriptive_small_cell
+Naturalness,fabric_edge,TransPixeler,6,0.875,0.209165006634,0.708333333333,1,descriptive_small_cell
+Naturalness,fabric_edge,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,feather,LayerFlow,6,0.791666666667,0.245798020063,0.625,0.958333333333,descriptive_small_cell
+Naturalness,feather,TransPixeler,6,1,0,1,1,descriptive_small_cell
+Naturalness,feather,Wan-Alpha,6,0.916666666667,0.204124145232,0.75,1,descriptive_small_cell
+Naturalness,fire,LayerFlow,6,0.625,0.136930639376,0.541666666667,0.708333333333,descriptive_small_cell
+Naturalness,fire,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,fire,Wan-Alpha,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,flickering,LayerFlow,5,0.9,0.136930639376,0.8,1,descriptive_small_cell
+Naturalness,flickering,TransPixeler,5,0.95,0.111803398875,0.85,1,descriptive_small_cell
+Naturalness,flickering,Wan-Alpha,5,0.8,0.273861278753,0.6,1,descriptive_small_cell
+Naturalness,fog_mist,LayerFlow,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,fog_mist,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,fog_mist,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,fur,LayerFlow,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,fur,TransPixeler,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,fur,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,glass,LayerFlow,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,glass,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,glass,Wan-Alpha,6,0.875,0.209165006634,0.708333333333,1,descriptive_small_cell
+Naturalness,hair,LayerFlow,6,0.833333333333,0.204124145232,0.666666666667,0.958333333333,descriptive_small_cell
+Naturalness,hair,TransPixeler,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,hair,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,ice,LayerFlow,6,1,0,1,1,descriptive_small_cell
+Naturalness,ice,TransPixeler,6,0.875,0.209165006634,0.708333333333,1,descriptive_small_cell
+Naturalness,ice,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,lens_refraction,LayerFlow,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,lens_refraction,TransPixeler,6,0.916666666667,0.204124145232,0.75,1,descriptive_small_cell
+Naturalness,lens_refraction,Wan-Alpha,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Naturalness,living_subject,LayerFlow,6,0.708333333333,0.245798020063,0.541666666667,0.875,descriptive_small_cell
+Naturalness,living_subject,TransPixeler,6,0.791666666667,0.188193163177,0.666666666667,0.916666666667,descriptive_small_cell
+Naturalness,living_subject,Wan-Alpha,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,particles_aura,LayerFlow,6,0.833333333333,0.204124145232,0.666666666667,0.958333333333,descriptive_small_cell
+Naturalness,particles_aura,TransPixeler,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,particles_aura,Wan-Alpha,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,plant_fine_edge,LayerFlow,6,1,0,1,1,descriptive_small_cell
+Naturalness,plant_fine_edge,TransPixeler,6,1,0,1,1,descriptive_small_cell
+Naturalness,plant_fine_edge,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,rigid_object,LayerFlow,6,0.875,0.209165006634,0.708333333333,1,descriptive_small_cell
+Naturalness,rigid_object,TransPixeler,6,1,0,1,1,descriptive_small_cell
+Naturalness,rigid_object,Wan-Alpha,6,0.875,0.306186217848,0.625,1,descriptive_small_cell
+Naturalness,rotating_object,LayerFlow,6,0.916666666667,0.204124145232,0.75,1,descriptive_small_cell
+Naturalness,rotating_object,TransPixeler,6,0.916666666667,0.129099444874,0.833333333333,1,descriptive_small_cell
+Naturalness,rotating_object,Wan-Alpha,6,0.916666666667,0.204124145232,0.75,1,descriptive_small_cell
+Naturalness,simple_moving_object,LayerFlow,6,0.5,0.22360679775,0.333333333333,0.666666666667,descriptive_small_cell
+Naturalness,simple_moving_object,TransPixeler,6,0.833333333333,0.204124145232,0.666666666667,0.958333333333,descriptive_small_cell
+Naturalness,simple_moving_object,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,smoke,LayerFlow,6,0.875,0.136930639376,0.791666666667,0.958333333333,descriptive_small_cell
+Naturalness,smoke,TransPixeler,6,1,0,1,1,descriptive_small_cell
+Naturalness,smoke,Wan-Alpha,6,1,0,1,1,descriptive_small_cell
+Naturalness,water_liquid,LayerFlow,6,0.791666666667,0.188193163177,0.666666666667,0.916666666667,descriptive_small_cell
+Naturalness,water_liquid,TransPixeler,6,0.875,0.136930639376,0.791666666667,0.958333333333,descriptive_small_cell
+Naturalness,water_liquid,Wan-Alpha,6,0.958333333333,0.102062072616,0.875,1,descriptive_small_cell
+Aesthetic Quality,appear_disappear,LayerFlow,5,0.347373324633,0.0713319286794,0.290461087227,0.405140984058,descriptive_small_cell
+Aesthetic Quality,appear_disappear,TransPixeler,5,0.344494265318,0.0795957531075,0.284021687508,0.404966843128,descriptive_small_cell
+Aesthetic Quality,appear_disappear,Wan-Alpha,5,0.460006380081,0.103908635521,0.380813217163,0.542834067345,descriptive_small_cell
+Aesthetic Quality,appearing,LayerFlow,4,0.393732063472,0.0750754728267,0.332311809063,0.455152317882,descriptive_small_cell
+Aesthetic Quality,appearing,TransPixeler,4,0.463479459286,0.0900688778062,0.377038568258,0.537072449923,descriptive_small_cell
+Aesthetic Quality,appearing,Wan-Alpha,4,0.553556680679,0.0543499016135,0.503543078899,0.600918829441,descriptive_small_cell
+Aesthetic Quality,articulated_subject,LayerFlow,6,0.540389478207,0.0777409977621,0.483581016461,0.597197939952,descriptive_small_cell
+Aesthetic Quality,articulated_subject,TransPixeler,6,0.594626545906,0.0496040586764,0.558103640874,0.628738005956,descriptive_small_cell
+Aesthetic Quality,articulated_subject,Wan-Alpha,6,0.613525663813,0.0805965416426,0.553524742524,0.669609665871,descriptive_small_cell
+Aesthetic Quality,crystal,LayerFlow,6,0.445134937763,0.0127852921855,0.435716035838,0.453834672769,descriptive_small_cell
+Aesthetic Quality,crystal,TransPixeler,6,0.482377911607,0.0819384073628,0.42396967113,0.5425196141,descriptive_small_cell
+Aesthetic Quality,crystal,Wan-Alpha,6,0.567185943325,0.0721670631473,0.513126030564,0.617456376553,descriptive_small_cell
+Aesthetic Quality,disappearing,LayerFlow,4,0.328202463686,0.0392263414674,0.293366864324,0.361303247511,descriptive_small_cell
+Aesthetic Quality,disappearing,TransPixeler,4,0.396476514637,0.0549071479074,0.348942436278,0.444459140301,descriptive_small_cell
+Aesthetic Quality,disappearing,Wan-Alpha,4,0.41037042439,0.0596353729142,0.35750605911,0.465526126325,descriptive_small_cell
+Aesthetic Quality,dispersing,LayerFlow,4,0.328835092485,0.0107744611384,0.318075940013,0.334562093019,descriptive_small_cell
+Aesthetic Quality,dispersing,TransPixeler,4,0.415425166488,0.0725886486871,0.352488473058,0.469414427876,descriptive_small_cell
+Aesthetic Quality,dispersing,Wan-Alpha,4,0.383852854371,0.0302291340549,0.357875883579,0.409829825163,descriptive_small_cell
+Aesthetic Quality,dissolving,LayerFlow,4,0.381434477866,0.0751458403703,0.31764575839,0.453238405287,descriptive_small_cell
+Aesthetic Quality,dissolving,TransPixeler,4,0.459492646158,0.134782024255,0.364735260606,0.581363976002,descriptive_small_cell
+Aesthetic Quality,dissolving,Wan-Alpha,4,0.500643208623,0.105288216853,0.410168021917,0.591118395329,descriptive_small_cell
+Aesthetic Quality,dust,LayerFlow,6,0.340359936158,0.0564859015568,0.301470264792,0.386512055993,descriptive_small_cell
+Aesthetic Quality,dust,TransPixeler,6,0.380067239205,0.080507494565,0.339487065872,0.447369545698,descriptive_small_cell
+Aesthetic Quality,dust,Wan-Alpha,6,0.415797635913,0.100911025602,0.350735892852,0.496140970911,descriptive_small_cell
+Aesthetic Quality,expanding,LayerFlow,4,0.38719817996,0.0710733915581,0.332426972687,0.446558751166,descriptive_small_cell
+Aesthetic Quality,expanding,TransPixeler,4,0.407099671662,0.0667427441054,0.351187430322,0.457682996988,descriptive_small_cell
+Aesthetic Quality,expanding,Wan-Alpha,4,0.498131595552,0.05527374289,0.453681230545,0.547253631055,descriptive_small_cell
+Aesthetic Quality,fabric_edge,LayerFlow,6,0.315422276656,0.0249320881746,0.296731591225,0.333532551924,descriptive_small_cell
+Aesthetic Quality,fabric_edge,TransPixeler,6,0.352969234188,0.0679969828862,0.300822695096,0.397918487589,descriptive_small_cell
+Aesthetic Quality,fabric_edge,Wan-Alpha,6,0.446483751138,0.0733687170085,0.397275298834,0.502258270979,descriptive_small_cell
+Aesthetic Quality,feather,LayerFlow,6,0.407672459881,0.0595867643857,0.363126784563,0.44778752327,descriptive_small_cell
+Aesthetic Quality,feather,TransPixeler,6,0.470098127921,0.0802454374145,0.41130939126,0.526699364185,descriptive_small_cell
+Aesthetic Quality,feather,Wan-Alpha,6,0.534705420335,0.0388382861434,0.503180245558,0.558622976144,descriptive_small_cell
+Aesthetic Quality,fire,LayerFlow,6,0.377900431554,0.0486873512932,0.33956349194,0.410727694631,descriptive_small_cell
+Aesthetic Quality,fire,TransPixeler,6,0.525449896852,0.0497561603004,0.48563947777,0.558336178462,descriptive_small_cell
+Aesthetic Quality,fire,Wan-Alpha,6,0.535365631183,0.0993831525243,0.465791309873,0.609330937266,descriptive_small_cell
+Aesthetic Quality,flickering,LayerFlow,5,0.366625058651,0.060788762449,0.322962975502,0.418838715553,descriptive_small_cell
+Aesthetic Quality,flickering,TransPixeler,5,0.410445070267,0.0503694161145,0.373283547163,0.452650260925,descriptive_small_cell
+Aesthetic Quality,flickering,Wan-Alpha,5,0.562814545631,0.0804935116256,0.503396952152,0.622232139111,descriptive_small_cell
+Aesthetic Quality,fog_mist,LayerFlow,6,0.329567089677,0.0490327366639,0.291237838442,0.364899680018,descriptive_small_cell
+Aesthetic Quality,fog_mist,TransPixeler,6,0.387851883968,0.050048382624,0.351600448291,0.422058125337,descriptive_small_cell
+Aesthetic Quality,fog_mist,Wan-Alpha,6,0.370297128956,0.0500572136256,0.335261980693,0.407327392325,descriptive_small_cell
+Aesthetic Quality,fur,LayerFlow,6,0.563293645779,0.0622406535943,0.513805220524,0.601691236099,descriptive_small_cell
+Aesthetic Quality,fur,TransPixeler,6,0.606681515773,0.0591622913937,0.566299774001,0.650437215964,descriptive_small_cell
+Aesthetic Quality,fur,Wan-Alpha,6,0.610192994277,0.0308458994753,0.588401044408,0.633487363656,descriptive_small_cell
+Aesthetic Quality,glass,LayerFlow,6,0.462171042959,0.0959509941596,0.393969625235,0.531999013697,descriptive_small_cell
+Aesthetic Quality,glass,TransPixeler,6,0.480769927303,0.0862255512706,0.422775288423,0.546827102701,descriptive_small_cell
+Aesthetic Quality,glass,Wan-Alpha,6,0.522001191974,0.0899557466554,0.460080285867,0.591480861108,descriptive_small_cell
+Aesthetic Quality,hair,LayerFlow,6,0.369679669539,0.0844222085745,0.312643994888,0.43374077479,descriptive_small_cell
+Aesthetic Quality,hair,TransPixeler,6,0.430643975735,0.0973568279162,0.360282227397,0.50275798142,descriptive_small_cell
+Aesthetic Quality,hair,Wan-Alpha,6,0.480453009407,0.0890065608547,0.416745747129,0.544240007798,descriptive_small_cell
+Aesthetic Quality,ice,LayerFlow,6,0.410374229153,0.106436272177,0.338528946042,0.495329032342,descriptive_small_cell
+Aesthetic Quality,ice,TransPixeler,6,0.429783840974,0.11059017707,0.354119732976,0.507610216737,descriptive_small_cell
+Aesthetic Quality,ice,Wan-Alpha,6,0.518395185471,0.11525884318,0.433888137341,0.602902233601,descriptive_small_cell
+Aesthetic Quality,lens_refraction,LayerFlow,6,0.385866329074,0.0718519707736,0.338363602757,0.440078362823,descriptive_small_cell
+Aesthetic Quality,lens_refraction,TransPixeler,6,0.420130337278,0.101691423652,0.347477490703,0.494327262044,descriptive_small_cell
+Aesthetic Quality,lens_refraction,Wan-Alpha,6,0.487670063972,0.0754066833712,0.432924042145,0.540517757336,descriptive_small_cell
+Aesthetic Quality,living_subject,LayerFlow,6,0.54846500357,0.0911640614721,0.48018326362,0.609234114488,descriptive_small_cell
+Aesthetic Quality,living_subject,TransPixeler,6,0.623812268178,0.0632083177093,0.574690669775,0.666771312555,descriptive_small_cell
+Aesthetic Quality,living_subject,Wan-Alpha,6,0.608625253042,0.0295021340813,0.587422629197,0.630207329988,descriptive_small_cell
+Aesthetic Quality,particles_aura,LayerFlow,6,0.330754712224,0.0443730607809,0.298731530706,0.362777893742,descriptive_small_cell
+Aesthetic Quality,particles_aura,TransPixeler,6,0.382719149192,0.0539292997191,0.344719027479,0.42249391973,descriptive_small_cell
+Aesthetic Quality,particles_aura,Wan-Alpha,6,0.507550100485,0.0814818761915,0.448782265186,0.5633319815,descriptive_small_cell
+Aesthetic Quality,plant_fine_edge,LayerFlow,6,0.445418337981,0.0828209965592,0.383511940638,0.500478456418,descriptive_small_cell
+Aesthetic Quality,plant_fine_edge,TransPixeler,6,0.56314257284,0.0435632610414,0.530593112111,0.593831300735,descriptive_small_cell
+Aesthetic Quality,plant_fine_edge,Wan-Alpha,6,0.553166498741,0.062366271564,0.508873263995,0.602178126574,descriptive_small_cell
+Aesthetic Quality,rigid_object,LayerFlow,6,0.491809248924,0.090979604566,0.424493273099,0.555467277765,descriptive_small_cell
+Aesthetic Quality,rigid_object,TransPixeler,6,0.57166557014,0.0530046039035,0.532341137528,0.607809414466,descriptive_small_cell
+Aesthetic Quality,rigid_object,Wan-Alpha,6,0.612981885672,0.053011949298,0.57420672973,0.648293106755,descriptive_small_cell
+Aesthetic Quality,rotating_object,LayerFlow,6,0.420731897155,0.120857255373,0.342396348715,0.515800933043,descriptive_small_cell
+Aesthetic Quality,rotating_object,TransPixeler,6,0.519305383166,0.0977742290257,0.44495263199,0.586989800135,descriptive_small_cell
+Aesthetic Quality,rotating_object,Wan-Alpha,6,0.594753454129,0.0380340920311,0.564950853586,0.619448661804,descriptive_small_cell
+Aesthetic Quality,simple_moving_object,LayerFlow,6,0.460659856598,0.0537413303438,0.426503395041,0.503957872589,descriptive_small_cell
+Aesthetic Quality,simple_moving_object,TransPixeler,6,0.557635198037,0.0970288678824,0.486045271158,0.628613700469,descriptive_small_cell
+Aesthetic Quality,simple_moving_object,Wan-Alpha,6,0.591962575912,0.10011343486,0.512151072423,0.655624161164,descriptive_small_cell
+Aesthetic Quality,smoke,LayerFlow,6,0.330181837082,0.0338966554876,0.305930744981,0.35616410772,descriptive_small_cell
+Aesthetic Quality,smoke,TransPixeler,6,0.369274958968,0.0890373812987,0.309193149209,0.437683249513,descriptive_small_cell
+Aesthetic Quality,smoke,Wan-Alpha,6,0.451547662417,0.0268166764266,0.432996367415,0.473174626629,descriptive_small_cell
+Aesthetic Quality,water_liquid,LayerFlow,6,0.356689234575,0.0542246261413,0.315234959126,0.393490026395,descriptive_small_cell
+Aesthetic Quality,water_liquid,TransPixeler,6,0.40746700267,0.0321222384929,0.385703230898,0.430332874258,descriptive_small_cell
+Aesthetic Quality,water_liquid,Wan-Alpha,6,0.487040971716,0.0731142630067,0.429228370388,0.537388652563,descriptive_small_cell
+Motion Smoothness,articulated_subject,LayerFlow,6,0.950386725729,0.0307297949726,0.925181661541,0.968135634514,descriptive_small_cell
+Motion Smoothness,articulated_subject,TransPixeler,6,0.984678408786,0.00975396153629,0.977010155503,0.991105718522,descriptive_small_cell
+Motion Smoothness,articulated_subject,Wan-Alpha,6,0.993591169698,0.00225780665373,0.99181969183,0.994962415419,descriptive_small_cell
+Motion Smoothness,crystal,LayerFlow,6,0.970899394171,0.00781947069662,0.964966243004,0.97630751897,descriptive_small_cell
+Motion Smoothness,crystal,TransPixeler,6,0.979076312161,0.0108314250418,0.971304885805,0.986847738517,descriptive_small_cell
+Motion Smoothness,crystal,Wan-Alpha,6,0.99381270731,0.00127801585603,0.992985725849,0.994828306644,descriptive_small_cell
+Motion Smoothness,dust,LayerFlow,6,0.976239471483,0.0111410731311,0.967108606367,0.982623378891,descriptive_small_cell
+Motion Smoothness,dust,TransPixeler,6,0.980119647936,0.0149235217464,0.968935735339,0.99065449957,descriptive_small_cell
+Motion Smoothness,dust,Wan-Alpha,6,0.995155440751,0.000877249861646,0.994495069041,0.995771652038,descriptive_small_cell
+Motion Smoothness,fabric_edge,LayerFlow,6,0.964658861821,0.0194698500719,0.948597649091,0.976002362995,descriptive_small_cell
+Motion Smoothness,fabric_edge,TransPixeler,6,0.99118255211,0.00595839911053,0.98633183236,0.994655848978,descriptive_small_cell
+Motion Smoothness,fabric_edge,Wan-Alpha,6,0.994160025623,0.00156802961055,0.993076821683,0.995312375812,descriptive_small_cell
+Motion Smoothness,feather,LayerFlow,6,0.946515741893,0.0478749016583,0.907227917221,0.97486659943,descriptive_small_cell
+Motion Smoothness,feather,TransPixeler,6,0.984603382544,0.0117183092994,0.975077968932,0.992018527704,descriptive_small_cell
+Motion Smoothness,feather,Wan-Alpha,6,0.991020993094,0.00553425188259,0.986609952983,0.994565979427,descriptive_small_cell
+Motion Smoothness,fire,LayerFlow,6,0.912438673708,0.053132446126,0.872089685656,0.949061804353,descriptive_small_cell
+Motion Smoothness,fire,TransPixeler,6,0.975965736706,0.0181341158961,0.96179986623,0.987920520279,descriptive_small_cell
+Motion Smoothness,fire,Wan-Alpha,6,0.988214033376,0.00693288754595,0.98287931173,0.992690769955,descriptive_small_cell
+Motion Smoothness,fog_mist,LayerFlow,6,0.979856345676,0.00230459840458,0.978176133777,0.981501073024,descriptive_small_cell
+Motion Smoothness,fog_mist,TransPixeler,6,0.993993767363,0.00295535563393,0.991708222023,0.995829171188,descriptive_small_cell
+Motion Smoothness,fog_mist,Wan-Alpha,6,0.99616778652,7.18918036261e-05,0.996113112709,0.9962160284,descriptive_small_cell
+Motion Smoothness,fur,LayerFlow,6,0.959386521841,0.0139199984308,0.949892111834,0.970062618064,descriptive_small_cell
+Motion Smoothness,fur,TransPixeler,6,0.987477927938,0.00686057925747,0.98223225867,0.991808507431,descriptive_small_cell
+Motion Smoothness,fur,Wan-Alpha,6,0.993100119523,0.00137717286515,0.99215897151,0.994147771892,descriptive_small_cell
+Motion Smoothness,glass,LayerFlow,6,0.976546741266,0.00591007203256,0.972019705735,0.980437160126,descriptive_small_cell
+Motion Smoothness,glass,TransPixeler,6,0.985808943305,0.0109836457508,0.976874285491,0.99316498585,descriptive_small_cell
+Motion Smoothness,glass,Wan-Alpha,6,0.994272789183,0.00206224379615,0.9926015942,0.995534205207,descriptive_small_cell
+Motion Smoothness,hair,LayerFlow,6,0.953776597046,0.0236282981491,0.935417032026,0.969781787278,descriptive_small_cell
+Motion Smoothness,hair,TransPixeler,6,0.985139060717,0.0193556608883,0.969285224018,0.993480832804,descriptive_small_cell
+Motion Smoothness,hair,Wan-Alpha,6,0.994014892119,0.000873411949689,0.993375991523,0.994693115029,descriptive_small_cell
+Motion Smoothness,ice,LayerFlow,6,0.976675543996,0.00230628467624,0.974999673095,0.978289129862,descriptive_small_cell
+Motion Smoothness,ice,TransPixeler,6,0.979362107317,0.0156747246628,0.967945586182,0.990409461238,descriptive_small_cell
+Motion Smoothness,ice,Wan-Alpha,6,0.993453867697,0.00272006577605,0.991356779028,0.995220517901,descriptive_small_cell
+Motion Smoothness,lens_refraction,LayerFlow,6,0.972896535955,0.0148811357644,0.960662342419,0.9815039461,descriptive_small_cell
+Motion Smoothness,lens_refraction,TransPixeler,6,0.985988446999,0.0220551957003,0.96782578587,0.995697213865,descriptive_small_cell
+Motion Smoothness,lens_refraction,Wan-Alpha,6,0.994288842132,0.00173387154057,0.992876868855,0.995333262999,descriptive_small_cell
+Motion Smoothness,living_subject,LayerFlow,6,0.961437703978,0.0150414006985,0.94872080203,0.96963241427,descriptive_small_cell
+Motion Smoothness,living_subject,TransPixeler,6,0.980542474925,0.00993682417556,0.973697785544,0.987500380199,descriptive_small_cell
+Motion Smoothness,living_subject,Wan-Alpha,6,0.989347547507,0.00523888587252,0.985071878494,0.992299185058,descriptive_small_cell
+Motion Smoothness,particles_aura,LayerFlow,6,0.978997556674,0.00441964532139,0.975906357798,0.982224989662,descriptive_small_cell
+Motion Smoothness,particles_aura,TransPixeler,6,0.979152843609,0.016063527913,0.966089332904,0.989171079188,descriptive_small_cell
+Motion Smoothness,particles_aura,Wan-Alpha,6,0.995502749248,0.00104711254811,0.994626155426,0.996089988696,descriptive_small_cell
+Motion Smoothness,plant_fine_edge,LayerFlow,6,0.964964345152,0.017688975883,0.950414374618,0.974561109166,descriptive_small_cell
+Motion Smoothness,plant_fine_edge,TransPixeler,6,0.984262987152,0.0136566298317,0.973216567388,0.993084408429,descriptive_small_cell
+Motion Smoothness,plant_fine_edge,Wan-Alpha,6,0.992034524548,0.0044639740177,0.988268765454,0.994361264658,descriptive_small_cell
+Motion Smoothness,rigid_object,LayerFlow,6,0.966459653923,0.0171493048674,0.953275698461,0.977880408619,descriptive_small_cell
+Motion Smoothness,rigid_object,TransPixeler,6,0.989004322717,0.0079827262544,0.982904530549,0.994378752208,descriptive_small_cell
+Motion Smoothness,rigid_object,Wan-Alpha,6,0.995156572763,0.000662823027517,0.994641066548,0.995609946589,descriptive_small_cell
+Motion Smoothness,rotating_object,LayerFlow,6,0.966948889368,0.0173484512828,0.952251857868,0.976584612137,descriptive_small_cell
+Motion Smoothness,rotating_object,TransPixeler,6,0.979264827909,0.0153520521844,0.967361732141,0.989665018271,descriptive_small_cell
+Motion Smoothness,rotating_object,Wan-Alpha,6,0.992291079408,0.00599010993812,0.98729611177,0.995331499421,descriptive_small_cell
+Motion Smoothness,simple_moving_object,LayerFlow,6,0.935721583091,0.0337277033339,0.911794403397,0.959697583187,descriptive_small_cell
+Motion Smoothness,simple_moving_object,TransPixeler,6,0.975428141408,0.0239432521672,0.956182896577,0.990977389039,descriptive_small_cell
+Motion Smoothness,simple_moving_object,Wan-Alpha,6,0.990365908426,0.00819198484139,0.98363222452,0.994841082073,descriptive_small_cell
+Motion Smoothness,smoke,LayerFlow,6,0.973391867241,0.00518046956929,0.969865846017,0.977374063952,descriptive_small_cell
+Motion Smoothness,smoke,TransPixeler,6,0.980775111202,0.0119165720094,0.971741218581,0.988845154253,descriptive_small_cell
+Motion Smoothness,smoke,Wan-Alpha,6,0.995610266921,0.000323865163935,0.995378699795,0.995841716506,descriptive_small_cell
+Motion Smoothness,water_liquid,LayerFlow,6,0.973179983426,0.00676451514085,0.967599945628,0.977299131008,descriptive_small_cell
+Motion Smoothness,water_liquid,TransPixeler,6,0.970131676166,0.0204981628822,0.953661746514,0.9828773394,descriptive_small_cell
+Motion Smoothness,water_liquid,Wan-Alpha,6,0.995337001158,0.000534584870836,0.99494413528,0.995713343992,descriptive_small_cell
+Temporal Flickering,articulated_subject,LayerFlow,6,0.949354169571,0.0337562553751,0.921651142719,0.969532760296,descriptive_small_cell
+Temporal Flickering,articulated_subject,TransPixeler,6,0.983726931582,0.0138797026768,0.972003736215,0.992906777773,descriptive_small_cell
+Temporal Flickering,articulated_subject,Wan-Alpha,6,0.993153867457,0.00562446280819,0.988532814832,0.99637612642,descriptive_small_cell
+Temporal Flickering,crystal,LayerFlow,6,0.97492838124,0.00922371454289,0.968026407092,0.981116442899,descriptive_small_cell
+Temporal Flickering,crystal,TransPixeler,6,0.975685753074,0.00897000619162,0.969484789418,0.98222502805,descriptive_small_cell
+Temporal Flickering,crystal,Wan-Alpha,6,0.992047628721,0.00481237386868,0.988639599435,0.995390449903,descriptive_small_cell
+Temporal Flickering,dust,LayerFlow,5,0.974564347735,0.0154919884887,0.960763055016,0.985334149155,descriptive_small_cell
+Temporal Flickering,dust,TransPixeler,5,0.977377440509,0.0184662128238,0.960989678888,0.990465882432,descriptive_small_cell
+Temporal Flickering,dust,Wan-Alpha,5,0.993470415461,0.00469809155632,0.989539533316,0.996823524868,descriptive_small_cell
+Temporal Flickering,fabric_edge,LayerFlow,6,0.96042840808,0.0233739696055,0.941834169276,0.975533216452,descriptive_small_cell
+Temporal Flickering,fabric_edge,TransPixeler,6,0.987892606952,0.00994841617,0.98000430344,0.994064934776,descriptive_small_cell
+Temporal Flickering,fabric_edge,Wan-Alpha,6,0.991330816232,0.0039269287423,0.988454359497,0.993879840732,descriptive_small_cell
+Temporal Flickering,feather,LayerFlow,6,0.946876000735,0.0557323880966,0.901808007247,0.979310512543,descriptive_small_cell
+Temporal Flickering,feather,TransPixeler,6,0.977299194331,0.0139193824061,0.967999473896,0.988370429256,descriptive_small_cell
+Temporal Flickering,feather,Wan-Alpha,6,0.989990186925,0.00766958442697,0.983722866439,0.994546249411,descriptive_small_cell
+Temporal Flickering,fog_mist,LayerFlow,5,0.982366515889,0.00141816071246,0.981211158154,0.983426733204,descriptive_small_cell
+Temporal Flickering,fog_mist,TransPixeler,5,0.99030779128,0.00503059157217,0.986195346514,0.994079644727,descriptive_small_cell
+Temporal Flickering,fog_mist,Wan-Alpha,5,0.997066227011,0.00109173527685,0.996203969179,0.997928484842,descriptive_small_cell
+Temporal Flickering,fur,LayerFlow,6,0.946800742742,0.0207852366965,0.933878807616,0.963969669155,descriptive_small_cell
+Temporal Flickering,fur,TransPixeler,6,0.981991947944,0.0107893810525,0.973815519358,0.989453309034,descriptive_small_cell
+Temporal Flickering,fur,Wan-Alpha,6,0.991287503601,0.00197023155455,0.989955664149,0.992814015641,descriptive_small_cell
+Temporal Flickering,glass,LayerFlow,6,0.977636754435,0.00951897469205,0.970815212275,0.984046484298,descriptive_small_cell
+Temporal Flickering,glass,TransPixeler,6,0.980650151864,0.0130469360675,0.971369225059,0.989931078669,descriptive_small_cell
+Temporal Flickering,glass,Wan-Alpha,6,0.994442707729,0.00299425716868,0.992219204607,0.996490909149,descriptive_small_cell
+Temporal Flickering,hair,LayerFlow,6,0.949193914887,0.0252525132639,0.929869781444,0.966665760988,descriptive_small_cell
+Temporal Flickering,hair,TransPixeler,6,0.978232429853,0.0219972892203,0.959861156208,0.989716919419,descriptive_small_cell
+Temporal Flickering,hair,Wan-Alpha,6,0.98715889376,0.00649129866107,0.982074205081,0.991186353895,descriptive_small_cell
+Temporal Flickering,ice,LayerFlow,6,0.97655508565,0.00763635707873,0.970856633841,0.981690090155,descriptive_small_cell
+Temporal Flickering,ice,TransPixeler,6,0.976824174261,0.0161647951592,0.965007777308,0.988640571215,descriptive_small_cell
+Temporal Flickering,ice,Wan-Alpha,6,0.991779278404,0.00651838059877,0.986838139311,0.996132377706,descriptive_small_cell
+Temporal Flickering,lens_refraction,LayerFlow,6,0.976554009494,0.0140679734308,0.96471121654,0.98467297741,descriptive_small_cell
+Temporal Flickering,lens_refraction,TransPixeler,6,0.982993001953,0.0280613115291,0.95989259832,0.995598326711,descriptive_small_cell
+Temporal Flickering,lens_refraction,Wan-Alpha,6,0.99443932647,0.00362195444358,0.991526018638,0.99676148907,descriptive_small_cell
+Temporal Flickering,living_subject,LayerFlow,6,0.955455181022,0.0165693458232,0.942863038007,0.967062591727,descriptive_small_cell
+Temporal Flickering,living_subject,TransPixeler,6,0.973203872388,0.0141302237936,0.963852534575,0.984219822541,descriptive_small_cell
+Temporal Flickering,living_subject,Wan-Alpha,6,0.986190448945,0.00699553182048,0.980685705453,0.990954772164,descriptive_small_cell
+Temporal Flickering,plant_fine_edge,LayerFlow,6,0.964303732853,0.02089924546,0.947772757524,0.978253705829,descriptive_small_cell
+Temporal Flickering,plant_fine_edge,TransPixeler,6,0.97730043733,0.0204030647917,0.962485232774,0.991200366519,descriptive_small_cell
+Temporal Flickering,plant_fine_edge,Wan-Alpha,6,0.986133029765,0.0128772592166,0.975517256899,0.9929894579,descriptive_small_cell
+Temporal Flickering,rigid_object,LayerFlow,6,0.9612831337,0.0290565717048,0.938104262383,0.979620182125,descriptive_small_cell
+Temporal Flickering,rigid_object,TransPixeler,6,0.984190272628,0.0134870390836,0.974795615439,0.993593969824,descriptive_small_cell
+Temporal Flickering,rigid_object,Wan-Alpha,6,0.993511039408,0.00416553655326,0.990307674377,0.996223690463,descriptive_small_cell
+Temporal Flickering,rotating_object,LayerFlow,6,0.96871938051,0.0211242871655,0.951607858122,0.98136580006,descriptive_small_cell
+Temporal Flickering,rotating_object,TransPixeler,6,0.974423433908,0.0136535321999,0.965049522687,0.983932128763,descriptive_small_cell
+Temporal Flickering,rotating_object,Wan-Alpha,6,0.987302008291,0.00824050812821,0.981362291567,0.993241725015,descriptive_small_cell
+Temporal Flickering,simple_moving_object,LayerFlow,6,0.928562623691,0.0352169475623,0.904942124809,0.954913076388,descriptive_small_cell
+Temporal Flickering,simple_moving_object,TransPixeler,6,0.959800512884,0.036857796205,0.931385185516,0.984277324895,descriptive_small_cell
+Temporal Flickering,simple_moving_object,Wan-Alpha,6,0.986088897512,0.0152031206556,0.973440361568,0.993748539803,descriptive_small_cell
+Temporal Flickering,smoke,LayerFlow,6,0.973298009237,0.00651847758572,0.968531503241,0.978064515232,descriptive_small_cell
+Temporal Flickering,smoke,TransPixeler,6,0.970479679419,0.0148881327346,0.959309947569,0.980651906892,descriptive_small_cell
+Temporal Flickering,smoke,Wan-Alpha,6,0.989083013893,0.00346853008612,0.986636381679,0.991526776279,descriptive_small_cell
+Temporal Flickering,water_liquid,LayerFlow,6,0.974670818429,0.00755176337951,0.968735005185,0.979568323123,descriptive_small_cell
+Temporal Flickering,water_liquid,TransPixeler,6,0.962770771824,0.0189870238631,0.94762141315,0.974426181644,descriptive_small_cell
+Temporal Flickering,water_liquid,Wan-Alpha,6,0.99488869625,0.00359575605994,0.992049652143,0.997256739584,descriptive_small_cell

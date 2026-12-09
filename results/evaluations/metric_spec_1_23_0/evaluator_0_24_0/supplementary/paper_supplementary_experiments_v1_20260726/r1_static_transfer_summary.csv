@@ -1,0 +1,4 @@
+model,generator_format,generated_image_count,bhi_routed_count,bhi_ok_count,bhi_strict_common_prompt_count,bhi_strict_common_mean,tsa_routed_count,tsa_protocol,tsa_mean,tsa_frozen_head_refit_on_images
+LayerDiffuse,static_rgba_image,150,60,60,59,0.866512124677,60,canonical_512,0.457594091801,false
+AlphaVAE,static_rgba_image,150,60,59,59,0.870736990907,60,canonical_512,0.507383646727,false
+OmniAlpha,static_rgba_image,150,60,60,59,0.805277487087,60,canonical_512,0.509187377077,false

@@ -1,0 +1,13 @@
+model,metric,window,status,count
+TransPixeler,ATC_boundary,early_2s,ok,60
+TransPixeler,ATC_boundary,full_5s,ok,60
+TransPixeler,ATC_boundary,late_2s,ok,60
+TransPixeler,ATC_interior,early_2s,ok,60
+TransPixeler,ATC_interior,full_5s,ok,60
+TransPixeler,ATC_interior,late_2s,ok,60
+Wan-Alpha,ATC_boundary,early_2s,ok,60
+Wan-Alpha,ATC_boundary,full_5s,ok,60
+Wan-Alpha,ATC_boundary,late_2s,ok,60
+Wan-Alpha,ATC_interior,early_2s,ok,60
+Wan-Alpha,ATC_interior,full_5s,ok,60
+Wan-Alpha,ATC_interior,late_2s,ok,60

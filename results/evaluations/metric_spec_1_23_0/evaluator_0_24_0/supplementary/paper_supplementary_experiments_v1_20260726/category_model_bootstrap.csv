@@ -1,0 +1,100 @@
+metric,category,model,common_prompt_count,mean,standard_deviation,bootstrap_95_low,bootstrap_95_high,analysis_role
+ATC_interior,opaque_object,LayerFlow,30,0.288657225843,0.174792204083,0.231420607061,0.354563719674,category_uncertainty
+ATC_interior,opaque_object,TransPixeler,30,0.955799391919,0.129923052957,0.904639022626,0.989218021218,category_uncertainty
+ATC_interior,opaque_object,Wan-Alpha,30,0.985400260903,0.0241966551553,0.976291858044,0.993168830675,category_uncertainty
+ATC_interior,transparent_material,LayerFlow,30,0.651899239679,0.24735967714,0.565588357115,0.738563034056,category_uncertainty
+ATC_interior,transparent_material,TransPixeler,30,0.907253336029,0.162345042129,0.846226063009,0.959436629838,category_uncertainty
+ATC_interior,transparent_material,Wan-Alpha,30,0.96791063223,0.0624907180506,0.94317625239,0.986580910399,category_uncertainty
+ATC_boundary,semi_transparent_volumetric_vfx,LayerFlow,29,0.471542113629,0.146316554559,0.416652571343,0.522347794297,category_uncertainty
+ATC_boundary,semi_transparent_volumetric_vfx,TransPixeler,29,0.69744166711,0.277402974295,0.595900410217,0.795029580682,category_uncertainty
+ATC_boundary,semi_transparent_volumetric_vfx,Wan-Alpha,29,0.988227321829,0.0186377270894,0.98065241452,0.993907509666,category_uncertainty
+ATC_boundary,soft_edge_fine_structure,LayerFlow,30,0.589235344428,0.215767709869,0.509062077095,0.661772603259,category_uncertainty
+ATC_boundary,soft_edge_fine_structure,TransPixeler,30,0.833341390031,0.252248528945,0.74030556957,0.916560502717,category_uncertainty
+ATC_boundary,soft_edge_fine_structure,Wan-Alpha,30,0.961432975678,0.0605998208404,0.936888086836,0.978118071344,category_uncertainty
+BHI,opaque_object,LayerFlow,30,0.429555166256,0.211307972631,0.35271052725,0.502657599071,category_uncertainty
+BHI,opaque_object,TransPixeler,30,0.630621596095,0.191074070968,0.562478808402,0.694997832195,category_uncertainty
+BHI,opaque_object,Wan-Alpha,30,0.666002157807,0.163419412257,0.60698423868,0.721725057623,category_uncertainty
+BHI,soft_edge_fine_structure,LayerFlow,29,0.356482536548,0.209410575598,0.282836274156,0.431646861973,category_uncertainty
+BHI,soft_edge_fine_structure,TransPixeler,29,0.691447140369,0.225139750584,0.608379389679,0.769397782479,category_uncertainty
+BHI,soft_edge_fine_structure,Wan-Alpha,29,0.752346380577,0.205981791882,0.675087176512,0.822825226699,category_uncertainty
+TSA,dynamic_alpha_event,LayerFlow,30,0.430519720386,0.169649646385,0.373975138078,0.493947488477,category_uncertainty
+TSA,dynamic_alpha_event,TransPixeler,30,0.547212968248,0.119241125007,0.505240669793,0.589336886249,category_uncertainty
+TSA,dynamic_alpha_event,Wan-Alpha,30,0.589282792637,0.157795334184,0.534290234325,0.643737538744,category_uncertainty
+TSA,semi_transparent_volumetric_vfx,LayerFlow,30,0.38021011667,0.145375359776,0.332318111879,0.434591898806,category_uncertainty
+TSA,semi_transparent_volumetric_vfx,TransPixeler,30,0.550215332375,0.114996898709,0.508855580244,0.59082379706,category_uncertainty
+TSA,semi_transparent_volumetric_vfx,Wan-Alpha,30,0.623271486298,0.10814118822,0.58408704953,0.660790027992,category_uncertainty
+TSA,transparent_material,LayerFlow,30,0.39890424684,0.081081205127,0.371123556428,0.428445531401,category_uncertainty
+TSA,transparent_material,TransPixeler,30,0.527920392433,0.0689540196318,0.504052393064,0.553272586018,category_uncertainty
+TSA,transparent_material,Wan-Alpha,30,0.553335064742,0.100189801605,0.519469137269,0.588731408453,category_uncertainty
+DASC,dynamic_alpha_event,LayerFlow,30,0.139038437069,0.277085585804,0.0521382705401,0.245011846301,category_uncertainty
+DASC,dynamic_alpha_event,TransPixeler,30,0.143583726977,0.307127690923,0.047987719808,0.258958825204,category_uncertainty
+DASC,dynamic_alpha_event,Wan-Alpha,30,0.259049630305,0.315664410372,0.15072987554,0.373188255309,category_uncertainty
+TA,dynamic_alpha_event,LayerFlow,30,0.691666666667,0.369548497432,0.558333333333,0.825,category_uncertainty
+TA,dynamic_alpha_event,TransPixeler,30,0.866666666667,0.284160388578,0.758333333333,0.958333333333,category_uncertainty
+TA,dynamic_alpha_event,Wan-Alpha,30,0.758333333333,0.34418402589,0.633333333333,0.875,category_uncertainty
+TA,opaque_object,LayerFlow,30,0.783333333333,0.291646140493,0.675,0.883333333333,category_uncertainty
+TA,opaque_object,TransPixeler,30,0.883333333333,0.260415229881,0.783333333333,0.966666666667,category_uncertainty
+TA,opaque_object,Wan-Alpha,30,0.9,0.259309427731,0.8,0.975,category_uncertainty
+TA,semi_transparent_volumetric_vfx,LayerFlow,30,0.833333333333,0.343243487854,0.708333333333,0.941666666667,category_uncertainty
+TA,semi_transparent_volumetric_vfx,TransPixeler,30,0.991666666667,0.0456435464588,0.975,1,category_uncertainty
+TA,semi_transparent_volumetric_vfx,Wan-Alpha,30,0.925,0.228846432472,0.825,1,category_uncertainty
+TA,soft_edge_fine_structure,LayerFlow,30,0.85,0.305128576629,0.75,0.95,category_uncertainty
+TA,soft_edge_fine_structure,TransPixeler,30,0.941666666667,0.193463590682,0.866666666667,1,category_uncertainty
+TA,soft_edge_fine_structure,Wan-Alpha,30,0.991666666667,0.0456435464588,0.975,1,category_uncertainty
+TA,transparent_material,LayerFlow,30,0.7,0.373704659342,0.575,0.825,category_uncertainty
+TA,transparent_material,TransPixeler,30,0.85,0.305128576629,0.75,0.95,category_uncertainty
+TA,transparent_material,Wan-Alpha,30,0.825,0.322637300364,0.7,0.925,category_uncertainty
+Naturalness,dynamic_alpha_event,LayerFlow,30,0.891666666667,0.142080194289,0.841666666667,0.941666666667,category_uncertainty
+Naturalness,dynamic_alpha_event,TransPixeler,30,0.925,0.162814682046,0.866666666667,0.975,category_uncertainty
+Naturalness,dynamic_alpha_event,Wan-Alpha,30,0.833333333333,0.211045563528,0.758333333333,0.908333333333,category_uncertainty
+Naturalness,opaque_object,LayerFlow,30,0.741666666667,0.258337968071,0.65,0.825,category_uncertainty
+Naturalness,opaque_object,TransPixeler,30,0.891666666667,0.156515578895,0.833333333333,0.941666666667,category_uncertainty
+Naturalness,opaque_object,Wan-Alpha,30,0.908333333333,0.179598850571,0.841666666667,0.966666666667,category_uncertainty
+Naturalness,semi_transparent_volumetric_vfx,LayerFlow,30,0.841666666667,0.179598850571,0.775,0.9,category_uncertainty
+Naturalness,semi_transparent_volumetric_vfx,TransPixeler,30,0.933333333333,0.130207614941,0.883333333333,0.975,category_uncertainty
+Naturalness,semi_transparent_volumetric_vfx,Wan-Alpha,30,0.95,0.101709525543,0.908333333333,0.983333333333,category_uncertainty
+Naturalness,soft_edge_fine_structure,LayerFlow,30,0.875,0.194204833208,0.8,0.941666666667,category_uncertainty
+Naturalness,soft_edge_fine_structure,TransPixeler,30,0.95,0.121058549528,0.9,0.983333333333,category_uncertainty
+Naturalness,soft_edge_fine_structure,Wan-Alpha,30,0.983333333333,0.0912870929175,0.95,1,category_uncertainty
+Naturalness,transparent_material,LayerFlow,30,0.908333333333,0.153736974965,0.85,0.958333333333,category_uncertainty
+Naturalness,transparent_material,TransPixeler,30,0.916666666667,0.151619608716,0.858333333333,0.966666666667,category_uncertainty
+Naturalness,transparent_material,Wan-Alpha,30,0.958333333333,0.115283259344,0.916666666667,0.991666666667,category_uncertainty
+Aesthetic Quality,dynamic_alpha_event,LayerFlow,30,0.361586700877,0.0608335660888,0.340811834857,0.383723135218,category_uncertainty
+Aesthetic Quality,dynamic_alpha_event,TransPixeler,30,0.411419683695,0.0822230537763,0.383684465587,0.440321967527,category_uncertainty
+Aesthetic Quality,dynamic_alpha_event,Wan-Alpha,30,0.483344122767,0.0929935303786,0.451895708988,0.51693912146,category_uncertainty
+Aesthetic Quality,opaque_object,LayerFlow,30,0.492411096891,0.0965213001933,0.458507252783,0.52616960672,category_uncertainty
+Aesthetic Quality,opaque_object,TransPixeler,30,0.573408993085,0.0783927073462,0.5451658197,0.599589087715,category_uncertainty
+Aesthetic Quality,opaque_object,Wan-Alpha,30,0.604369766514,0.0618016310414,0.581602579455,0.624995658149,category_uncertainty
+Aesthetic Quality,semi_transparent_volumetric_vfx,LayerFlow,30,0.341752801339,0.0475930846179,0.324774916718,0.358725118463,category_uncertainty
+Aesthetic Quality,semi_transparent_volumetric_vfx,TransPixeler,30,0.409072625637,0.0859374183787,0.379521658396,0.439705582758,category_uncertainty
+Aesthetic Quality,semi_transparent_volumetric_vfx,Wan-Alpha,30,0.456111631791,0.0941833761247,0.423151773885,0.489716119568,category_uncertainty
+Aesthetic Quality,soft_edge_fine_structure,LayerFlow,30,0.420297277967,0.104874066464,0.38398454994,0.457431709965,category_uncertainty
+Aesthetic Quality,soft_edge_fine_structure,TransPixeler,30,0.484707085292,0.114292723544,0.444312023943,0.52515355659,category_uncertainty
+Aesthetic Quality,soft_edge_fine_structure,Wan-Alpha,30,0.525000334779,0.0822193501242,0.496036413337,0.552648518731,category_uncertainty
+Aesthetic Quality,transparent_material,LayerFlow,30,0.412047154705,0.0805516324321,0.384148535505,0.441512541175,category_uncertainty
+Aesthetic Quality,transparent_material,TransPixeler,30,0.444105803967,0.0867711477438,0.413779431706,0.475737081667,category_uncertainty
+Aesthetic Quality,transparent_material,Wan-Alpha,30,0.516458671292,0.0858817134557,0.486448726008,0.547231606146,category_uncertainty
+Motion Smoothness,opaque_object,LayerFlow,30,0.956190911218,0.0254099484564,0.94679004258,0.964692148724,category_uncertainty
+Motion Smoothness,opaque_object,TransPixeler,30,0.981783635149,0.0143666474661,0.976371800348,0.986557751475,category_uncertainty
+Motion Smoothness,opaque_object,Wan-Alpha,30,0.99215045556,0.00529444525279,0.99009575538,0.99381916002,category_uncertainty
+Motion Smoothness,semi_transparent_volumetric_vfx,LayerFlow,30,0.964184782956,0.0348548129165,0.950555202418,0.974834183672,category_uncertainty
+Motion Smoothness,semi_transparent_volumetric_vfx,TransPixeler,30,0.982001421363,0.0143383954697,0.976737825656,0.986775763376,category_uncertainty
+Motion Smoothness,semi_transparent_volumetric_vfx,Wan-Alpha,30,0.994130055363,0.00421767774107,0.992444740974,0.995382497154,category_uncertainty
+Motion Smoothness,soft_edge_fine_structure,LayerFlow,30,0.957860413551,0.026357343498,0.94766915932,0.966325953449,category_uncertainty
+Motion Smoothness,soft_edge_fine_structure,TransPixeler,30,0.986533182092,0.011897774305,0.981927517676,0.990315146274,category_uncertainty
+Motion Smoothness,soft_edge_fine_structure,Wan-Alpha,30,0.992866110981,0.00332821743175,0.991592003884,0.99389974617,category_uncertainty
+Motion Smoothness,transparent_material,LayerFlow,30,0.974039639763,0.00829174239498,0.970863511466,0.976666137604,category_uncertainty
+Motion Smoothness,transparent_material,TransPixeler,30,0.98007349719,0.0165681989387,0.974051987192,0.985451296047,category_uncertainty
+Motion Smoothness,transparent_material,Wan-Alpha,30,0.994233041496,0.00180925204245,0.993556968324,0.994829644686,category_uncertainty
+Temporal Flickering,opaque_object,LayerFlow,30,0.952674897699,0.0295448362082,0.942171584771,0.962545249222,category_uncertainty
+Temporal Flickering,opaque_object,TransPixeler,30,0.975069004678,0.0211453962363,0.967136160621,0.981993523883,category_uncertainty
+Temporal Flickering,opaque_object,Wan-Alpha,30,0.989249252322,0.00895215508771,0.985758044242,0.992042613326,category_uncertainty
+Temporal Flickering,semi_transparent_volumetric_vfx,LayerFlow,16,0.976527648346,0.00977350953264,0.971445879098,0.980762014389,category_uncertainty
+Temporal Flickering,semi_transparent_volumetric_vfx,TransPixeler,16,0.978831514716,0.0156229087067,0.97115146166,0.985999533475,category_uncertainty
+Temporal Flickering,semi_transparent_volumetric_vfx,Wan-Alpha,16,0.992948830982,0.00468331476813,0.990692327934,0.99506733162,category_uncertainty
+Temporal Flickering,soft_edge_fine_structure,LayerFlow,30,0.953520559859,0.0307530791044,0.9418253259,0.963497311868,category_uncertainty
+Temporal Flickering,soft_edge_fine_structure,TransPixeler,30,0.980543323282,0.0155822976117,0.974711695096,0.985671505435,category_uncertainty
+Temporal Flickering,soft_edge_fine_structure,Wan-Alpha,30,0.989180086056,0.0073554733263,0.986337278114,0.991500857194,category_uncertainty
+Temporal Flickering,transparent_material,LayerFlow,30,0.976069009849,0.00925091881303,0.972685895909,0.979172832436,category_uncertainty
+Temporal Flickering,transparent_material,TransPixeler,30,0.975784770596,0.0183605192506,0.968919384671,0.981886796479,category_uncertainty
+Temporal Flickering,transparent_material,Wan-Alpha,30,0.993519527515,0.00437830192562,0.991905486512,0.99499790214,category_uncertainty

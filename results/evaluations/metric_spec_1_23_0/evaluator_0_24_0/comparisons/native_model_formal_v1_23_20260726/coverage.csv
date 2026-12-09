@@ -1,0 +1,31 @@
+metric,model,routed_prompt_count,ok_count,unavailable_count
+ATC_interior,LayerFlow,60,60,0
+ATC_interior,TransPixeler,60,60,0
+ATC_interior,Wan-Alpha,60,60,0
+ATC_boundary,LayerFlow,60,59,1
+ATC_boundary,TransPixeler,60,60,0
+ATC_boundary,Wan-Alpha,60,60,0
+BHI,LayerFlow,60,59,1
+BHI,TransPixeler,60,60,0
+BHI,Wan-Alpha,60,60,0
+TSA,LayerFlow,90,90,0
+TSA,TransPixeler,90,90,0
+TSA,Wan-Alpha,90,90,0
+DASC,LayerFlow,30,30,0
+DASC,TransPixeler,30,30,0
+DASC,Wan-Alpha,30,30,0
+TA,LayerFlow,150,150,0
+TA,TransPixeler,150,150,0
+TA,Wan-Alpha,150,150,0
+Naturalness,LayerFlow,150,150,0
+Naturalness,TransPixeler,150,150,0
+Naturalness,Wan-Alpha,150,150,0
+Aesthetic Quality,LayerFlow,150,150,0
+Aesthetic Quality,TransPixeler,150,150,0
+Aesthetic Quality,Wan-Alpha,150,150,0
+Motion Smoothness,LayerFlow,120,120,0
+Motion Smoothness,TransPixeler,120,120,0
+Motion Smoothness,Wan-Alpha,120,120,0
+Temporal Flickering,LayerFlow,106,106,0
+Temporal Flickering,TransPixeler,106,106,0
+Temporal Flickering,Wan-Alpha,106,106,0

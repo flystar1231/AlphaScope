@@ -1,0 +1,18 @@
+{
+  "scope": "Follow-up evaluator snapshot, October 2026",
+  "versions": {
+    "torch": "2.4.0",
+    "torchvision": "0.19.0",
+    "numpy": "1.26.4",
+    "Pillow": "10.4.0",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.1",
+    "huggingface_hub": "0.35.3",
+    "safetensors": "0.6.2",
+    "accelerate": "1.1.1",
+    "vbench": "0.1.5",
+    "openai-clip": "1.0.1",
+    "decord": "0.6.0",
+    "pyiqa": "0.1.15.post2"
+  }
+}
