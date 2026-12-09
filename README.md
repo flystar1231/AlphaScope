@@ -15,6 +15,7 @@
   <a href="#quick-start"><strong>Quick&nbsp;start</strong></a> ·
   <a href="results/README.md"><strong>Results</strong></a> ·
   <a href="docs/reproduce.md"><strong>Evaluate</strong></a> ·
+  <a href="#repository-layout"><strong>Repository&nbsp;layout</strong></a> ·
   <a href="#citation"><strong>Cite</strong></a>
 </p>
 

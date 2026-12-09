@@ -31,19 +31,28 @@
 | [eval/tests](../eval/tests/) | Regression tests for metrics, data contracts and video input. |
 | [eval/docs](../eval/docs/) | Metric definitions, evaluation protocol and static-image transfer details. |
 
+### Inside the generators
+
+| Generator | Where to look |
+| :--- | :--- |
+| [LayerFlow](../model/models/LayerFlow/) | [alphascope/](../model/models/LayerFlow/alphascope/) connects the benchmark launcher to LayerFlow. The upstream [sat/](../model/models/LayerFlow/sat/) tree includes inference configurations, the diffusion model and the video autoencoder. |
+| [TransPixeler](../model/models/TransPixeler/) | [CogVideoX/](../model/models/TransPixeler/CogVideoX/) contains its inference command, RGBA pipeline and output conversion. |
+| [Wan-Alpha](../model/models/Wan-Alpha/) | [experiments/common/](../model/models/Wan-Alpha/experiments/common/) runs the model’s two-pass generation. [wan/](../model/models/Wan-Alpha/wan/) contains the model configuration, network modules, distributed execution and sampling utilities. |
+| [Still-image generators](../model/models/T2I/) | [AlphaVAE/](../model/models/T2I/AlphaVAE/), [LayerDiffuse/](../model/models/T2I/LayerDiffuse/) and [OmniAlpha/](../model/models/T2I/OmniAlpha/) each have a benchmark entry point. They share file handling in [common/](../model/models/T2I/common/). [scripts/](../model/models/T2I/scripts/) covers setup, downloads, execution and validation. [manifests/](../model/models/T2I/manifests/) records upstream revisions and [patches/](../model/models/T2I/patches/) contains the OmniAlpha runtime patch. |
+
 ## Published results
 
 | Directory | Contents |
 | :--- | :--- |
 | [results/main150](../results/main150/) | Original video leaderboard, coverage and per-video scores. |
-| [results/expanded300](../results/expanded300/) | The 300-prompt leaderboard, original versus new prompts, and a separate table for the 150 additions. |
+| [results/expanded300](../results/expanded300/) | The full 300-prompt leaderboard and original-versus-new comparison. [new150/](../results/expanded300/new150/) gives the scores for the 150 additions alone. |
 | [results/paraphrases81](../results/paraphrases81/) | Paired scores and model differences under prompt rewriting. |
 | [results/seeded_runs](../results/seeded_runs/) | Per-item scores shared by the seeded experiments, keyed by cohort, model, prompt ID and seed. |
-| [results/three_seeds](../results/three_seeds/) | Seed-level means, standard deviations, pairwise comparisons and ranking checks. |
+| [results/three_seeds](../results/three_seeds/) | Means, standard deviations, pairwise comparisons and ranking checks. [1234/](../results/three_seeds/1234/), [2345/](../results/three_seeds/2345/) and [3456/](../results/three_seeds/3456/) contain the individual runs’ comparison tables. |
 | [results/human](../results/human/) | Four anonymous vote counts per task and agreement statistics per metric. |
-| [results/static120](../results/static120/) | Per-image BHI and TSA scores. |
-| [results/clip_duration](../results/clip_duration/) | Five-second clips and early or late two-second windows. |
+| [results/static120](../results/static120/) | Per-image scores for [BHI](../results/static120/bhi/) and [TSA](../results/static120/tsa/). |
+| [results/clip_duration](../results/clip_duration/) | Scores for five-second clips and their early and late two-second windows. [full/](../results/clip_duration/full/) summarizes scores across windows. [paired/](../results/clip_duration/paired/) also reports differences for matched clips. |
 | [results/diagnostics](../results/diagnostics/) | Category and event breakdowns, bootstrap intervals, threshold sensitivity, and controlled metric checks. |
-| [results/controls](../results/controls/) | Optical-flow difference control and its human-preference comparison. |
+| [results/controls](../results/controls/) | [flow_difference_human/](../results/controls/flow_difference_human/) compares an optical-flow baseline with human preferences, overall and by model pair. |
 
 The original paper Overview and the crystal-butterfly comparison are in [docs/assets](assets/). For command-line examples, see the [evaluation guide](reproduce.md).
