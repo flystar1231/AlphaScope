@@ -3,8 +3,11 @@
 <h3 align="center">Evaluating Transparency in Text-to-RGBA Video Generation</h3>
 
 <p align="center">
-  Yufei Han<sup>1</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2</sup><br>
-  <sup>1</sup> Shenzhen University &nbsp;·&nbsp; <sup>2</sup> Shenzhen University of Advanced Technology
+  Yufei Han<sup>1,2</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2,3*</sup><br>
+  <sup>1</sup> Shenzhen University, Shenzhen, China<br>
+  <sup>2</sup> Shenzhen University of Advanced Technology, Shenzhen, China<br>
+  <sup>3</sup> Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China<br>
+  <sup>*</sup> Corresponding author
 </p>
 
 <p align="center">
