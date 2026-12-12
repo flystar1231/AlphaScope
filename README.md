@@ -20,8 +20,6 @@
   <sup>*</sup> Corresponding author
 </p>
 
-**AlphaScope** tests whether generated objects composite cleanly onto new backgrounds and change opacity as the prompt describes.
-
 ## Table of Contents
 
 - [Overview](#overview) · [Updates](#updates) · [Evaluation Results](#evaluation-results) · [Human Study](results/README.md#human-agreement)
