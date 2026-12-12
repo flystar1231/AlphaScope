@@ -40,9 +40,8 @@ These contracts are internal diagnostic strata of the single TSA metric, not
 additional leaderboard columns. The frozen prompt-level definitions are stored
 in `../data/main150/tsa_anchors.json`. Each anchor records the requested
 carrier, required structure, material and interaction evidence, topology check,
-forbidden shortcuts, and a prompt hash. The evaluator verifies the prompt and
-contract before extracting deterministic RGBA evidence and applying the frozen
-TSA preference model.
+and forbidden shortcuts. The evaluator extracts RGBA evidence for the requested
+transparency mechanism and applies the frozen TSA preference model.
 
 TSA is distinct from its neighboring metrics:
 

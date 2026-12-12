@@ -115,7 +115,7 @@ Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root
 
 **Prompt sensitivity.** The [81 paraphrase pairs](data/paraphrases81/pairs.csv) test whether model rankings change when the wording changes. [Rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv)
 
-[**Download all 450 RGBA videos from Standard 150 (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Verify and extract](docs/reproduce.md#rescore-an-archived-clip)
+[**Download all 450 RGBA videos from Standard 150 (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Extract and evaluate](docs/reproduce.md#rescore-an-archived-clip)
 
 [Generation commands](model/README.md#generate-the-benchmark-sets) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
 

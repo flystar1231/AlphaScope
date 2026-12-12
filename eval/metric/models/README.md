@@ -15,9 +15,7 @@ Run the following from `eval/`.
 
 ```bash
 python metric/models/download_models.py --list
-python metric/models/download_models.py --check --all
 python metric/models/download_models.py --all
 ```
 
-Downloaded weights live below `metric/models/` and are excluded from Git. `model_registry.py` records the expected files and minimum integrity
-checks so the evaluator fails explicitly when a dependency is incomplete.
+Downloaded weights live under `metric/models/` and are excluded from Git.

@@ -70,7 +70,7 @@ converted to a quality score.
 ### TSA
 
 TSA evaluates whether the requested transparency mechanism is realized, not
-whether Alpha is merely low. Every routed prompt has a verified semantic anchor
+whether Alpha is merely low. Every routed prompt has a semantic anchor
 in `../data/main150/tsa_anchors.json`. The anchor selects one of three
 contracts: transmissive material, diffuse medium, or emissive effect.
 

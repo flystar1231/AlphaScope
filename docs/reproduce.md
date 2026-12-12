@@ -17,10 +17,9 @@ Check Wan-Alpha’s ATC-I on Standard 150 (**0.9767**, 60/60 usable prompts) and
 
 ## Rescore an archived clip
 
-Download `alphascope-main150.tar.gz` and `alphascope-main150.sha256` from the [dataset release](https://github.com/flystar1231/AlphaScope/releases/tag/main150) into the repository root. Check the archive, extract it and install the CPU dependencies in your Python environment.
+Download `alphascope-main150.tar.gz` from the [dataset release](https://github.com/flystar1231/AlphaScope/releases/tag/main150) into the repository root. Extract the videos and install the CPU dependencies.
 
 ```sh
-shasum -a 256 -c alphascope-main150.sha256
 mkdir -p eval/media
 tar -xzf alphascope-main150.tar.gz -C eval/media --strip-components=1
 python3 -m pip install -r eval/requirements-cpu.txt

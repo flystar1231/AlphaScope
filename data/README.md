@@ -2,7 +2,7 @@
 
 ## Standard · 150 prompts
 
-The paper’s main experiment uses 150 prompts, 30 per transparency challenge. LayerFlow, TransPixeler and Wan-Alpha each generated one clip per prompt. The archive contains the inputs used to score those original 450 clips. [Download the archive and SHA-256 checksums (1.84 GB)](https://github.com/flystar1231/AlphaScope/releases/tag/main150)
+The paper’s main experiment uses 150 prompts, 30 per transparency challenge. LayerFlow, TransPixeler and Wan-Alpha each generated one clip per prompt. The archive contains the inputs used to score those original 450 clips. [Download the archive (1.84 GB)](https://github.com/flystar1231/AlphaScope/releases/tag/main150)
 
 | File | Contents |
 | :--- | :--- |
@@ -17,14 +17,13 @@ Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8
 alphascope-main150/
 ├── prompts/
 ├── samples.csv
-├── video/<model>/
-│   ├── rgba_frames/<prompt_id>/000000.png … 000015.png
-│   ├── rendered_white/<prompt_id>.mp4
-│   └── metadata/<prompt_id>.json
-└── SHA256SUMS
+└── video/<model>/
+    ├── rgba_frames/<prompt_id>/000000.png … 000015.png
+    ├── rendered_white/<prompt_id>.mp4
+    └── metadata/<prompt_id>.json
 ```
 
-The archive is 1,841,209,789 bytes. Its SHA-256 is `02895aa557c9d249171200bd3f8e84fd2a73226f350965019485ad5aa4ccf2f1`. The [evaluation guide](../docs/reproduce.md#rescore-an-archived-clip) includes the verification and extraction commands.
+The [evaluation guide](../docs/reproduce.md#rescore-an-archived-clip) shows how to extract the archive and score a clip on CPU.
 
 ## Expanded · 300 prompts
 
@@ -36,7 +35,7 @@ Expanded 300 combines all prompts from Standard 150 with 150 new prompts. Each o
 | [150 additions](expanded300/new_prompts.csv) | New prompts only |
 | [Category counts](expanded300/coverage_summary.csv) · [Metric counts](expanded300/metric_coverage.csv) | Original, added and combined counts |
 | [TSA anchors](expanded300/tsa_anchors.json) | Semantic evidence for all 180 TSA-routed prompts |
-| [New-prompt provenance](expanded300/prompt_provenance.csv) | Text hashes, routing templates and drafting method for the 150 additions |
+| [New-prompt provenance](expanded300/prompt_provenance.csv) | Routing templates and drafting method for the 150 additions |
 | [Expanded leaderboard](../results/expanded300/leaderboard.csv) | Model scores and common-prompt counts |
 
 ## Paraphrases · 81 pairs
