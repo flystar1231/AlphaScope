@@ -35,7 +35,9 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
   --metrics ATC_interior BHI --device cpu --eval-name smoke --eval-root ../work/evaluations
 ```
 
-All five alpha metrics run on CPU. The full ten-metric evaluation also uses external models for the rendered-video controls. In a compatible Torch/CUDA environment, run the following from `eval/`.
+## Run all ten metrics
+
+All five alpha metrics run on CPU. To also score the rendered videos, [extract the archive](#rescore-an-archived-clip) and run the following from `eval/` in a compatible Torch/CUDA environment.
 
 ```sh
 python3 -m pip install -r requirements.txt
