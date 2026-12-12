@@ -4,7 +4,7 @@ Score normalized RGBA outputs with `python -m metric.evaluate` from this directo
 
 | Dataset | Prompt catalog | Configuration |
 | :--- | :--- | :--- |
-| Core 150 | [150 prompts](../data/main150/prompts.csv) | [Default settings](metric/config/defaults.yaml) |
+| Standard 150 | [150 prompts](../data/main150/prompts.csv) | [Default settings](metric/config/defaults.yaml) |
 | Expanded 300 | [300 prompts](../data/expanded300/prompts.csv) | [Expanded-set anchors](metric/config/expanded300.yaml) |
 | Paraphrases | [81 rewrites](../data/paraphrases81/prompts.csv) | [Paired-study anchors](metric/config/paraphrase81.yaml) |
 

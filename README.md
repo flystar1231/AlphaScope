@@ -24,8 +24,8 @@
 
 - [Overview](#overview) · [Updates](#updates) · [Evaluation Results](#evaluation-results) · [Human Study](results/README.md#human-agreement)
 - [Installation](#installation) · [Usage](#usage) · [Evaluation Methods](#evaluation-methods)
-- [Prompt Suite](#prompt-sets) · [Core&nbsp;150](data/main150/prompts.csv) · [Expanded&nbsp;300](data/expanded300/prompts.csv) · [81&nbsp;pairs](data/paraphrases81/pairs.csv)
-- [Sampled Videos](#sampled-videos) · [Model Info](model/README.md#video-checkpoints) · [Repository&nbsp;Layout](#repository-layout) · [Citation](#citation)
+- [Prompt Suite](#prompt-sets) · [Standard&nbsp;150](data/main150/prompts.csv) · [Expanded&nbsp;300](data/expanded300/prompts.csv) · [81&nbsp;pairs](data/paraphrases81/pairs.csv)
+- [Model Info](model/README.md#video-checkpoints) · [Repository&nbsp;Layout](#repository-layout) · [Citation](#citation)
 
 <a name="overview"></a>
 
@@ -33,7 +33,7 @@
 
 [![AlphaScope overview. Five transparency challenges determine which alpha metrics apply to each generated RGBA video. Five additional metrics score the composited video.](docs/assets/alphascope-overview.png)](docs/assets/alphascope-overview.pdf)
 
-**AlphaScope** benchmarks transparency in text-to-RGBA video generation. Our [150 core prompts](data/main150/prompts.csv) span five challenges, from preserving individual strands of a feather to making a crystal butterfly fade into view.
+**AlphaScope** benchmarks transparency in text-to-RGBA video generation across five challenges, from preserving individual strands of a feather to making a crystal butterfly fade into view. The paper’s [**Standard 150**](data/main150/prompts.csv) benchmark uses 30 prompts per challenge. [**Expanded 300**](data/expanded300/prompts.csv) keeps all 150 original prompts and adds 30 more per challenge.
 
 We evaluate foreground color and opacity together using **five reference-free alpha metrics**. Prompt annotations determine which metrics apply to each clip. We report the results alongside **five rendered-video metrics** and compare the metrics’ pairwise judgments with [human preferences](results/README.md#human-agreement). This reveals where models differ in edge quality, material transparency and stability over time.
 
@@ -41,21 +41,21 @@ We evaluate foreground color and opacity together using **five reference-free al
 
 ## 🔥 Updates
 
-- **December 2026** · The [450-video archive](https://github.com/flystar1231/AlphaScope/releases/tag/main150) includes the original RGBA frames, white-background renders and generation metadata for three models.
-- **December 2026** · The [300-prompt suite](data/expanded300/prompts.csv) doubles each challenge from 30 prompts to 60. The [81 paraphrase pairs](data/paraphrases81/pairs.csv) test how model rankings respond to changes in wording.
+- **[12/2026]** Added the [Expanded 300 leaderboard](results/README.md#expanded-leaderboard) and a prompt sensitivity test with [81 paraphrase pairs](data/paraphrases81/pairs.csv).
+- **[12/2026]** The [Standard 150 archive](https://github.com/flystar1231/AlphaScope/releases/tag/main150) includes 450 RGBA videos from LayerFlow, TransPixeler and Wan-Alpha.
 
 <a name="main-results"></a><a name="evaluation-results"></a>
 
 ## 🏆 Evaluation Results
 
-[**Core leaderboard**](results/README.md#main-video-benchmark) · [**Expanded leaderboard**](results/README.md#expanded-leaderboard) · [Human agreement](results/README.md#human-agreement) · [Per-video scores](results/main150/per_video_long.csv)
+[**Standard&nbsp;150**](results/README.md#standard-leaderboard) · [**Expanded&nbsp;300**](results/README.md#expanded-leaderboard) · [Human&nbsp;agreement](results/README.md#human-agreement) · [Per-video&nbsp;scores](results/main150/per_video_long.csv)
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/alpha-scores-mobile.png">
-  <img src="docs/assets/alpha-scores.png" width="1000" alt="Radar charts comparing LayerFlow, TransPixeler and Wan-Alpha on the core and expanded suites. Higher scores lie farther from the center.">
+  <img src="docs/assets/alpha-scores.png" width="1000" alt="Radar charts comparing LayerFlow, TransPixeler and Wan-Alpha on the Standard benchmark (150 prompts) and the Expanded benchmark (300 prompts). Higher scores lie farther from the center.">
 </picture>
 
-**Wan-Alpha** leads on every alpha metric in the core suite. On the expanded suite, **TransPixeler** takes the lead on [boundary quality (BHI)](results/expanded300/original_vs_new.csv). Both charts use the same scale, with higher scores farther from the center.
+**Wan-Alpha** leads on every alpha metric in Standard 150. In Expanded 300, **TransPixeler** takes the lead on [boundary quality (BHI)](results/expanded300/original_vs_new.csv). Both charts use the same scale, with higher scores farther from the center.
 
 <a name="quick-start"></a><a name="installation"></a>
 
@@ -93,7 +93,7 @@ python3 analysis/leaderboards.py --cohort expanded300
 
 ### Evaluate your own videos
 
-Generate one clip per [core prompt](data/main150/prompts.csv) and keep the prompt IDs. Put the [normalized outputs](model/README.md#normalize-and-evaluate) in `work/normalized/my-model/`. Each clip needs straight RGBA frames, a white-background MP4 and metadata. [Input directory structure](eval/docs/evaluator.md#2-input-contract)
+Generate one clip for each prompt in [Standard 150](data/main150/prompts.csv) and keep the prompt IDs. Put the [normalized outputs](model/README.md#normalize-and-evaluate) in `work/normalized/my-model/`. Each clip needs straight RGBA frames, a white-background MP4 and metadata. [Input directory structure](eval/docs/evaluator.md#2-input-contract)
 
 ```sh
 cd eval
@@ -103,36 +103,22 @@ python3 -m metric.evaluate --run-dir ../work/normalized/my-model \
   --eval-name my-model-alpha --eval-root ../work/evaluations
 ```
 
-Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root. For the expanded suite and the paraphrases, use the [matching prompts and configurations](eval/README.md).
+Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root. For Expanded 300 and the paraphrases, use the [matching prompts and configurations](eval/README.md).
 
 <a name="prompt-sets"></a>
 
 ## 📑 Prompt Suite
 
-| Suite | What to use |
+| Benchmark | Prompts and resources |
 | :--- | :--- |
-| [**Core 150**](data/main150/prompts.csv) | 30 prompts per challenge for the main benchmark. [TSA anchors](data/main150/tsa_anchors.json) · [Archived outputs](data/README.md) |
-| [**Expanded 300**](data/expanded300/prompts.csv) | The 150 core prompts plus [150 new prompts](data/expanded300/new_prompts.csv). [Category counts](data/expanded300/coverage_summary.csv) · [TSA anchors](data/expanded300/tsa_anchors.json) |
-| [**81 pairs**](data/paraphrases81/pairs.csv) | Original and rewritten prompts evaluated under matching generation settings. [81 rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv) |
+| [**Standard&nbsp;150**](data/main150/prompts.csv) | 30 prompts per challenge for the paper’s main results. [TSA anchors](data/main150/tsa_anchors.json) · [Archive contents](data/README.md) |
+| [**Expanded&nbsp;300**](data/expanded300/prompts.csv) | 60 prompts per challenge. [150 new prompts](data/expanded300/new_prompts.csv) · [Category counts](data/expanded300/coverage_summary.csv) · [TSA anchors](data/expanded300/tsa_anchors.json) |
+
+**Prompt sensitivity.** The [81 paraphrase pairs](data/paraphrases81/pairs.csv) test whether model rankings change when the wording changes. [Rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv)
+
+[**Download all 450 RGBA videos from Standard 150 (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Verify and extract](docs/reproduce.md#rescore-an-archived-clip)
 
 [Generation commands](model/README.md#generate-the-benchmark-sets) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
-
-<a name="sampled-videos"></a>
-
-## 🎬 Sampled Videos
-
-[**Download the 450 core videos and checksums (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Archive contents](data/README.md) · [Verify and extract](docs/reproduce.md#rescore-an-archived-clip)
-
-LayerFlow, TransPixeler and Wan-Alpha each generated one clip per core prompt. Each clip contains 16 lossless RGBA frames at 720 × 480 and 8 fps, a white-background MP4 and generation metadata.
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="docs/assets/crystal-butterfly-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/crystal-butterfly.png">
-  <source media="(max-width: 600px)" srcset="docs/assets/crystal-butterfly-mobile.gif">
-  <img src="docs/assets/crystal-butterfly.gif" width="1140" alt="Three models generate a crystal butterfly fading into view. Checkerboard composites are paired with grayscale alpha mattes. Fade-in scores are 0.000 for LayerFlow, 0.000 for TransPixeler and 0.522 for Wan-Alpha.">
-</picture>
-
-The prompt asks for a crystal butterfly that slowly fades into view. Watch the grayscale matte to see when the butterfly becomes visible. DASC measures how closely that change follows the requested fade. [View a still frame](docs/assets/crystal-butterfly.png) · [Sample details](results/README.md#a-crystal-butterfly-fading-into-view)
 
 <a name="evaluation-methods"></a>
 
@@ -160,7 +146,7 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 | [model/](model/) | Generation adapters for the video and image models, plus RGBA normalization. |
 | [eval/](eval/) | Metric implementations, evaluator configuration, TSA weights and tests. |
 | [analysis/](analysis/) | Scripts to rebuild leaderboards, compare repeated runs, analyze human votes and refit TSA. |
-| [results/](results/) | Per-item scores, 150- and 300-prompt leaderboards, paired comparisons and anonymous vote counts. |
+| [results/](results/) | Standard 150 and Expanded 300 leaderboards, per-item scores, paired comparisons and anonymous vote counts. |
 | [docs/](docs/) | Reproduction instructions and figures from the paper. |
 
 [Guide to the subdirectories](docs/layout.md) · [Evaluation walkthrough](docs/reproduce.md)

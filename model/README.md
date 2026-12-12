@@ -11,7 +11,7 @@ Run these commands from the repository root. Use a separate environment for each
 
 ## Generate the benchmark sets
 
-The [launcher](tools/generate.sh) selects the prompt file and sampling settings for each run. Choose a model below and replace the checkpoint paths with your local paths. For the [expanded suite](../data/expanded300/prompts.csv) or [paired rewrites](../data/paraphrases81/pairs.csv), replace `main150` with `expanded300` or `paraphrases81`.
+The [launcher](tools/generate.sh) selects the prompt file and sampling settings for each run. The examples use [Standard 150](../data/main150/prompts.csv). Choose a model and set its checkpoint paths. To run [Expanded 300](../data/expanded300/prompts.csv), replace `main150` with `expanded300`. Use `paraphrases81` for the [paired rewrites](../data/paraphrases81/pairs.csv).
 
 ```sh
 bash model/tools/generate.sh LayerFlow main150
@@ -25,7 +25,7 @@ bash model/tools/generate.sh Wan-Alpha main150 \
   --lightx2v_path /path/to/lightx2v.safetensors --cache_path_mask /path/to/gauss_mask
 ```
 
-Video outputs go to `work/native/<suite>/run-<run>/<model>/`. For the stability study, run each `main150` command once as shown, then prefix it with `ALPHASCOPE_RUN=2` and `ALPHASCOPE_RUN=3` for the other repetitions. The expanded suite and rewrites use the same sampling settings as the first repetition. [Per-sample records](../data/seeds.csv) · [Model settings](../data/generation_settings.json)
+Video outputs go to `work/native/<suite>/run-<run>/<model>/`. For the stability study, run each `main150` command once as shown, then prefix it with `ALPHASCOPE_RUN=2` and `ALPHASCOPE_RUN=3` for the other repetitions. Expanded 300 and the rewrites use the same sampling settings as the first repetition. [Per-sample records](../data/seeds.csv) · [Model settings](../data/generation_settings.json)
 
 ## Normalize and evaluate
 
@@ -35,4 +35,4 @@ python3 model/tools/normalize_rgba_run.py --source-dir work/native/main150/run-1
   --target-fps 8 --target-width 720 --target-height 480
 ```
 
-Run the evaluator on `work/normalized/main150/run-1/TransPixeler` as in the [evaluation guide](../docs/reproduce.md#evaluate-your-own-model). When scoring the 300-prompt catalog, use `--config metric/config/expanded300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. To reproduce the original main table, use the archived, normalized inputs in the release.
+Run the evaluator on `work/normalized/main150/run-1/TransPixeler` as in the [evaluation guide](../docs/reproduce.md#evaluate-your-own-model). When scoring Expanded 300, use `--config metric/config/expanded300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. To reproduce the original main table, use the archived, normalized inputs in the release.

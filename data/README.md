@@ -1,6 +1,6 @@
 # AlphaScope data
 
-## Core benchmark · 150 prompts
+## Standard · 150 prompts
 
 The paper’s main experiment uses 150 prompts, 30 per transparency challenge. LayerFlow, TransPixeler and Wan-Alpha each generated one clip per prompt. The archive contains the inputs used to score those original 450 clips. [Download the archive and SHA-256 checksums (1.84 GB)](https://github.com/flystar1231/AlphaScope/releases/tag/main150)
 
@@ -26,15 +26,15 @@ alphascope-main150/
 
 The archive is 1,841,209,789 bytes. Its SHA-256 is `02895aa557c9d249171200bd3f8e84fd2a73226f350965019485ad5aa4ccf2f1`. The [evaluation guide](../docs/reproduce.md#rescore-an-archived-clip) includes the verification and extraction commands.
 
-## Scale expansion · 300 prompts
+## Expanded · 300 prompts
 
-The full catalog combines the 150 core prompts with 150 new prompts. Each of the five challenges contributes 60 prompts. For the expanded leaderboard, each model generated a new clip for every prompt, including the core 150.
+Expanded 300 combines all prompts from Standard 150 with 150 new prompts. Each of the five challenges contributes 60 prompts. Each model generated fresh clips for the entire catalog, including the original 150 prompts.
 
 | File | Contents |
 | :--- | :--- |
 | [Complete 300-prompt catalog](expanded300/prompts.csv) | All prompt text, IDs, categories and routing annotations in evaluator format |
 | [150 additions](expanded300/new_prompts.csv) | New prompts only |
-| [Category counts](expanded300/coverage_summary.csv) · [Metric counts](expanded300/metric_coverage.csv) | Core, added and combined counts |
+| [Category counts](expanded300/coverage_summary.csv) · [Metric counts](expanded300/metric_coverage.csv) | Original, added and combined counts |
 | [TSA anchors](expanded300/tsa_anchors.json) | Semantic evidence for all 180 TSA-routed prompts |
 | [New-prompt provenance](expanded300/prompt_provenance.csv) | Text hashes, routing templates and drafting method for the 150 additions |
 | [Expanded leaderboard](../results/expanded300/leaderboard.csv) | Model scores and common-prompt counts |
@@ -45,7 +45,7 @@ The pairs table lists the `original_prompt` and `paraphrase_prompt` side by side
 
 ## Generation settings
 
-The [per-sample records](seeds.csv) cover 2,043 generations, including three runs of each core prompt for each model. For the stability, expansion and paraphrase studies, we provide the prompts, generation settings and measured scores. [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../model/README.md)
+The [per-sample records](seeds.csv) cover 2,043 generations, including three runs of Standard 150 for each model. For the stability, expansion and paraphrase studies, we provide the prompts, generation settings and measured scores. [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../model/README.md)
 
 The static transfer study uses 120 image prompts for BHI and TSA. The duration study scores five-second clips in full and over early or late two-second windows. [Image prompts](static120/prompts.csv) · [Static results](../results/static120/) · [Window scores](../results/clip_duration/per_item.csv)
 

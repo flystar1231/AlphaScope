@@ -13,7 +13,7 @@ python3 analysis/three_seeds.py
 python3 analysis/human_preferences.py
 ```
 
-Two values to check are Wan-Alpha’s main ATC-I (**0.9767**, 60/60 usable prompts) and TransPixeler’s 300-prompt BHI (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts. For the original experiment, some sampling and environment records are incomplete. Use the archived clips to reproduce its scores. [Data and run records](../data/README.md) · [Result files](../results/README.md)
+Check Wan-Alpha’s ATC-I on Standard 150 (**0.9767**, 60/60 usable prompts) and TransPixeler’s BHI on Expanded 300 (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts. For the original experiment, some sampling and environment records are incomplete. Use the archived clips to reproduce its scores. [Data and run records](../data/README.md) · [Result files](../results/README.md)
 
 ## Rescore an archived clip
 
@@ -50,7 +50,7 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 ## Evaluate your own model
 
-Generate clips for the [annotated prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. The [generation guide](../model/README.md) covers checkpoint setup, generator commands and normalization to the benchmark’s 16-frame, 8 fps, 720 × 480 RGBA layout.
+Generate clips for the [Standard 150 prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. The [generation guide](../model/README.md) covers checkpoint setup, generator commands and normalization to the benchmark’s 16-frame, 8 fps, 720 × 480 RGBA layout.
 
 For normalized output at `work/normalized/my-model`, run the five alpha metrics with the command below from `eval/`. The routing annotations determine which metrics apply to each prompt.
 
@@ -61,7 +61,7 @@ python3 -m metric.evaluate --run-dir ../work/normalized/my-model \
   --eval-name my-model-alpha --eval-root ../work/evaluations
 ```
 
-For the 300-prompt suite, use `--prompt-csv ../data/expanded300/prompts.csv --config metric/config/expanded300.yaml`. For the 81 rewrites, use `--prompt-csv ../data/paraphrases81/prompts.csv --config metric/config/paraphrase81.yaml`. Each configuration selects the matching TSA anchors. [300-prompt suite](../data/expanded300/prompts.csv) · [Original–rewrite pairs](../data/paraphrases81/pairs.csv) · [Generation records](../data/seeds.csv)
+For Expanded 300, use `--prompt-csv ../data/expanded300/prompts.csv --config metric/config/expanded300.yaml`. For the 81 rewrites, use `--prompt-csv ../data/paraphrases81/prompts.csv --config metric/config/paraphrase81.yaml`. Each configuration selects the matching TSA anchors. [Expanded 300](../data/expanded300/prompts.csv) · [Original–rewrite pairs](../data/paraphrases81/pairs.csv) · [Generation records](../data/seeds.csv)
 
 ## Metric implementations
 

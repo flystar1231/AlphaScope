@@ -1,12 +1,14 @@
 # AlphaScope Leaderboard
 
-[AlphaScope](../README.md) · [Core 150](#main-video-benchmark) · [Expanded 300](#expanded-leaderboard) · [Human study](#human-agreement) · [Robustness and transfer](#robustness-and-transfer)
+[AlphaScope](../README.md) · [Standard 150](#standard-leaderboard) · [Expanded 300](#expanded-leaderboard) · [Human study](#human-agreement) · [Robustness and transfer](#robustness-and-transfer)
 
 The tables compare LayerFlow (**LF**), TransPixeler (**TP**) and Wan-Alpha (**WA**). Higher scores are better within each row. **Bold** marks the highest mean. The count in parentheses gives the number of prompts with valid outputs from all three models over the number assigned to that metric. [Metric definitions](../eval/docs/evaluator.md#3-metric-definitions) · [Scoring protocol](../eval/docs/protocol.md)
 
-## Main video benchmark
+<a name="main-video-benchmark"></a><a name="standard-leaderboard"></a>
 
-The three models generated 450 videos from [150 prompts](../data/main150/prompts.csv). Wan-Alpha leads on all five alpha metrics. TransPixeler has the highest text alignment score.
+## Standard · 150 prompts
+
+The paper’s main benchmark uses [150 prompts](../data/main150/prompts.csv), 30 per challenge. The three models generated 450 clips. Wan-Alpha leads on all five alpha metrics. TransPixeler has the highest text alignment score.
 
 | Alpha | LF | TP | WA |
 | :--- | ---: | ---: | ---: |
@@ -28,9 +30,9 @@ The three models generated 450 videos from [150 prompts](../data/main150/prompts
 
 <a name="expanded-leaderboard"></a>
 
-## Scale expansion · 300 prompts
+## Expanded · 300 prompts
 
-Each model generated fresh clips for all [300 prompts](../data/expanded300/prompts.csv), including the original 150. TransPixeler leads on BHI, while Wan-Alpha leads on the other four alpha metrics.
+The expanded benchmark doubles each challenge to 60 prompts. Each model generated fresh clips for all [300 prompts](../data/expanded300/prompts.csv), including the original 150. TransPixeler leads on BHI, while Wan-Alpha leads on the other four alpha metrics.
 
 | Alpha | LF | TP | WA |
 | :--- | ---: | ---: | ---: |
@@ -48,9 +50,12 @@ Each model generated fresh clips for all [300 prompts](../data/expanded300/promp
 | Motion smooth&shy;ness (240/240) | 0.9646 | 0.9869 | **0.9943** |
 | Temporal flickering (212/212) | 0.9634 | 0.9837 | **0.9923** |
 
-[Full leaderboard (CSV)](expanded300/leaderboard.csv) · [Core versus new prompts](expanded300/original_vs_new.csv) · [150 additions only](expanded300/new150/comparison.csv) · [Per-item scores](seeded_runs/per_item.csv)
+[Full leaderboard (CSV)](expanded300/leaderboard.csv) · [Original versus new prompts](expanded300/original_vs_new.csv) · [150 additions only](expanded300/new150/comparison.csv) · [Per-item scores](seeded_runs/per_item.csv)
 
-## A crystal butterfly fading into view
+<a name="a-crystal-butterfly-fading-into-view"></a>
+
+<details>
+<summary><strong>DASC example</strong> · Does the crystal butterfly gradually fade into view?</summary>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="../docs/assets/crystal-butterfly-mobile.png">
@@ -59,7 +64,9 @@ Each model generated fresh clips for all [300 prompts](../data/expanded300/promp
   <img src="../docs/assets/crystal-butterfly.gif" width="1140" alt="Three models generate a crystal butterfly fading into view. Checkerboard composites are paired with grayscale alpha mattes. Fade-in scores are 0.000 for LayerFlow, 0.000 for TransPixeler and 0.522 for Wan-Alpha.">
 </picture>
 
-Each model received prompt `rgba_full_0152`. The checkerboard shows the composite. In the alpha matte, black is transparent and white is opaque. DASC scores how closely the clip follows the requested fade-in. [View a still frame](../docs/assets/crystal-butterfly.png).
+Prompt `rgba_full_0152` asks for a crystal butterfly to fade into view. The top row shows each clip on a checkerboard. In the bottom row, a gradual fade-in should take the butterfly’s alpha matte from black toward white. [DASC](../eval/docs/evaluator.md#dasc) measures how closely the change matches the prompt. [View a still frame](../docs/assets/crystal-butterfly.png).
+
+</details>
 
 ## Human agreement
 

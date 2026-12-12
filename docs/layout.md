@@ -13,8 +13,8 @@
 
 | Directory | What to open |
 | :--- | :--- |
-| [data/main150](../data/main150/) | The paper’s 150-prompt video suite, its semantic anchors and archived sampling records. |
-| [data/expanded300](../data/expanded300/) | The full 300-prompt suite, the 150 additions alone, the category counts, prompt provenance and semantic anchors. |
+| [data/main150](../data/main150/) | The Standard 150 benchmark used in the paper, its semantic anchors and archived sampling records. |
+| [data/expanded300](../data/expanded300/) | The Expanded 300 benchmark, the 150 additions alone, the category counts, prompt provenance and semantic anchors. |
 | [data/paraphrases81](../data/paraphrases81/) | The original–rewrite pairs, rewrites in evaluator format, original prompt subset and semantic anchors. |
 | [data/static120](../data/static120/) | The 120 prompts used for still-image transfer. |
 | [data/tsa](../data/tsa/) | Feature vectors and auxiliary preference constraints for refitting the TSA head. |
@@ -44,8 +44,8 @@
 
 | Directory | Contents |
 | :--- | :--- |
-| [results/main150](../results/main150/) | Original video leaderboard, coverage and per-video scores. |
-| [results/expanded300](../results/expanded300/) | The full 300-prompt leaderboard and original-versus-new comparison. [new150/](../results/expanded300/new150/) gives the scores for the 150 additions alone. |
+| [results/main150](../results/main150/) | Standard 150 leaderboard, coverage and per-video scores. |
+| [results/expanded300](../results/expanded300/) | Expanded 300 leaderboard and original-versus-new comparison. [new150/](../results/expanded300/new150/) gives the scores for the 150 additions alone. |
 | [results/paraphrases81](../results/paraphrases81/) | Paired scores and model differences under prompt rewriting. |
 | [Per-item results](../results/seeded_runs/) | Scores for each cohort, model, prompt and run. |
 | [Repeated runs](../results/three_seeds/) | Comparison tables for each run, means, standard deviations, pairwise comparisons and ranking checks. |
