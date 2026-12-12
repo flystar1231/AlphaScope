@@ -30,7 +30,7 @@ The three models generated 450 videos from [150 prompts](../data/main150/prompts
 
 ## Scale expansion · 300 prompts
 
-Each model generated all [300 prompts](../data/expanded300/prompts.csv) at seed 1234, including fresh runs of the original 150. TransPixeler leads on BHI, while Wan-Alpha leads on the other four alpha metrics.
+Each model generated fresh clips for all [300 prompts](../data/expanded300/prompts.csv), including the original 150. TransPixeler leads on BHI, while Wan-Alpha leads on the other four alpha metrics.
 
 | Alpha | LF | TP | WA |
 | :--- | ---: | ---: | ---: |
@@ -63,6 +63,8 @@ Each model received prompt `rgba_full_0152`. The checkerboard shows the composit
 
 ## Human agreement
 
+Across 900 pairwise tasks, 48 raters contributed 2,700 judgments. The five alpha metrics agree with the human majority on **78.5–79.7%** of comparisons where both express a preference. They cover **95.4–100%** of comparisons with a human preference.
+
 Each of the ten metrics was tested on 30 prompts, with three model pairs per prompt. Three raters voted on each pair. A majority for either model gives a directional preference. **Coverage** is the fraction of human-decisive tasks on which the metric also chooses a direction. **Agreement** is the fraction of those covered decisions that match the majority.
 
 For example, TSA agrees on **64 of 81** directional comparisons, for **79.0%** agreement at **100%** coverage. Its paired scores are leave-one-prompt-out predictions. The released vote counts also reproduce the model-pair preference baseline, four-category Fleiss’ κ and prompt-bootstrap confidence intervals. [Per-metric results](human/per_metric.csv) · [Per-task counts](human/per_task.csv) · [Analysis code](../analysis/human_preferences.py)
@@ -71,9 +73,9 @@ For example, TSA agrees on **64 of 81** directional comparisons, for **79.0%** a
 
 | Study | Outputs |
 | :--- | :--- |
-| Three-seed stability | [Means and SDs](three_seeds/means.csv) · [Pairwise comparisons](three_seeds/pairwise.csv) · [Ranking checks](three_seeds/rankings.csv) |
+| Run-to-run stability | [Means and SDs](three_seeds/means.csv) · [Pairwise comparisons](three_seeds/pairwise.csv) · [Ranking checks](three_seeds/rankings.csv) |
 | Prompt wording | [Paired paraphrase scores](paraphrases81/paired_scores.csv) |
 | Clip duration | [Full clips and two-second windows](clip_duration/per_item.csv) |
 | Transfer to still images | [Per-image BHI](static120/bhi/per_image.csv) · [Per-image TSA](static120/tsa/per_image.csv) |
 
-The table of seeded runs includes cohort, model, prompt ID and actual seed. [Per-item scores](seeded_runs/per_item.csv) · [Statistical protocol](seeded_runs/protocol.txt) · [Rebuild the tables](../docs/reproduce.md#rebuild-the-paper-tables)
+[Per-item scores](seeded_runs/per_item.csv) · [Statistical protocol](seeded_runs/protocol.txt) · [Rebuild the tables](../docs/reproduce.md#rebuild-the-paper-tables)

@@ -13,9 +13,9 @@ bash model/models/T2I/scripts/setup_runtime.sh
 The [checkpoint manifest](manifests/SOURCE_REVISIONS.md) names the exact model revisions. Prepare the corresponding upstream weights with `scripts/download_public_weights.sh` and `scripts/download_flux.sh` from this directory, and obtain any needed access directly from the original model distributors. Each `run_benchmark.py --help` lists its base-model and weight path overrides.
 
 ```sh
-python model/tools/run_t2i.py LayerDiffuse --gpu 0 -- --limit 1 --seed 1234
-python model/tools/run_t2i.py AlphaVAE --gpu 0 -- --limit 1 --seed 1234
-python model/tools/run_t2i.py OmniAlpha --gpu 0 -- --limit 1 --seed 1234
+bash model/tools/generate.sh LayerDiffuse static120 --limit 1
+bash model/tools/generate.sh AlphaVAE static120 --limit 1
+bash model/tools/generate.sh OmniAlpha static120 --limit 1
 ```
 
-The example seed is for a new run. The historic image records lack per-image seeds. The release includes the original per-image score tables.
+These commands generate new samples on GPU 0. To select another GPU, prefix the command with `GPU=1`. The original per-image sampling records are incomplete. See the [archived scores](../../../results/static120/) for the reported results.

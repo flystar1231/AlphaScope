@@ -8,12 +8,12 @@ Python 3.10+ and its standard library are sufficient. Each command prints a CSV.
 
 ```sh
 python3 analysis/leaderboards.py --cohort paper150
-python3 analysis/leaderboards.py --cohort expanded300 --seed 1234
+python3 analysis/leaderboards.py --cohort expanded300
 python3 analysis/three_seeds.py
 python3 analysis/human_preferences.py
 ```
 
-Two values to check are Wan-Alpha’s main ATC-I (**0.9767**, 60/60 usable prompts) and TransPixeler’s 300-prompt BHI (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts at seed 1234. The historical main runs have incomplete seed and environment records. [Data and seed records](../data/README.md) · [Result files](../results/README.md)
+Two values to check are Wan-Alpha’s main ATC-I (**0.9767**, 60/60 usable prompts) and TransPixeler’s 300-prompt BHI (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts. For the original experiment, some sampling and environment records are incomplete. Use the archived clips to reproduce its scores. [Data and run records](../data/README.md) · [Result files](../results/README.md)
 
 ## Rescore an archived clip
 
@@ -61,7 +61,7 @@ python3 -m metric.evaluate --run-dir ../work/normalized/my-model \
   --eval-name my-model-alpha --eval-root ../work/evaluations
 ```
 
-For the 300-prompt suite, use `--prompt-csv ../data/expanded300/prompts.csv --config metric/config/expanded300.yaml`. For the 81 rewrites, use `--prompt-csv ../data/paraphrases81/prompts.csv --config metric/config/paraphrase81.yaml`. Each configuration selects the matching TSA anchors. [300-prompt suite](../data/expanded300/prompts.csv) · [Original–rewrite pairs](../data/paraphrases81/pairs.csv) · [Seeds](../data/seeds.csv)
+For the 300-prompt suite, use `--prompt-csv ../data/expanded300/prompts.csv --config metric/config/expanded300.yaml`. For the 81 rewrites, use `--prompt-csv ../data/paraphrases81/prompts.csv --config metric/config/paraphrase81.yaml`. Each configuration selects the matching TSA anchors. [300-prompt suite](../data/expanded300/prompts.csv) · [Original–rewrite pairs](../data/paraphrases81/pairs.csv) · [Generation records](../data/seeds.csv)
 
 ## Metric implementations
 

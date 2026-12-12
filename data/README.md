@@ -8,7 +8,7 @@ The paper’s main experiment uses 150 prompts, 30 per transparency challenge. L
 | :--- | :--- |
 | [Video prompts](main150/prompts.csv) | Prompt text, category, transparency and motion annotations, and applicable metrics |
 | [TSA semantic anchors](main150/tsa_anchors.json) | Expected material or effect and the visual evidence for each applicable prompt |
-| [Historical seed records](main150/historical_seeds.csv) | Per-sample evidence, including unknown seeds and inferred process-level seeds |
+| [Archived sampling records](main150/historical_seeds.csv) | Per-sample records, with missing values and process-level estimates marked separately |
 | [Per-video scores](../results/main150/per_video_long.csv) | Metric, model, prompt ID, evaluation status and measured value |
 
 Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics. For prompt `rgba_full_0152`, the three-model comparison shows each full frame on a neutral checkerboard alongside its stored alpha channel. [View the comparison](../results/README.md#a-crystal-butterfly-fading-into-view).
@@ -28,7 +28,7 @@ The archive is 1,841,209,789 bytes. Its SHA-256 is `02895aa557c9d249171200bd3f8e
 
 ## Scale expansion · 300 prompts
 
-The full catalog combines the 150 core prompts with 150 new prompts. Each of the five challenges contributes 60 prompts. For the expanded leaderboard, every model generated all 300 clips at seed 1234, including fresh runs of the core 150. Generation uses the per-prompt settings in the seed ledger.
+The full catalog combines the 150 core prompts with 150 new prompts. Each of the five challenges contributes 60 prompts. For the expanded leaderboard, each model generated a new clip for every prompt, including the core 150.
 
 | File | Contents |
 | :--- | :--- |
@@ -41,11 +41,11 @@ The full catalog combines the 150 core prompts with 150 new prompts. Each of the
 
 ## Paraphrases · 81 pairs
 
-For side-by-side original and rewritten text, open the pairs table and read the `original_prompt` and `paraphrase_prompt` columns. Use the rewrite catalog when generating or scoring new outputs. Each pair uses seed 1234 and matching model settings. [81 original–rewrite pairs](paraphrases81/pairs.csv) · [81 rewrites in evaluator format](paraphrases81/prompts.csv) · [Source prompts](paraphrases81/source_prompts.csv) · [Paired scores](../results/paraphrases81/paired_scores.csv)
+The pairs table lists the `original_prompt` and `paraphrase_prompt` side by side. We used the same generation settings for both prompts in each pair. Use the rewrite catalog when generating or scoring new outputs. [81 original–rewrite pairs](paraphrases81/pairs.csv) · [81 rewrites in evaluator format](paraphrases81/prompts.csv) · [Source prompts](paraphrases81/source_prompts.csv) · [Paired scores](../results/paraphrases81/paired_scores.csv)
 
-## Seeds and generation
+## Generation settings
 
-The seed ledger contains 2,043 records, including 1,350 from the 150 core prompts repeated across three models and three seeds (1234, 2345 and 3456). Join by cohort, model, prompt ID and actual seed. The three-seed, expanded-set and paraphrase runs are distributed as prompts, settings, seeds and measured scores. [Seed ledger](seeds.csv) · [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../model/README.md)
+The [per-sample records](seeds.csv) cover 2,043 generations, including three runs of each core prompt for each model. For the stability, expansion and paraphrase studies, we provide the prompts, generation settings and measured scores. [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../model/README.md)
 
 The static transfer study uses 120 image prompts for BHI and TSA. The duration study scores five-second clips in full and over early or late two-second windows. [Image prompts](static120/prompts.csv) · [Static results](../results/static120/) · [Window scores](../results/clip_duration/per_item.csv)
 

@@ -20,7 +20,7 @@
   <sup>*</sup> Corresponding author
 </p>
 
-**AlphaScope** tests generated RGBA videos for halos along object edges, flicker in moving mattes, and missed transparency cues such as glass that looks opaque or a butterfly that never fades in.
+**AlphaScope** tests whether generated objects composite cleanly onto new backgrounds and change opacity as the prompt describes.
 
 ## Table of Contents
 
@@ -35,7 +35,9 @@
 
 [![AlphaScope overview. Five transparency challenges determine which alpha metrics apply to each generated RGBA video. Five additional metrics score the composited video.](docs/assets/alphascope-overview.png)](docs/assets/alphascope-overview.pdf)
 
-*Figure 1.* Each prompt specifies the transparency expected of the subject and how it should change over time. The colored dots show which prompt categories contribute to each metric. [Full-size overview (PDF)](docs/assets/alphascope-overview.pdf)
+**AlphaScope** benchmarks transparency in text-to-RGBA video generation. Our [150 core prompts](data/main150/prompts.csv) span five challenges, from preserving individual strands of a feather to making a crystal butterfly fade into view.
+
+We evaluate foreground color and opacity together using **five reference-free alpha metrics**. Prompt annotations determine which metrics apply to each clip. We report the results alongside **five rendered-video metrics** and compare the metrics’ pairwise judgments with [human preferences](results/README.md#human-agreement). This reveals where models differ in edge quality, material transparency and stability over time.
 
 <a name="updates"></a>
 
@@ -52,14 +54,10 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/alpha-scores-mobile.png">
-  <img src="docs/assets/alpha-scores.png" width="1000" alt="Five alpha metrics on the 150- and 300-prompt suites. Wan-Alpha leads on all five core metrics. On the expanded suite TransPixeler leads on BHI and Wan-Alpha leads on the other four.">
+  <img src="docs/assets/alpha-scores.png" width="1000" alt="Radar charts comparing LayerFlow, TransPixeler and Wan-Alpha on the core and expanded suites. Higher scores lie farther from the center.">
 </picture>
 
-Each spoke runs from 0 to 1, with higher scores farther from the center. Counts show how many prompts yielded valid scores for all three models out of those assigned to the metric.
-
-**Boundary quality (BHI)** is the only alpha metric where the leader changes. Wan-Alpha leads TransPixeler on the core suite (0.7084 vs. 0.6605). TransPixeler leads on the expanded suite (0.7389 vs. 0.6667), where each model generated all 300 clips at seed 1234. [Core and added prompts compared](results/expanded300/original_vs_new.csv)
-
-**Human study.** Across 900 pairwise tasks, 48 raters contributed 2,700 judgments. The five alpha metrics agree with the human majority on **78.5–79.7%** of comparisons where both express a preference. They cover **95.4–100%** of comparisons with a human preference. [Vote counts](results/human/per_task.csv) · [Agreement by metric](results/human/per_metric.csv)
+**Wan-Alpha** leads on every alpha metric in the core suite. On the expanded suite, **TransPixeler** takes the lead on [boundary quality (BHI)](results/expanded300/original_vs_new.csv). Both charts use the same scale, with higher scores farther from the center.
 
 <a name="quick-start"></a><a name="installation"></a>
 
@@ -90,10 +88,10 @@ Run from the repository root. Each command prints one CSV table from the stored 
 
 ```sh
 python3 analysis/leaderboards.py --cohort paper150
-python3 analysis/leaderboards.py --cohort expanded300 --seed 1234
+python3 analysis/leaderboards.py --cohort expanded300
 ```
 
-[Reproduce the three-seed and human studies](docs/reproduce.md#rebuild-the-paper-tables) · [Rescore a sample clip on CPU](docs/reproduce.md#rescore-an-archived-clip)
+[Reproduce the stability and human studies](docs/reproduce.md#rebuild-the-paper-tables) · [Rescore a sample clip on CPU](docs/reproduce.md#rescore-an-archived-clip)
 
 ### Evaluate your own videos
 
@@ -115,11 +113,11 @@ Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root
 
 | Suite | What to use |
 | :--- | :--- |
-| [**Core 150**](data/main150/prompts.csv) | 30 prompts per challenge for the main benchmark. [TSA anchors](data/main150/tsa_anchors.json) · [Original seed records](data/main150/historical_seeds.csv) |
+| [**Core 150**](data/main150/prompts.csv) | 30 prompts per challenge for the main benchmark. [TSA anchors](data/main150/tsa_anchors.json) · [Archived outputs](data/README.md) |
 | [**Expanded 300**](data/expanded300/prompts.csv) | The 150 core prompts plus [150 new prompts](data/expanded300/new_prompts.csv). [Category counts](data/expanded300/coverage_summary.csv) · [TSA anchors](data/expanded300/tsa_anchors.json) |
-| [**81 pairs**](data/paraphrases81/pairs.csv) | Originals and paraphrases side by side, matched by model, seed and generation settings. [81 rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv) |
+| [**81 pairs**](data/paraphrases81/pairs.csv) | Original and rewritten prompts evaluated under matching generation settings. [81 rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv) |
 
-For the three-seed study, generate the core prompts with 1234, 2345 and 3456. The expanded and paraphrase runs use 1234. [Per-sample seeds](data/seeds.csv) · [Generation settings](data/generation_settings.json) · [Generation commands](model/README.md#generate-the-benchmark-sets)
+[Generation commands](model/README.md#generate-the-benchmark-sets) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
 
 <a name="sampled-videos"></a>
 
@@ -160,10 +158,10 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 
 | Folder | What it contains |
 | :--- | :--- |
-| [data/](data/) | Prompt sets, routing annotations, actual seeds and generation settings. |
+| [data/](data/) | Prompt sets, routing annotations and generation settings. |
 | [model/](model/) | Generation adapters for the video and image models, plus RGBA normalization. |
 | [eval/](eval/) | Metric implementations, evaluator configuration, TSA weights and tests. |
-| [analysis/](analysis/) | Scripts to rebuild leaderboards, compare seeds, analyze human votes and refit TSA. |
+| [analysis/](analysis/) | Scripts to rebuild leaderboards, compare repeated runs, analyze human votes and refit TSA. |
 | [results/](results/) | Per-item scores, 150- and 300-prompt leaderboards, paired comparisons and anonymous vote counts. |
 | [docs/](docs/) | Reproduction instructions and figures from the paper. |
 

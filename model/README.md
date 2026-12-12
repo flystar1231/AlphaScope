@@ -11,33 +11,28 @@ Run these commands from the repository root. Use a separate environment for each
 
 ## Generate the benchmark sets
 
-Use the [per-sample seed ledger](../data/seeds.csv). Original 150-prompt repetitions use 1234, 2345 and 3456. New 150-prompt examples and paired rewrites use 1234. Every model restarts its sampling generator for **each prompt**. A seed identifies a repetition within a model. It does not define a shared latent across different generators. The [generation settings](../data/generation_settings.json) record model-specific precision, sampler, guidance, frames and normalization inputs.
-
-LayerFlow resets Python, NumPy, PyTorch CPU/CUDA and the SAT model-parallel RNG tracker before each prompt in fixed-seed mode. TransPixeler passes the exact seed into its CUDA generator in this mode. Wan-Alpha passes the specified seed into each mask-generation call on all participating ranks. For the 300-prompt scale expansion, point the launcher at `data/expanded300/prompts.csv` and use 1234. For the 81 paired rewrites, use `data/paraphrases81/prompts.csv` at the same seed. [All 300 prompts](../data/expanded300/prompts.csv) · [Original and rewritten text](../data/paraphrases81/pairs.csv)
+The [launcher](tools/generate.sh) selects the prompt file and sampling settings for each run. Choose a model below and replace the checkpoint paths with your local paths. For the [expanded suite](../data/expanded300/prompts.csv) or [paired rewrites](../data/paraphrases81/pairs.csv), replace `main150` with `expanded300` or `paraphrases81`.
 
 ```sh
-python model/tools/run_layerflow.py --prompt-csv data/main150/prompts.csv \
-  --output-dir work/native/LayerFlow_1234 --seed 1234 --fixed-seed-per-prompt
+bash model/tools/generate.sh LayerFlow main150
 
-python model/tools/run_transpixeler_batch.py --prompt-csv data/main150/prompts.csv \
-  --model-path /path/to/CogVideoX-5b --lora-path /path/to/cogvideox_rgba_lora.safetensors \
-  --output-dir work/native/TransPixeler_1234 --status-path work/transpixeler.jsonl \
-  --base-seed 1234 --fixed-seed-per-prompt
+bash model/tools/generate.sh TransPixeler main150 \
+  --model-path /path/to/CogVideoX-5b --lora-path /path/to/cogvideox_rgba_lora.safetensors
 
-torchrun --standalone --nproc_per_node=2 model/tools/run_wan_alpha_original.py \
-  --csv_path data/main150/prompts.csv --output_dir work/native/WanAlpha_1234 \
-  --model_name Wan-Alpha --base_seed 1234 --ulysses_size 2 --dit_fsdp --t5_cpu \
-  --fsdp_cpu_offload false --offload_model false --ckpt_dir /path/to/Wan2.1-T2V-14B \
+bash model/tools/generate.sh Wan-Alpha main150 \
+  --ckpt_dir /path/to/Wan2.1-T2V-14B \
   --vae_lora_checkpoint /path/to/decoder.bin --lora_path /path/to/t2v.safetensors \
   --lightx2v_path /path/to/lightx2v.safetensors --cache_path_mask /path/to/gauss_mask
 ```
 
+Video outputs go to `work/native/<suite>/run-<run>/<model>/`. For the stability study, run each `main150` command once as shown, then prefix it with `ALPHASCOPE_RUN=2` and `ALPHASCOPE_RUN=3` for the other repetitions. The expanded suite and rewrites use the same sampling settings as the first repetition. [Per-sample records](../data/seeds.csv) · [Model settings](../data/generation_settings.json)
+
 ## Normalize and evaluate
 
 ```sh
-python model/tools/normalize_rgba_run.py --source-dir work/native/TransPixeler_1234 \
-  --output-dir work/normalized/TransPixeler_1234 --target-frames 16 \
+python3 model/tools/normalize_rgba_run.py --source-dir work/native/main150/run-1/TransPixeler \
+  --output-dir work/normalized/main150/run-1/TransPixeler --target-frames 16 \
   --target-fps 8 --target-width 720 --target-height 480
 ```
 
-Run the evaluator on `work/normalized/TransPixeler_1234` as in the [evaluation guide](../docs/reproduce.md#evaluate-your-own-model). When scoring the 300-prompt catalog, use `--config metric/config/expanded300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. The historical main table can be rescored directly using the archived, normalized inputs in the release.
+Run the evaluator on `work/normalized/main150/run-1/TransPixeler` as in the [evaluation guide](../docs/reproduce.md#evaluate-your-own-model). When scoring the 300-prompt catalog, use `--config metric/config/expanded300.yaml` from `eval/` so the TSA anchors match the catalog. Use `metric/config/paraphrase81.yaml` for the paired-rewrite catalog. To reproduce the original main table, use the archived, normalized inputs in the release.

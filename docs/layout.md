@@ -2,7 +2,7 @@
 
 | Directory | Contents |
 | :--- | :--- |
-| [data](../data/) | Prompt text and annotations, TSA anchors, generation settings and recorded sampler seeds. |
+| [data](../data/) | Prompt text and annotations, TSA anchors, generation settings and sampling records. |
 | [model](../model/) | Generation adapters and output normalization. Use this to generate a model’s RGBA clips. |
 | [eval](../eval/) | The ten metrics, runtime configuration, tests and the fitted TSA weights. Use this to score normalized clips. |
 | [analysis](../analysis/) | Commands that rebuild the reported tables from released scores or vote counts. |
@@ -13,7 +13,7 @@
 
 | Directory | What to open |
 | :--- | :--- |
-| [data/main150](../data/main150/) | The paper’s 150-prompt video suite, its semantic anchors and historical seed records. |
+| [data/main150](../data/main150/) | The paper’s 150-prompt video suite, its semantic anchors and archived sampling records. |
 | [data/expanded300](../data/expanded300/) | The full 300-prompt suite, the 150 additions alone, the category counts, prompt provenance and semantic anchors. |
 | [data/paraphrases81](../data/paraphrases81/) | The original–rewrite pairs, rewrites in evaluator format, original prompt subset and semantic anchors. |
 | [data/static120](../data/static120/) | The 120 prompts used for still-image transfer. |
@@ -47,8 +47,8 @@
 | [results/main150](../results/main150/) | Original video leaderboard, coverage and per-video scores. |
 | [results/expanded300](../results/expanded300/) | The full 300-prompt leaderboard and original-versus-new comparison. [new150/](../results/expanded300/new150/) gives the scores for the 150 additions alone. |
 | [results/paraphrases81](../results/paraphrases81/) | Paired scores and model differences under prompt rewriting. |
-| [results/seeded_runs](../results/seeded_runs/) | Per-item scores shared by the seeded experiments, keyed by cohort, model, prompt ID and seed. |
-| [results/three_seeds](../results/three_seeds/) | Means, standard deviations, pairwise comparisons and ranking checks. [1234/](../results/three_seeds/1234/), [2345/](../results/three_seeds/2345/) and [3456/](../results/three_seeds/3456/) contain the individual runs’ comparison tables. |
+| [Per-item results](../results/seeded_runs/) | Scores for each cohort, model, prompt and run. |
+| [Repeated runs](../results/three_seeds/) | Comparison tables for each run, means, standard deviations, pairwise comparisons and ranking checks. |
 | [results/human](../results/human/) | Four anonymous vote counts per task and agreement statistics per metric. |
 | [results/static120](../results/static120/) | Per-image scores for [BHI](../results/static120/bhi/) and [TSA](../results/static120/tsa/). |
 | [results/clip_duration](../results/clip_duration/) | Scores for five-second clips and their early and late two-second windows. [full/](../results/clip_duration/full/) summarizes scores across windows. [paired/](../results/clip_duration/paired/) also reports differences for matched clips. |
