@@ -39,20 +39,33 @@ def summarize(rows):
         yield dict(metric=metric, routed_prompt_count=len(routed), common_prompt_count=len(valid),
                    **{m: statistics.mean(models[m][p] for p in sorted(valid)) for m in MODELS})
 
+
+# The archive and the repeat runs share prompts but contain different clips.
+RUN_COHORTS = {
+    "rerun150": ("original150",),
+    "new150": ("expand150",),
+    "expanded300": ("original150", "expand150"),
+    "paraphrases81": ("paraphrase81",),
+}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cohort", choices=("paper150", "original150", "expand150", "expanded300", "pooled300", "paraphrase81"), default="paper150")
+    parser.add_argument(
+        "--cohort", choices=("main150", *RUN_COHORTS), default="main150",
+        help="Use main150 for Standard 150 or rerun150 for a fresh run on the same prompts.",
+    )
     parser.add_argument("--seed", type=int, choices=(1234, 2345, 3456))
     args = parser.parse_args()
-    if args.cohort == "paper150":
+    if args.cohort == "main150":
         if args.seed is not None:
-            parser.error("The historical main table uses the archived outputs without a common seed.")
+            parser.error("Standard 150 uses archived clips. Select rerun150 to choose a seed.")
         rows = read_rows(MAIN / "per_video_long.csv")
     else:
         seed = args.seed or 1234
-        if seed != 1234 and args.cohort != "original150":
+        if seed != 1234 and args.cohort != "rerun150":
             parser.error("This cohort was evaluated at seed 1234 only.")
-        cohorts = {"original150", "expand150"} if args.cohort in {"expanded300", "pooled300"} else {args.cohort}
+        cohorts = RUN_COHORTS[args.cohort]
         rows = (r for r in read_rows(ROOT / "results/seeded_runs/per_item.csv")
                 if r["cohort"] in cohorts and int(r["seed_group"]) == seed)
     summary = list(summarize(rows))

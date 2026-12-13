@@ -4,9 +4,9 @@ Run these commands from the repository root. Use a separate environment for each
 
 ## Video checkpoints
 
-- [LayerFlow](https://github.com/SihuiJi/LayerFlow) uses the CogVideoX-2b SAT T5/VAE and its RGBA checkpoint. Place `CogVideoX-2b-sat/{t5-v1_1-xxl,vae}` and `multi-layer-generation-rgba` under `model/model_weights/LayerFlow/`, or set the paths in a copy of the model YAML. The launcher runs from the vendor SAT directory.
-- [TransPixeler](https://github.com/wileewang/TransPixar) uses CogVideoX-5b and its RGBA LoRA. Supply both paths on the command line.
-- [Wan-Alpha](https://github.com/WeChatCV/Wan-Alpha) uses Wan2.1-T2V-14B, the Wan-Alpha decoder and LoRA, Lightx2v and the Gaussian mask cache. Supply the original checkpoints to the launcher.
+- [LayerFlow](models/LayerFlow/README.md) uses the CogVideoX-2b SAT T5/VAE and its RGBA checkpoint. Place `CogVideoX-2b-sat/{t5-v1_1-xxl,vae}` and `multi-layer-generation-rgba` under `model/model_weights/LayerFlow/`, or set the paths in a copy of the model YAML. The launcher runs from the vendor SAT directory.
+- [TransPixeler](models/TransPixeler/README.md) uses CogVideoX-5b and its RGBA LoRA. Supply both paths on the command line.
+- [Wan-Alpha](models/Wan-Alpha/readme.md) uses Wan2.1-T2V-14B, the Wan-Alpha decoder and LoRA, Lightx2v and the Gaussian mask cache. Supply the original checkpoints to the launcher.
 - For LayerDiffuse, AlphaVAE and OmniAlpha, see the [image generator setup](models/T2I/README.md) and [pinned revisions](models/T2I/manifests/SOURCE_REVISIONS.md).
 
 ## Generate the benchmark sets

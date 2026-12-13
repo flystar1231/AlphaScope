@@ -1,5 +1,5 @@
 {
-  "scope": "Follow-up evaluator snapshot, October 2026",
+  "scope": "Evaluation environment for the repeated runs, Expanded 300 and paraphrases (October 2026)",
   "versions": {
     "torch": "2.4.0",
     "torchvision": "0.19.0",

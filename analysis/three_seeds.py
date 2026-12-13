@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify follow-up prompt and seed coverage and recompute the three-seed summary."""
+"""Check prompt coverage and recompute the three-run summary."""
 from collections import defaultdict
 import csv
 import math
@@ -20,16 +20,16 @@ def catalog(path):
 
 def verify_seeds():
     original = catalog(ROOT / "data/main150/prompts.csv")
-    expanded = catalog(ROOT / "data/expanded300/new_prompts.csv")
-    pooled = catalog(ROOT / "data/expanded300/prompts.csv")
+    additions = catalog(ROOT / "data/expanded300/new_prompts.csv")
+    expanded = catalog(ROOT / "data/expanded300/prompts.csv")
     paraphrases = catalog(ROOT / "data/paraphrases81/prompts.csv")
-    if len(original) != 150 or len(expanded) != 150 or len(paraphrases) != 81:
+    if len(original) != 150 or len(additions) != 150 or len(paraphrases) != 81:
         raise ValueError("Unexpected catalog size")
-    if original & expanded or original | expanded != pooled:
-        raise ValueError("The pooled catalog must contain the two disjoint 150-prompt cohorts")
+    if original & additions or original | additions != expanded:
+        raise ValueError("Expanded 300 must contain Standard 150 and 150 distinct additions")
     expected = set()
     for cohort, prompts, seeds in (("original150", original, SEEDS),
-                                   ("expand150", expanded, (1234,)), ("paraphrase81", paraphrases, (1234,))):
+                                   ("expand150", additions, (1234,)), ("paraphrase81", paraphrases, (1234,))):
         expected.update((cohort, pid, model, seed) for pid in prompts for model in MODELS for seed in seeds)
     seen = set()
     for row in read_rows(ROOT / "data/seeds.csv"):

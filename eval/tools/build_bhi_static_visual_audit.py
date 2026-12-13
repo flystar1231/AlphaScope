@@ -249,11 +249,13 @@ def _build_html(
         body.append(
             f"""<tr><th>{html.escape(prompt["prompt_id"])}<br><span>{html.escape(prompt["selection_stratum"])}; spread {prompt["spread"]:.3f}</span><br><small>{html.escape(prompt["prompt"])}</small></th>{"".join(cells)}</tr>"""
         )
-    return f"""<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>BHI natural boundary alignment audit</title>
+    return f"""<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>BHI boundary comparisons</title>
 <style>body{{font-family:system-ui,sans-serif;background:#0b1220;color:#e5e7eb;margin:20px}}p{{max-width:1100px;line-height:1.6;color:#b8c3d4}}table{{width:100%;border-collapse:collapse;font-size:13px}}th,td{{border:1px solid #334155;padding:10px;vertical-align:top}}th{{width:220px;background:#111827;text-align:left}}th span,small{{color:#94a3b8;font-weight:400}}td img{{display:block;width:100%;min-width:420px;margin:8px 0;border:1px solid #475569}}</style></head><body>
-<h1>BHI 自然输出边界对齐诊断</h1>
-<p>这是分差极端样本与近分对照的诊断页，不是正式盲评抽样。每个局部框只由该图 Alpha 中可评估的边界密度决定，不读取 RGB 污染误差、BHI 分数或模型身份。同一局部分别合成到暗底和亮底，并保留 Alpha 局部；只判断暗边、亮边、色边或 halo，不判断主体是否更漂亮、颜色更亮或语义更正确。</p>
-<table><thead><tr><th>Prompt / 抽样层</th>{"".join(f"<th>{html.escape(model)}</th>" for model in MODELS)}</tr></thead><tbody>{"".join(body)}</tbody></table>
+<h1>Boundary halos in generated images</h1>
+<p>These examples illustrate large score gaps and near ties. The blind study used a separate sample.
+We select each crop by the density of eligible alpha edges alone. Compare the same edge over dark
+and light backgrounds alongside the alpha matte. Look for dark, bright or colored fringes.</p>
+<table><thead><tr><th>Prompt / Stratum</th>{"".join(f"<th>{html.escape(model)}</th>" for model in MODELS)}</tr></thead><tbody>{"".join(body)}</tbody></table>
 </body></html>"""
 
 

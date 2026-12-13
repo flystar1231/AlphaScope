@@ -15,7 +15,7 @@
 | :--- | :--- |
 | [data/main150](../data/main150/) | The Standard 150 benchmark used in the paper, its semantic anchors and archived sampling records. |
 | [data/expanded300](../data/expanded300/) | The Expanded 300 benchmark, the 150 additions alone, the category counts, prompt provenance and semantic anchors. |
-| [data/paraphrases81](../data/paraphrases81/) | The original–rewrite pairs, rewrites in evaluator format, original prompt subset and semantic anchors. |
+| [data/paraphrases81](../data/paraphrases81/) | The original–rewrite pairs, rewrites in evaluator format, original prompt IDs and semantic anchors. |
 | [data/static120](../data/static120/) | The 120 prompts used for still-image transfer. |
 | [data/tsa](../data/tsa/) | Feature vectors and auxiliary preference constraints for refitting the TSA head. |
 
@@ -55,4 +55,4 @@
 | [results/diagnostics](../results/diagnostics/) | Category and event breakdowns, bootstrap intervals, threshold sensitivity, and controlled metric checks. |
 | [results/controls](../results/controls/) | [flow_difference_human/](../results/controls/flow_difference_human/) compares an optical-flow baseline with human preferences, overall and by model pair. |
 
-The original paper Overview and the crystal-butterfly comparison are in [docs/assets](assets/). For command-line examples, see the [evaluation guide](reproduce.md).
+The overview figure and radar charts are in [docs/assets](assets/). For command-line examples, see the [evaluation guide](reproduce.md).

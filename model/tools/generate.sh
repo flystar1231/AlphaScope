@@ -41,7 +41,7 @@ case "$model" in
         ;;
     Wan-Alpha)
         # All ranks use this value for each mask-generation call.
-        exec torchrun --standalone --nproc_per_node=2 model/tools/run_wan_alpha_original.py \
+        exec torchrun --standalone --nproc_per_node=2 model/tools/run_wan_alpha.py \
             --csv_path "$prompts" --output_dir "$out" --model_name Wan-Alpha \
             --base_seed "$seed" --ulysses_size 2 --dit_fsdp --t5_cpu \
             --fsdp_cpu_offload false --offload_model false "$@"

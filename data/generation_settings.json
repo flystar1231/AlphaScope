@@ -12,8 +12,8 @@
     "vae_temporal_chunking": true,
     "vae_spatial_tiling": false,
     "write_rgba_webm": false,
-    "native_frames_semantics": "16 output frames per layer, not 16 total internal concatenated frames",
-    "prompt_adapter": "Keep current foreground/background/blended-layer text templates; source prompt text stays frozen.",
+    "native_frames_semantics": "Each generated layer contains 16 frames.",
+    "prompt_adapter": "LayerFlow strips a trailing 'isolated on a transparent background' from the foreground text, uses 'a clean empty background' for the background layer and appends 'on a clean empty background' for the composite.",
     "model_config_relative": "model/models/LayerFlow/sat/configs/cogvideox_2b_stage2_gen_rgba.yaml",
     "sampling_config_relative": "model/models/LayerFlow/sat/configs/sft_stage2_gen_rgba_test.yaml"
   },
@@ -51,7 +51,6 @@
     "t5_cpu": true,
     "dit_parameter_cpu_offload": false,
     "offload_model": false,
-    "write_rgba_webm": true,
-    "assigned_host": "local"
+    "write_rgba_webm": true
   }
 }

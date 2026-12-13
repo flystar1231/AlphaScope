@@ -84,7 +84,7 @@ The full evaluation also scores the rendered videos using Qwen3-VL and VBench. [
 Run from the repository root. Each command prints one CSV table from the stored per-video scores.
 
 ```sh
-python3 analysis/leaderboards.py --cohort paper150
+python3 analysis/leaderboards.py --cohort main150
 python3 analysis/leaderboards.py --cohort expanded300
 ```
 

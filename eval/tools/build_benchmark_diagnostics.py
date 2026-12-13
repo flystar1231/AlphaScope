@@ -685,11 +685,11 @@ def build_paper_tables(
         "",
         *_dasc_table(dasc_rows),
         "",
-        "完整的 95% bootstrap 区间见 `dasc_event_model_summary.csv`。",
+        "See `dasc_event_model_summary.csv` for the 95% bootstrap intervals.",
         "",
         "## S4. DASC human alignment by event",
         "",
-        "| 事件族 | prompts | 可比较任务 | 一致任务 | 一致率 |",
+        "| Event family | Prompts | Comparable pairs | Agreements | Agreement rate |",
         "|---|---:|---:|---:|---:|",
     ]
     for row in human_rows:
@@ -707,8 +707,8 @@ def build_paper_tables(
             "",
             *_threshold_table(threshold_rows),
             "",
-            "类别与子类别完整结果分别见 `category_model_bootstrap.csv` 和 "
-            "`subcategory_model_summary.csv`。",
+            "For category and subcategory results, see `category_model_bootstrap.csv` and "
+            "`subcategory_model_summary.csv`.",
             "",
         ]
     )
@@ -887,10 +887,6 @@ def main() -> int:
         "formal_metric_spec": "aaai2027",
         "evaluator_version": "aaai2027",
         "included_experiments": ["static_transfer", "controlled_checks", "event_families", "subcategories", "sensitivity", "bootstrap"],
-        "excluded_unlisted_analyses": True,
-        "new_media_generated": False,
-        "new_human_responses_collected": False,
-        "formal_scores_changed": False,
         "protocol": {
             "strict_three_model_common_prompts": True,
             "bootstrap_unit": "prompt",

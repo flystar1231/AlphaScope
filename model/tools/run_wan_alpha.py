@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run original Wan-Alpha inference and save AlphaScope-standard outputs."""
+"""Generate RGBA videos with Wan-Alpha for AlphaScope."""
 
 from __future__ import annotations
 
@@ -28,14 +28,14 @@ JSON_COLUMNS = {"target_objects", "object_alpha_binding", "intended_metrics"}
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Batch generate RGBA videos with original Wan-Alpha 4-step inference."
+        description="Generate RGBA videos with four-step Wan-Alpha inference."
     )
     parser.add_argument("--wan_repo", type=Path, default=CODE_ROOT / "models/Wan-Alpha")
     parser.add_argument("--csv_path", type=Path, required=True)
     parser.add_argument("--id_column", type=str, default="prompt_id")
     parser.add_argument("--prompt_column", type=str, default="prompt")
     parser.add_argument("--output_dir", type=Path, required=True)
-    parser.add_argument("--model_name", type=str, default="wan-alpha-original-4step")
+    parser.add_argument("--model_name", type=str, default="Wan-Alpha")
     parser.add_argument("--row_limit", type=int, default=None)
     parser.add_argument("--num_shards", type=int, default=1)
     parser.add_argument("--shard_index", type=int, default=0)
@@ -55,6 +55,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--t5_fsdp", action="store_true")
     parser.add_argument("--t5_cpu", action="store_true")
     parser.add_argument("--dit_fsdp", action="store_true")
+    parser.add_argument("--fsdp_cpu_offload", type=str2bool, default=True)
     parser.add_argument("--lora_ratio", type=float, default=1.0)
     parser.add_argument("--lora_prefix", type=str, default="")
     parser.add_argument("--base_seed", type=int, default=-1)
@@ -296,13 +297,13 @@ def run(args: argparse.Namespace) -> None:
                     reduce_dtype=reduce_dtype,
                     buffer_dtype=buffer_dtype,
                 ),
-                cpu_offload=CPUOffload(offload_params=True),
+                cpu_offload=CPUOffload(offload_params=args.fsdp_cpu_offload),
                 device_id=device_id,
                 sync_module_states=sync_module_states,
             )
 
         wan_t2v_module.shard_model = shard_model_with_cpu_offload
-        logging.info("Using AlphaScope-local FSDP CPU parameter offload.")
+        logging.info("FSDP CPU parameter offload: %s", args.fsdp_cpu_offload)
 
     rank = int(os.getenv("RANK", 0))
     world_size = int(os.getenv("WORLD_SIZE", 1))

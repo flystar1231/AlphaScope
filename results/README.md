@@ -52,22 +52,6 @@ The expanded benchmark doubles each challenge to 60 prompts. Each model generate
 
 [Full leaderboard (CSV)](expanded300/leaderboard.csv) · [Original versus new prompts](expanded300/original_vs_new.csv) · [150 additions only](expanded300/new150/comparison.csv) · [Per-item scores](seeded_runs/per_item.csv)
 
-<a name="a-crystal-butterfly-fading-into-view"></a>
-
-<details>
-<summary><strong>DASC example</strong> · Does the crystal butterfly gradually fade into view?</summary>
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="../docs/assets/crystal-butterfly-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="../docs/assets/crystal-butterfly.png">
-  <source media="(max-width: 600px)" srcset="../docs/assets/crystal-butterfly-mobile.gif">
-  <img src="../docs/assets/crystal-butterfly.gif" width="1140" alt="Three models generate a crystal butterfly fading into view. Checkerboard composites are paired with grayscale alpha mattes. Fade-in scores are 0.000 for LayerFlow, 0.000 for TransPixeler and 0.522 for Wan-Alpha.">
-</picture>
-
-Prompt `rgba_full_0152` asks for a crystal butterfly to fade into view. The top row shows each clip on a checkerboard. In the bottom row, a gradual fade-in should take the butterfly’s alpha matte from black toward white. [DASC](../eval/docs/evaluator.md#dasc) measures how closely the change matches the prompt. [View a still frame](../docs/assets/crystal-butterfly.png).
-
-</details>
-
 ## Human agreement
 
 Across 900 pairwise tasks, 48 raters contributed 2,700 judgments. The five alpha metrics agree with the human majority on **78.5–79.7%** of comparisons where both express a preference. They cover **95.4–100%** of comparisons with a human preference.
@@ -85,4 +69,4 @@ For example, TSA agrees on **64 of 81** directional comparisons, for **79.0%** a
 | Clip duration | [Full clips and two-second windows](clip_duration/per_item.csv) |
 | Transfer to still images | [Per-image BHI](static120/bhi/per_image.csv) · [Per-image TSA](static120/tsa/per_image.csv) |
 
-[Per-item scores](seeded_runs/per_item.csv) · [Statistical protocol](seeded_runs/protocol.txt) · [Rebuild the tables](../docs/reproduce.md#rebuild-the-paper-tables)
+[Per-item scores](seeded_runs/per_item.csv) · [Statistical protocol](../docs/reproduce.md#statistical-protocol) · [Rebuild the tables](../docs/reproduce.md#rebuild-the-paper-tables)

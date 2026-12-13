@@ -42,7 +42,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--shard-index", type=int, default=0)
     parser.add_argument("--base-seed", type=int, default=1234)
     parser.add_argument("--fixed-seed-per-prompt", action="store_true",
-                        help="Restart each prompt at the supplied seed, as in the follow-up experiments.")
+                        help="Restart the random generator at the supplied seed for each prompt.")
     parser.add_argument("--guidance-scale", type=float, default=6.0)
     parser.add_argument("--num-inference-steps", type=int, default=50)
     parser.add_argument("--num-frames", type=int, default=49)

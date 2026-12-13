@@ -371,18 +371,20 @@ def build_html(rows: list[dict[str, Any]], summary: dict[str, Any]) -> str:
             f"<td>{model_summary['median']:.4f}</td></tr>"
         )
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BHI static image transfer audit</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BHI on still images</title>
 <style>
 body{{font-family:system-ui,sans-serif;margin:20px;background:#10131a;color:#edf1f7}} h1{{font-size:22px}} .note{{max-width:1150px;color:#bdc7d6;line-height:1.55}}
 table{{border-collapse:collapse;width:100%;font-size:13px;margin-bottom:24px}} th,td{{border:1px solid #394253;padding:8px;vertical-align:top}} th{{background:#202735}} small{{display:block;color:#aeb8c8;max-width:360px}}
 .split{{display:block;width:260px;height:260px;margin:6px 0;background:linear-gradient(90deg,#111 0 50%,#eee 50% 100%);overflow:hidden}} .split img{{width:100%;height:100%;object-fit:contain}}
 button{{margin:4px;padding:7px 12px}}
 </style></head><body>
-<h1>BHI 透明图像静态迁移审计</h1>
-<p class="note">这里使用正式的人类偏好对齐 BHI 定义：从局部内法线方向寻找干净前景参考，并测量黑/白合成背景上的可见边界污染。页面将同一 RGBA 图显示在黑/白分屏背景上，便于观察暗边、亮边、色边和 halo。512 与 1024 输出不重采样，边界带按分辨率归一化。</p>
-<table><thead><tr><th>模型</th><th>可评</th><th>条件均值</th><th>严格共同集均值</th><th>中位数</th></tr></thead><tbody>{"".join(summary_rows)}</tbody></table>
-<div><button onclick="filterRows('all')">全部</button><button onclick="filterRows('opaque_object')">不透明对象</button><button onclick="filterRows('soft_edge_fine_structure')">细结构边缘</button></div>
+<h1>Boundary halos in still images</h1>
+<p class="note">Each image spans a dark and a light background to reveal halos. BHI compares
+the composited edge with a foreground reference sampled along the inward normal.
+We score images at their native resolution and scale the boundary width with image size.</p>
+<table><thead><tr><th>Model</th><th>Valid images</th><th>Mean on valid images</th><th>Mean on shared images</th><th>Median</th></tr></thead><tbody>{"".join(summary_rows)}</tbody></table>
+<div><button onclick="filterRows('all')">All</button><button onclick="filterRows('opaque_object')">Opaque objects</button><button onclick="filterRows('soft_edge_fine_structure')">Fine edges</button></div>
 <table><thead><tr><th>Prompt</th>{"".join(f"<th>{html.escape(model)}</th>" for model in MODELS)}</tr></thead><tbody>{"".join(prompt_rows)}</tbody></table>
 <script>function filterRows(c){{document.querySelectorAll('tbody tr[data-category]').forEach(r=>r.style.display=(c==='all'||r.dataset.category===c)?'':'none')}};</script>
 </body></html>"""

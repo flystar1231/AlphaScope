@@ -11,7 +11,7 @@ The paper’s main experiment uses 150 prompts, 30 per transparency challenge. L
 | [Archived sampling records](main150/historical_seeds.csv) | Per-sample records, with missing values and process-level estimates marked separately |
 | [Per-video scores](../results/main150/per_video_long.csv) | Metric, model, prompt ID, evaluation status and measured value |
 
-Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics. For prompt `rgba_full_0152`, the three-model comparison shows each full frame on a neutral checkerboard alongside its stored alpha channel. [View the comparison](../results/README.md#a-crystal-butterfly-fading-into-view).
+Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics.
 
 ```text
 alphascope-main150/
@@ -35,12 +35,14 @@ Expanded 300 combines all prompts from Standard 150 with 150 new prompts. Each o
 | [150 additions](expanded300/new_prompts.csv) | New prompts only |
 | [Category counts](expanded300/coverage_summary.csv) · [Metric counts](expanded300/metric_coverage.csv) | Original, added and combined counts |
 | [TSA anchors](expanded300/tsa_anchors.json) | Semantic evidence for all 180 TSA-routed prompts |
-| [New-prompt provenance](expanded300/prompt_provenance.csv) | Routing templates and drafting method for the 150 additions |
+| [Routing templates](expanded300/prompt_provenance.csv) | Each new prompt ID and its Standard 150 routing template |
 | [Expanded leaderboard](../results/expanded300/leaderboard.csv) | Model scores and common-prompt counts |
+
+An AI assistant drafted the 150 additions. Each uses a Standard 150 prompt as a template for assigning metrics. The new prompts describe different content and were not independently validated by human reviewers.
 
 ## Paraphrases · 81 pairs
 
-The pairs table lists the `original_prompt` and `paraphrase_prompt` side by side. We used the same generation settings for both prompts in each pair. Use the rewrite catalog when generating or scoring new outputs. [81 original–rewrite pairs](paraphrases81/pairs.csv) · [81 rewrites in evaluator format](paraphrases81/prompts.csv) · [Source prompts](paraphrases81/source_prompts.csv) · [Paired scores](../results/paraphrases81/paired_scores.csv)
+The pairs table lists the `original_prompt` and `paraphrase_prompt` side by side. We used the same generation settings for both prompts in each pair. Match `source_prompt_id` to the [Standard 150 catalog](main150/prompts.csv) for the original annotations. Use the rewrite catalog for generation and scoring. [81 original–rewrite pairs](paraphrases81/pairs.csv) · [81 rewrites in evaluator format](paraphrases81/prompts.csv) · [Paired scores](../results/paraphrases81/paired_scores.csv)
 
 ## Generation settings
 
