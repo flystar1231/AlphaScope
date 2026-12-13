@@ -160,3 +160,5 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
   year      = {2027}
 }
 ```
+
+The [Apache License 2.0](LICENSE) applies only to AlphaScope’s original source code. [Data and third-party terms](data/README.md#usage-terms)

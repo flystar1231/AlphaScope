@@ -54,6 +54,16 @@ The static transfer study uses 120 image prompts for BHI and TSA. The duration s
 
 The study collected 2,700 judgments across 900 tasks. Each task records anonymous counts for the two model choices, tie and unsure. These counts support the majority, agreement and coverage analyses in the paper. [Task-level vote counts](../results/human/per_task.csv) · [Analysis](../analysis/human_preferences.py)
 
-## Model licenses
+## Usage terms
 
-Third-party model components retain their upstream licenses. Checkpoints are obtained from their original distributors. [Model sources](../model/README.md#video-checkpoints)
+**Prompts and annotations.** You may use the AlphaScope prompts and their annotations free of charge for research. This permission covers Standard 150, Expanded 300, the 81 paraphrase pairs and the 120 still-image prompts, including their category labels, motion and transparency annotations, metric assignments and TSA anchors.
+
+**Generated videos.** The [450 Standard 150 clips](https://github.com/flystar1231/AlphaScope/releases/tag/main150) fall outside the code license and the prompt permission above. When reusing a clip, follow any output terms that apply to its generator and base model.
+
+| Generator | Code license | Base model |
+| :--- | :--- | :--- |
+| [LayerFlow](https://huggingface.co/zjuJish/LayerFlow) | [MIT](../model/models/LayerFlow/LICENSE) | [CogVideoX-2b](https://huggingface.co/zai-org/CogVideoX-2b) |
+| [TransPixeler](https://huggingface.co/wileewang/TransPixar) | [Adobe Research License](../model/models/TransPixeler/LICENSE.md) | [CogVideoX-5b](https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE) |
+| [Wan-Alpha](https://huggingface.co/htdong/Wan-Alpha) | [MIT](../model/models/Wan-Alpha/LICENSE) | [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B) |
+
+**Third-party components.** Upstream terms continue to apply to model weights and third-party code, including adaptations. The Adobe Research License limits use of the bundled TransPixeler code to noncommercial research. [Model sources and checkpoint instructions](../model/README.md#video-checkpoints)
