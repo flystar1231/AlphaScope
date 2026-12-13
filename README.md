@@ -40,8 +40,8 @@ We evaluate foreground color and opacity together using **five reference-free al
 
 ## 🔥 Updates
 
-- **[12/2026]** Added the [Expanded 300 leaderboard](results/README.md#expanded-leaderboard) and a prompt sensitivity test with [81 paraphrase pairs](data/paraphrases81/pairs.csv).
-- **[12/2026]** The [Standard 150 archive](https://github.com/flystar1231/AlphaScope/releases/tag/main150) includes 450 RGBA videos from LayerFlow, TransPixeler and Wan-Alpha.
+- **[12/2026]** We released AlphaScope’s [evaluation code](eval/), [prompt suite](#prompt-sets) and [450 RGBA videos](https://github.com/flystar1231/AlphaScope/releases/tag/main150).
+- **[11/2026]** AlphaScope was accepted to [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/).
 
 <a name="main-results"></a><a name="evaluation-results"></a>
 
