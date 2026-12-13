@@ -3,10 +3,10 @@
 | Directory | Contents |
 | :--- | :--- |
 | [data](../data/) | Prompt text and annotations, TSA anchors, generation settings and sampling records. |
-| [model](../model/) | Generation adapters and output normalization. Use this to generate a model’s RGBA clips. |
 | [eval](../eval/) | The ten metrics, runtime configuration, tests and the fitted TSA weights. Use this to score normalized clips. |
 | [analysis](../analysis/) | Commands that rebuild the reported tables from released scores or vote counts. |
 | [results](../results/) | Per-item scores, model comparisons, human votes and statistical summaries. |
+| [generation](../generation/) | Optional adapters, upstream setup and RGBA normalization for baseline reproduction. |
 | [docs](./) | Reproduction instructions and figures used by the repository. |
 
 ## Datasets
@@ -23,22 +23,22 @@
 
 | Directory | Contents |
 | :--- | :--- |
-| [model/tools](../model/tools/) | Video and image launchers, RGBA output utilities and normalization to the evaluation format. |
-| [model/models](../model/models/) | Model-specific code for LayerFlow, TransPixeler and Wan-Alpha. [T2I](../model/models/T2I/) contains static-image adapters, setup scripts, patches and pinned upstream revisions. |
 | [eval/metric](../eval/metric/) | Evaluator and comparison entry points. [core](../eval/metric/core/) handles data and aggregation, [metrics](../eval/metric/metrics/) implements the scores, [models](../eval/metric/models/) runs and loads scoring models, and [config](../eval/metric/config/) contains dataset settings. |
 | [eval/weights](../eval/weights/) | The fitted TSA head distributed with the evaluator. |
 | [eval/tools](../eval/tools/) | Static-image scoring, controlled metric checks and breakdowns by category or event. |
 | [eval/tests](../eval/tests/) | Regression tests for metrics, data contracts and video input. |
 | [eval/docs](../eval/docs/) | Metric definitions, evaluation protocol and static-image transfer details. |
 
-### Inside the generators
+### Optional baseline generation
 
-| Generator | Where to look |
+[Setup](../generation/setup_models.py) fetches selected upstream revisions into `work/upstream/`. [The launcher](../generation/generate.sh) reads the prompt sets in `data/`. [Normalization](../generation/normalize_rgba_run.py) converts native videos to the evaluator’s common frame size and sampling rate.
+
+| Baseline | Adapter |
 | :--- | :--- |
-| [LayerFlow](../model/models/LayerFlow/) | [alphascope/](../model/models/LayerFlow/alphascope/) connects the benchmark launcher to LayerFlow. The upstream [sat/](../model/models/LayerFlow/sat/) tree includes inference configurations, the diffusion model and the video autoencoder. |
-| [TransPixeler](../model/models/TransPixeler/) | [CogVideoX/](../model/models/TransPixeler/CogVideoX/) contains its inference command, RGBA pipeline and output conversion. |
-| [Wan-Alpha](../model/models/Wan-Alpha/) | [experiments/common/](../model/models/Wan-Alpha/experiments/common/) runs the model’s two-pass generation. [wan/](../model/models/Wan-Alpha/wan/) contains the model configuration, network modules, distributed execution and sampling utilities. |
-| [Still-image generators](../model/models/T2I/) | [AlphaVAE/](../model/models/T2I/AlphaVAE/), [LayerDiffuse/](../model/models/T2I/LayerDiffuse/) and [OmniAlpha/](../model/models/T2I/OmniAlpha/) each have a benchmark entry point. They share file handling in [common/](../model/models/T2I/common/). [scripts/](../model/models/T2I/scripts/) covers setup, downloads, execution and validation. [manifests/](../model/models/T2I/manifests/) records upstream revisions and [patches/](../model/models/T2I/patches/) contains the OmniAlpha runtime patch. |
+| LayerFlow | [Launcher](../generation/run_layerflow.py) resolves checkpoint paths for SAT. [Prompt adapter](../generation/layerflow_adapter.py) builds foreground, background and composite prompts. |
+| TransPixeler | [Batch adapter](../generation/run_transpixeler_batch.py) loads the upstream CogVideoX pipeline and RGBA LoRA. |
+| Wan-Alpha | [Distributed adapter](../generation/run_wan_alpha.py) runs two-GPU inference and converts the predicted matte into alpha frames. |
+| Static transfer | [Image adapters](../generation/images/) run LayerDiffuse, AlphaVAE and OmniAlpha on the 120 still-image prompts. |
 
 ## Published results
 

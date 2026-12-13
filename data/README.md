@@ -46,7 +46,7 @@ The pairs table lists the `original_prompt` and `paraphrase_prompt` side by side
 
 ## Generation settings
 
-The [per-sample records](seeds.csv) cover 2,043 generations, including three runs of Standard 150 for each model. For the stability, expansion and paraphrase studies, we provide the prompts, generation settings and measured scores. [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../model/README.md)
+The [per-sample records](seeds.csv) cover 2,043 generations, including three runs of Standard 150 for each model. For the stability, expansion and paraphrase studies, we provide the prompts, generation settings and measured scores. [Model settings](generation_settings.json) · [Software environment](evaluation_environment.json) · [Generation commands](../generation/README.md)
 
 The static transfer study uses 120 image prompts for BHI and TSA. The duration study scores five-second clips in full and over early or late two-second windows. [Image prompts](static120/prompts.csv) · [Static results](../results/static120/) · [Window scores](../results/clip_duration/per_item.csv)
 
@@ -62,8 +62,8 @@ The study collected 2,700 judgments across 900 tasks. Each task records anonymou
 
 | Generator | Code license | Base model |
 | :--- | :--- | :--- |
-| [LayerFlow](https://huggingface.co/zjuJish/LayerFlow) | [MIT](../model/models/LayerFlow/LICENSE) | [CogVideoX-2b](https://huggingface.co/zai-org/CogVideoX-2b) |
-| [TransPixeler](https://huggingface.co/wileewang/TransPixar) | [Adobe Research License](../model/models/TransPixeler/LICENSE.md) | [CogVideoX-5b](https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE) |
-| [Wan-Alpha](https://huggingface.co/htdong/Wan-Alpha) | [MIT](../model/models/Wan-Alpha/LICENSE) | [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B) |
+| [LayerFlow](https://huggingface.co/zjuJish/LayerFlow) | [MIT](https://github.com/SihuiJi/LayerFlow/blob/34e88a087ad5efdf0d0efb9832c0ae1efa39462c/LICENSE) | [CogVideoX-2b](https://huggingface.co/zai-org/CogVideoX-2b) |
+| [TransPixeler](https://huggingface.co/wileewang/TransPixar) | [Adobe Research License](https://github.com/wileewang/TransPixeler/blob/a704f8037f5ceb93770eb432f9db847ad5a49c27/LICENSE.md) | [CogVideoX-5b](https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE) |
+| [Wan-Alpha](https://huggingface.co/htdong/Wan-Alpha-v2.0/tree/2e99c4e4154db797d18c55d852752ec53c3e1328) | [MIT](https://github.com/WeChatCV/Wan-Alpha/blob/9e5d0533da2dea390bbb0e50c59adfebe5613323/LICENSE) | [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B) |
 
-**Third-party components.** Upstream terms continue to apply to model weights and third-party code, including adaptations. The Adobe Research License limits use of the bundled TransPixeler code to noncommercial research. [Model sources and checkpoint instructions](../model/README.md#video-checkpoints)
+The [optional generation adapters](../generation/README.md#video-checkpoints) load code and weights from the linked projects. Each project’s terms apply to its own materials.

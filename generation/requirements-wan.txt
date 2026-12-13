@@ -1,0 +1,10 @@
+-r requirements.txt
+av==17.1.0
+easydict==1.13
+xfuser==0.4.1
+yunchang==0.6.4
+distvae==0.0.0b5
+optimum-quanto==0.2.6
+ninja
+packaging
+wheel

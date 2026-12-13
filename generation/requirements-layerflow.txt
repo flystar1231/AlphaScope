@@ -1,0 +1,15 @@
+-r requirements.txt
+SwissArmyTransformer==0.4.12
+deepspeed==0.19.2
+wandb==0.28.0
+rich==15.0.0
+datasets==2.14.4
+# datasets 2.14 uses PyExtensionType, removed in PyArrow 21.
+pyarrow==17.0.0
+xformers==0.0.27.post2
+omegaconf==2.3.0
+pytorch-lightning==2.6.5
+kornia==0.8.2
+matplotlib==3.10.9
+beartype==0.22.9
+decord==0.6.0

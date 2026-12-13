@@ -54,7 +54,7 @@ We evaluate foreground color and opacity together using **five reference-free al
 Clone the repository with Git. Rebuilding the score tables requires only Python 3.10+ and its standard library.
 
 ```sh
-git clone https://github.com/flystar1231/AlphaScope.git
+git clone --depth 1 https://github.com/flystar1231/AlphaScope.git
 cd AlphaScope
 ```
 
@@ -64,7 +64,7 @@ To score RGBA frames on CPU, install the dependencies for the five alpha metrics
 python3 -m pip install -r eval/requirements-cpu.txt
 ```
 
-The full evaluation also scores the rendered videos using Qwen3-VL and VBench. [GPU setup and model downloads](docs/reproduce.md#run-all-ten-metrics) · [Generator checkpoints](model/README.md#video-checkpoints)
+The full evaluation also scores the rendered videos using Qwen3-VL and VBench. [GPU setup and model downloads](docs/reproduce.md#run-all-ten-metrics)
 
 <a name="usage"></a>
 
@@ -83,7 +83,7 @@ python3 analysis/leaderboards.py --cohort expanded300
 
 ### Evaluate your own videos
 
-Generate one clip for each prompt in [Standard 150](data/main150/prompts.csv) and keep the prompt IDs. Put the [normalized outputs](model/README.md#normalize-and-evaluate) in `work/normalized/my-model/`. Each clip needs straight RGBA frames, a white-background MP4 and metadata. [Input directory structure](eval/docs/evaluator.md#2-input-contract)
+Generate one clip for each prompt in [Standard 150](data/main150/prompts.csv) and keep the prompt IDs. Put the [normalized outputs](generation/README.md#normalize-and-evaluate) in `work/normalized/my-model/`. Each clip needs straight RGBA frames, a white-background MP4 and metadata. [Input directory structure](eval/docs/evaluator.md#2-input-contract)
 
 ```sh
 cd eval
@@ -108,7 +108,7 @@ Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root
 
 [**Download all 450 RGBA videos from Standard 150 (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Extract and evaluate](docs/reproduce.md#rescore-an-archived-clip)
 
-[Generation commands](model/README.md#generate-the-benchmark-sets) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
+[Regenerate baseline videos](generation/README.md) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
 
 <a name="evaluation-methods"></a>
 
@@ -133,10 +133,10 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 | Folder | What it contains |
 | :--- | :--- |
 | [data/](data/) | Prompt sets, routing annotations and generation settings. |
-| [model/](model/) | Generation adapters for the video and image models, plus RGBA normalization. |
 | [eval/](eval/) | Metric implementations, evaluator configuration, TSA weights and tests. |
 | [analysis/](analysis/) | Scripts to rebuild leaderboards, compare repeated runs, analyze human votes and refit TSA. |
 | [results/](results/) | Standard 150 and Expanded 300 leaderboards, per-item scores, paired comparisons and anonymous vote counts. |
+| [generation/](generation/) | Optional adapters for regenerating baseline samples and normalizing RGBA videos. |
 | [docs/](docs/) | Reproduction instructions and figures from the paper. |
 
 [Guide to the subdirectories](docs/layout.md) · [Evaluation walkthrough](docs/reproduce.md)

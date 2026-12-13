@@ -68,7 +68,7 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 ## Evaluate your own model
 
-Generate clips for the [Standard 150 prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. The [generation guide](../model/README.md) covers checkpoint setup, generator commands and normalization to the benchmark’s 16-frame, 8 fps, 720 × 480 RGBA layout.
+Generate clips for the [Standard 150 prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. Use the [normalization command](../generation/README.md#normalize-and-evaluate) to produce 16 frames at 8 fps and 720 × 480. To regenerate a baseline, follow the [separate model setup](../generation/README.md).
 
 For normalized output at `work/normalized/my-model`, run the five alpha metrics with the command below from `eval/`. The routing annotations determine which metrics apply to each prompt.
 

@@ -1,0 +1,21 @@
+# Shared inference and video I/O (Python 3.10, Linux).
+torch==2.4.0
+torchvision==0.19.0
+numpy==1.26.4
+pillow==10.4.0
+opencv-python==4.10.0.84
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+PyYAML==6.0.2
+diffusers==0.32.0
+huggingface-hub==0.27.0
+transformers==4.49.0
+tokenizers==0.21.4
+accelerate==1.1.1
+sentencepiece==0.2.1
+safetensors==0.5.3
+einops==0.8.2
+tqdm==4.68.3
+scipy==1.15.3
+ftfy==6.3.1
+protobuf>=3.20

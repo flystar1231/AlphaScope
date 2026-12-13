@@ -14,8 +14,8 @@
     "write_rgba_webm": false,
     "native_frames_semantics": "Each generated layer contains 16 frames.",
     "prompt_adapter": "LayerFlow strips a trailing 'isolated on a transparent background' from the foreground text, uses 'a clean empty background' for the background layer and appends 'on a clean empty background' for the composite.",
-    "model_config_relative": "model/models/LayerFlow/sat/configs/cogvideox_2b_stage2_gen_rgba.yaml",
-    "sampling_config_relative": "model/models/LayerFlow/sat/configs/sft_stage2_gen_rgba_test.yaml"
+    "model_config_relative": "work/upstream/LayerFlow/sat/configs/cogvideox_2b_stage2_gen_rgba.yaml",
+    "sampling_config_relative": "work/upstream/LayerFlow/sat/configs/sft_stage2_gen_rgba_test.yaml"
   },
   "TransPixeler": {
     "width": 720,
