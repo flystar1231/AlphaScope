@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Yufei Han<sup>1,2</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2,3</sup><br>
+  Yufei Han<sup>1,2</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2,3*</sup><br>
   <sup>1</sup> Shenzhen University, Shenzhen, China<br>
   <sup>2</sup> Shenzhen University of Advanced Technology, Shenzhen, China<br>
   <sup>3</sup> Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China
@@ -54,7 +54,7 @@ We evaluate foreground color and opacity together using **five reference-free al
   <img src="docs/assets/alpha-scores.png" width="1000" alt="Radar charts comparing LayerFlow, TransPixeler and Wan-Alpha on the Standard benchmark (150 prompts) and the Expanded benchmark (300 prompts). Higher scores lie farther from the center.">
 </picture>
 
-**Wan-Alpha** leads on every alpha metric in Standard 150. In Expanded 300, **TransPixeler** takes the lead on [boundary quality (BHI)](results/expanded300/original_vs_new.csv). Both charts use the same scale, with higher scores farther from the center.
+The two prompt sets yield the same ranking of the three models on four of the five alpha metrics.
 
 <a name="quick-start"></a><a name="installation"></a>
 
