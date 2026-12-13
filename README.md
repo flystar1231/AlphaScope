@@ -54,8 +54,6 @@ We evaluate foreground color and opacity together using **five reference-free al
   <img src="docs/assets/alpha-scores.png" width="1000" alt="Radar charts comparing LayerFlow, TransPixeler and Wan-Alpha on the Standard benchmark (150 prompts) and the Expanded benchmark (300 prompts). Higher scores lie farther from the center.">
 </picture>
 
-The two prompt sets yield the same ranking of the three models on four of the five alpha metrics.
-
 <a name="quick-start"></a><a name="installation"></a>
 
 ## 🔧 Installation
