@@ -19,13 +19,6 @@
   <sup>3</sup> Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China
 </p>
 
-## Table of Contents
-
-- [Overview](#overview) · [Updates](#updates) · [Evaluation Results](#evaluation-results) · [Human Study](results/README.md#human-agreement)
-- [Installation](#installation) · [Usage](#usage) · [Evaluation Methods](#evaluation-methods)
-- [Prompt Suite](#prompt-sets) · [Standard&nbsp;150](data/main150/prompts.csv) · [Expanded&nbsp;300](data/expanded300/prompts.csv) · [81&nbsp;pairs](data/paraphrases81/pairs.csv)
-- [Model Info](model/README.md#video-checkpoints) · [Repository&nbsp;Layout](#repository-layout) · [Citation](#citation)
-
 <a name="overview"></a>
 
 ## 📣 Overview
