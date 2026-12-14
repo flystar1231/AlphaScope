@@ -14,13 +14,11 @@
 
 <a name="overview"></a>
 
-## 📣 Overview
-
 [![AlphaScope overview. Five transparency challenges determine which alpha metrics apply to each generated RGBA video. Five additional metrics score the composited video.](docs/assets/alphascope-overview.png)](docs/assets/alphascope-overview.pdf)
 
-**AlphaScope** benchmarks transparency in text-to-RGBA video generation across five challenges, from preserving individual strands of a feather to making a crystal butterfly fade into view. The paper’s [**Standard 150**](data/main150/prompts.csv) benchmark uses 30 prompts per challenge. [**Expanded 300**](data/expanded300/prompts.csv) keeps all 150 original prompts and adds 30 more per challenge.
+> **AlphaScope** evaluates transparency in text-to-RGBA video generation. Its five challenges test how well models preserve fine edges, render translucent materials and change opacity on cue. We score both the original RGBA layers and the composited videos.
 
-We evaluate foreground color and opacity together using **five reference-free alpha metrics**. Prompt annotations determine which metrics apply to each clip. We report the results alongside **five rendered-video metrics** and compare the metrics’ pairwise judgments with [human preferences](results/README.md#human-agreement). This reveals where models differ in edge quality, material transparency and stability over time.
+---
 
 <a name="news"></a><a name="updates"></a>
 
