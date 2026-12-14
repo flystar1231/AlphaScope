@@ -9,11 +9,11 @@
 | [generation](../generation/) | Optional adapters, upstream setup and RGBA normalization for baseline reproduction. |
 | [docs](./) | Reproduction instructions and figures used by the repository. |
 
-## Datasets
+## Prompt sets and experiment records
 
 | Directory | What to open |
 | :--- | :--- |
-| [data/main150](../data/main150/) | The Standard 150 benchmark used in the paper, its semantic anchors and archived sampling records. |
+| [data/main150](../data/main150/) | The 150 prompts used in the main experiment, their semantic anchors and the original sampling records. |
 | [data/expanded300](../data/expanded300/) | The Expanded 300 benchmark, the 150 additions alone, the category counts, prompt provenance and semantic anchors. |
 | [data/paraphrases81](../data/paraphrases81/) | The original–rewrite pairs, rewrites in evaluator format, original prompt IDs and semantic anchors. |
 | [data/static120](../data/static120/) | The 120 prompts used for still-image transfer. |
@@ -23,7 +23,7 @@
 
 | Directory | Contents |
 | :--- | :--- |
-| [eval/metric](../eval/metric/) | Evaluator and comparison entry points. [core](../eval/metric/core/) handles data and aggregation, [metrics](../eval/metric/metrics/) implements the scores, [models](../eval/metric/models/) runs and loads scoring models, and [config](../eval/metric/config/) contains dataset settings. |
+| [eval/metric](../eval/metric/) | Evaluator and comparison entry points. [core](../eval/metric/core/) handles data and aggregation, [metrics](../eval/metric/metrics/) implements the scores, [models](../eval/metric/models/) runs and loads scoring models, and [config](../eval/metric/config/) contains the metric settings for each prompt set. |
 | [eval/weights](../eval/weights/) | The fitted TSA head distributed with the evaluator. |
 | [eval/tools](../eval/tools/) | Static-image scoring, controlled metric checks and breakdowns by category or event. |
 | [eval/tests](../eval/tests/) | Regression tests for metrics, data contracts and video input. |

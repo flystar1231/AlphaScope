@@ -8,7 +8,7 @@ The tables compare LayerFlow (**LF**), TransPixeler (**TP**) and Wan-Alpha (**WA
 
 ## Standard · 150 prompts
 
-The paper’s main benchmark uses [150 prompts](../data/main150/prompts.csv), 30 per challenge. The three models generated 450 clips. Wan-Alpha leads on all five alpha metrics. TransPixeler has the highest text alignment score.
+The three models generated 450 clips in the main experiment, one per model for each of the [150 prompts](../data/main150/prompts.csv). Wan-Alpha leads on all five alpha metrics. TransPixeler has the highest text alignment score.
 
 | Alpha | LF | TP | WA |
 | :--- | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ The paper’s main benchmark uses [150 prompts](../data/main150/prompts.csv), 30
 | Motion smooth&shy;ness (120/120) | 0.9631 | 0.9826 | **0.9933** |
 | Temporal flickering (106/106) | 0.9631 | 0.9774 | **0.9910** |
 
-[Full leaderboard (CSV)](main150/leaderboard.csv) · [Coverage by model](main150/coverage.csv) · [Per-video scores](main150/per_video_long.csv) · [Download videos](https://github.com/flystar1231/AlphaScope/releases/tag/main150)
+[Full leaderboard (CSV)](main150/leaderboard.csv) · [Coverage by model](main150/coverage.csv) · [Per-video scores](main150/per_video_long.csv) · [Reproduce these scores](../docs/reproduce.md#rescore-the-original-model-outputs)
 
 <a name="expanded-leaderboard"></a>
 

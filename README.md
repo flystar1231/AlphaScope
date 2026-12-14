@@ -8,7 +8,6 @@
   <a href="#citation"><img src="https://img.shields.io/badge/AAAI-2027-b4233b" alt="AAAI 2027 · Citation"></a>
   <a href="results/README.md"><img src="https://img.shields.io/badge/Leaderboard-1766cb" alt="Leaderboard"></a>
   <a href="#prompt-sets"><img src="https://img.shields.io/badge/Prompt_Suite-7052b5" alt="Prompt Suite"></a>
-  <a href="https://github.com/flystar1231/AlphaScope/releases/tag/main150"><img src="https://img.shields.io/badge/Dataset-450_videos-007d69" alt="Download 450 videos"></a>
   <a href="#evaluate-your-own-videos"><img src="https://img.shields.io/badge/Evaluate_your_model-176485?logo=python&amp;logoColor=white" alt="Evaluate your model"></a>
 </p>
 
@@ -25,7 +24,6 @@
 ## 🔥 News
 
 - **[12/2026]** Released the AlphaScope [evaluation code](eval/) and prompts for [Standard 150](data/main150/prompts.csv) and [Expanded 300](data/expanded300/prompts.csv).
-- **[12/2026]** The [450 RGBA videos](https://github.com/flystar1231/AlphaScope/releases/tag/main150) used in our main experiments are now available.
 - **[11/2026]** 🎉 AlphaScope has been accepted to [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/)!
 
 <a name="main-results"></a><a name="evaluation-results"></a>
@@ -71,7 +69,7 @@ python3 analysis/leaderboards.py --cohort main150
 python3 analysis/leaderboards.py --cohort expanded300
 ```
 
-[Reproduce the stability and human studies](docs/reproduce.md#rebuild-the-paper-tables) · [Rescore a sample clip on CPU](docs/reproduce.md#rescore-an-archived-clip)
+[Reproduce the stability and human studies](docs/reproduce.md#rebuild-the-paper-tables) · [Rescore the original model outputs](docs/reproduce.md#rescore-the-original-model-outputs)
 
 ### Evaluate your own videos
 
@@ -93,12 +91,10 @@ Open `work/evaluations/runs/my-model-alpha/summary.csv` from the repository root
 
 | Benchmark | Prompts and resources |
 | :--- | :--- |
-| [**Standard&nbsp;150**](data/main150/prompts.csv) | 30 prompts per challenge for the paper’s main results. [TSA anchors](data/main150/tsa_anchors.json) · [Archive contents](data/README.md) |
+| [**Standard&nbsp;150**](data/main150/prompts.csv) | 30 prompts per challenge for the paper’s main results. [TSA anchors](data/main150/tsa_anchors.json) · [Prompt annotations](data/README.md) |
 | [**Expanded&nbsp;300**](data/expanded300/prompts.csv) | 60 prompts per challenge. [150 new prompts](data/expanded300/new_prompts.csv) · [Category counts](data/expanded300/coverage_summary.csv) · [TSA anchors](data/expanded300/tsa_anchors.json) |
 
 **Prompt sensitivity.** The [81 paraphrase pairs](data/paraphrases81/pairs.csv) test whether model rankings change when the wording changes. [Rewrites for evaluation](data/paraphrases81/prompts.csv) · [Paired scores](results/paraphrases81/paired_scores.csv)
-
-[**Download all 450 RGBA videos from Standard 150 (1.84 GB)**](https://github.com/flystar1231/AlphaScope/releases/tag/main150) · [Extract and evaluate](docs/reproduce.md#rescore-an-archived-clip)
 
 [Regenerate baseline videos](generation/README.md) · [Model settings](data/generation_settings.json) · [Run-to-run stability](results/README.md#robustness-and-transfer)
 
@@ -151,4 +147,4 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 
 </details>
 
-The [Apache License 2.0](LICENSE) applies only to AlphaScope’s original source code. [Data and third-party terms](data/README.md#usage-terms)
+The [Apache License 2.0](LICENSE) applies only to AlphaScope’s original source code. [Terms for prompts and model outputs](data/README.md#usage-terms)

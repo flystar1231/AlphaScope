@@ -1,8 +1,8 @@
 # AlphaScope evaluator
 
-Score normalized RGBA outputs with `python -m metric.evaluate` from this directory. The input for each prompt is a sequence of straight RGBA frames, its white-background render and a metadata file. The evaluator selects applicable metrics from the prompt annotations. [Run a CPU example](../docs/reproduce.md#rescore-an-archived-clip) · [Evaluate a model](../docs/reproduce.md#evaluate-your-own-model)
+Score normalized RGBA outputs with `python -m metric.evaluate` from this directory. The input for each prompt is a sequence of straight RGBA frames, its white-background render and a metadata file. The evaluator selects applicable metrics from the prompt annotations. [Evaluate your own model](../docs/reproduce.md#evaluate-your-own-model) · [Rescore a baseline clip on CPU](../docs/reproduce.md#rescore-the-original-model-outputs)
 
-| Dataset | Prompt catalog | Configuration |
+| Prompt set | Prompts and annotations | Configuration |
 | :--- | :--- | :--- |
 | Standard 150 | [150 prompts](../data/main150/prompts.csv) | [Default settings](metric/config/defaults.yaml) |
 | Expanded 300 | [300 prompts](../data/expanded300/prompts.csv) | [Expanded-set anchors](metric/config/expanded300.yaml) |

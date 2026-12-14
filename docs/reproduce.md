@@ -13,11 +13,11 @@ python3 analysis/three_seeds.py
 python3 analysis/human_preferences.py
 ```
 
-Check Wan-Alpha’s ATC-I on Standard 150 (**0.9767**, 60/60 usable prompts) and TransPixeler’s BHI on Expanded 300 (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts. For the original experiment, some sampling and environment records are incomplete. Use the archived clips to reproduce its scores. [Data and run records](../data/README.md) · [Result files](../results/README.md)
+Check Wan-Alpha’s ATC-I on Standard 150 (**0.9767**, 60/60 usable prompts) and TransPixeler’s BHI on Expanded 300 (**0.7389**, 118/120). The expanded table includes fresh generations of the original 150 prompts. For the original experiment, some sampling and environment records are incomplete. Use the archived clips to reproduce its scores. [Prompts and run records](../data/README.md) · [Result files](../results/README.md)
 
 ### Statistical protocol
 
-Each leaderboard averages a metric over prompts with valid scores for all three models. Missing scores stay missing. `main150` selects the archived Standard 150 clips. `expanded300` combines fresh runs on the original prompts (`rerun150`) and the 150 additions (`new150`) under the same sampling settings. The two sets contain different prompts, so we report their separate means without a paired test.
+Each leaderboard averages a metric over prompts with valid scores for all three models. Missing scores stay missing. `main150` selects scores from the original Standard 150 runs. `expanded300` combines fresh runs on the original prompts (`rerun150`) and the 150 additions (`new150`) under the same sampling settings. The two sets contain different prompts, so we report their separate means without a paired test.
 
 For the stability analysis, we use the same prompts across all nine model–run combinations for each metric. We report the mean and sample standard deviation of the three run means. Each of the 10,000 bootstrap replicates resamples prompts within subcategories, keeping all three models and runs together. The intervals describe variation across prompts conditional on the observed runs.
 
@@ -34,9 +34,25 @@ python3 eval/tools/plot_model_comparison_radar.py
 
 To plot one run, pass a `comparison.csv` or `leaderboard.csv` path and optionally `--png` or `--svg` for the output file.
 
-## Rescore an archived clip
+<a name="rescore-an-archived-clip"></a>
 
-Download `alphascope-main150.tar.gz` from the [dataset release](https://github.com/flystar1231/AlphaScope/releases/tag/main150) into the repository root. Extract the videos and install the CPU dependencies.
+## Rescore the original model outputs
+
+For the paper’s main experiment, LayerFlow, TransPixeler and Wan-Alpha each generated one video per prompt on [Standard 150](../data/main150/prompts.csv). We archived these 450 outputs so you can recompute the reported scores without running the generators. You can skip the archive when [evaluating your own model](#evaluate-your-own-model) or [rebuilding the tables from stored scores](#rebuild-the-paper-tables).
+
+Download [`alphascope-main150.tar.gz` (1.84 GB)](https://github.com/flystar1231/AlphaScope/releases/tag/main150) to the repository root. Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics.
+
+```text
+alphascope-main150/
+├── prompts/
+├── samples.csv
+└── video/<model>/
+    ├── rgba_frames/<prompt_id>/000000.png … 000015.png
+    ├── rendered_white/<prompt_id>.mp4
+    └── metadata/<prompt_id>.json
+```
+
+Extract the archive and install the CPU dependencies.
 
 ```sh
 mkdir -p eval/media
@@ -55,7 +71,7 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 ## Run all ten metrics
 
-All five alpha metrics run on CPU. To also score the rendered videos, [extract the archive](#rescore-an-archived-clip) and run the following from `eval/` in a compatible Torch/CUDA environment.
+All five alpha metrics run on CPU. Use a compatible Torch/CUDA environment to run all ten metrics. This example uses the [archived Wan-Alpha outputs](#rescore-the-original-model-outputs). To score your own videos, substitute your normalized run directory and the matching prompt CSV. Run the commands from `eval/`.
 
 ```sh
 python3 -m pip install -r requirements.txt

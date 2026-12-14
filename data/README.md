@@ -1,8 +1,8 @@
-# AlphaScope data
+# Prompt sets and experiment records
 
 ## Standard · 150 prompts
 
-The paper’s main experiment uses 150 prompts, 30 per transparency challenge. LayerFlow, TransPixeler and Wan-Alpha each generated one clip per prompt. The archive contains the inputs used to score those original 450 clips. [Download the archive (1.84 GB)](https://github.com/flystar1231/AlphaScope/releases/tag/main150)
+Standard 150 contains 30 prompts for each of five transparency challenges. The annotations describe the intended transparency and identify the metrics that apply to each prompt.
 
 | File | Contents |
 | :--- | :--- |
@@ -10,20 +10,6 @@ The paper’s main experiment uses 150 prompts, 30 per transparency challenge. L
 | [TSA semantic anchors](main150/tsa_anchors.json) | Expected material or effect and the visual evidence for each applicable prompt |
 | [Archived sampling records](main150/historical_seeds.csv) | Per-sample records, with missing values and process-level estimates marked separately |
 | [Per-video scores](../results/main150/per_video_long.csv) | Metric, model, prompt ID, evaluation status and measured value |
-
-Each archived clip contains 16 lossless straight RGBA frames at 720 × 480 and 8 fps, plus the white-background MP4 used for rendered-video metrics.
-
-```text
-alphascope-main150/
-├── prompts/
-├── samples.csv
-└── video/<model>/
-    ├── rgba_frames/<prompt_id>/000000.png … 000015.png
-    ├── rendered_white/<prompt_id>.mp4
-    └── metadata/<prompt_id>.json
-```
-
-The [evaluation guide](../docs/reproduce.md#rescore-an-archived-clip) shows how to extract the archive and score a clip on CPU.
 
 ## Expanded · 300 prompts
 
@@ -58,7 +44,7 @@ The study collected 2,700 judgments across 900 tasks. Each task records anonymou
 
 **Prompts and annotations.** You may use the AlphaScope prompts and their annotations free of charge for research. This permission covers Standard 150, Expanded 300, the 81 paraphrase pairs and the 120 still-image prompts, including their category labels, motion and transparency annotations, metric assignments and TSA anchors.
 
-**Generated videos.** The [450 Standard 150 clips](https://github.com/flystar1231/AlphaScope/releases/tag/main150) fall outside the code license and the prompt permission above. When reusing a clip, follow any output terms that apply to its generator and base model.
+**Model outputs.** The [videos archived for paper reproduction](../docs/reproduce.md#rescore-the-original-model-outputs) fall outside the code license and the prompt permission above. When reusing a clip, follow any output terms that apply to its generator and base model.
 
 | Generator | Code license | Base model |
 | :--- | :--- | :--- |

@@ -1,6 +1,6 @@
 # Regenerating baseline videos
 
-To reproduce the main scores, [evaluate the 450 archived clips](../docs/reproduce.md#rescore-an-archived-clip) directly. To evaluate your own videos, start with [normalization](#normalize-and-evaluate). Only fresh baseline runs need the models below. The [static transfer guide](images/README.md) covers still images.
+To reproduce the paper’s Standard 150 scores, [rescore the original model outputs](../docs/reproduce.md#rescore-the-original-model-outputs). To evaluate your own videos, start with [normalization](#normalize-and-evaluate). Only fresh baseline runs need the models below. The [static transfer guide](images/README.md) covers still images.
 
 ## Environment
 
