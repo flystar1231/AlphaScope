@@ -29,12 +29,13 @@
 
 We evaluate foreground color and opacity together using **five reference-free alpha metrics**. Prompt annotations determine which metrics apply to each clip. We report the results alongside **five rendered-video metrics** and compare the metrics’ pairwise judgments with [human preferences](results/README.md#human-agreement). This reveals where models differ in edge quality, material transparency and stability over time.
 
-<a name="updates"></a>
+<a name="news"></a><a name="updates"></a>
 
-## 🔥 Updates
+## 🔥 News
 
-- **[12/2026]** We released AlphaScope’s [evaluation code](eval/), [prompt suite](#prompt-sets) and [450 RGBA videos](https://github.com/flystar1231/AlphaScope/releases/tag/main150).
-- **[11/2026]** AlphaScope was accepted to [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/).
+- **[12/2026]** Released the AlphaScope [evaluation code](eval/) and prompts for [Standard 150](data/main150/prompts.csv) and [Expanded 300](data/expanded300/prompts.csv).
+- **[12/2026]** The [450 RGBA videos](https://github.com/flystar1231/AlphaScope/releases/tag/main150) used in our main experiments are now available.
+- **[11/2026]** 🎉 AlphaScope has been accepted to [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/)!
 
 <a name="main-results"></a><a name="evaluation-results"></a>
 
