@@ -12,13 +12,6 @@
   <a href="#evaluate-your-own-videos"><img src="https://img.shields.io/badge/Evaluate_your_model-176485?logo=python&amp;logoColor=white" alt="Evaluate your model"></a>
 </p>
 
-<p align="center">
-  Yufei Han<sup>1,2</sup> &nbsp;·&nbsp; Pengfei Xu<sup>1</sup> &nbsp;·&nbsp; Ruize Han<sup>2,3*</sup><br>
-  <sup>1</sup> Shenzhen University, Shenzhen, China<br>
-  <sup>2</sup> Shenzhen University of Advanced Technology, Shenzhen, China<br>
-  <sup>3</sup> Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China
-</p>
-
 <a name="overview"></a>
 
 ## 📣 Overview
@@ -146,6 +139,9 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 
 ## ✒️ Citation
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @inproceedings{han2027alphascope,
   title     = {{AlphaScope}: Evaluating Transparency in Text-to-{RGBA} Video Generation},
@@ -154,5 +150,7 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
   year      = {2027}
 }
 ```
+
+</details>
 
 The [Apache License 2.0](LICENSE) applies only to AlphaScope’s original source code. [Data and third-party terms](data/README.md#usage-terms)
