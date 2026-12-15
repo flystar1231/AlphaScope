@@ -33,10 +33,9 @@ Each evaluated model run is a canonical directory containing:
 └── rendered_white/<prompt_id>.mp4
 ```
 
-RGBA PNG frames are the lossless source for Alpha-specific metrics. RGB is
-straight/unassociated sRGB, Alpha is in `[0,1]`, and compositing calculations
-are performed in linear sRGB. The rendered MP4 is used only by the applicable
-rendered-video metrics.
+The five alpha-specific metrics read lossless RGBA PNG frames with straight
+(unassociated) sRGB values and alpha in `[0, 1]`. TA and Naturalness also
+read these frames. Only the three VBench metrics read `rendered_white/`.
 
 The evaluator validates asset presence, frame readability, Alpha range,
 spatial consistency, and occupancy before scoring. A failed input is
@@ -89,7 +88,9 @@ Static opacity quality is outside this metric.
 ### TA and Naturalness
 
 TA and Naturalness use deterministic Qwen3-VL-8B judgments over eight
-chronological inspection frames composited on a fixed black/white split.
+chronological inspection frames. The evaluator converts RGB to linear light,
+composites over a split background (black left, white right), then converts
+the result back to sRGB for Qwen3-VL.
 
 - TA sees the text and evaluates visible subject, count, attributes, action,
   and relations. Missing major requirements cap the raw score at 2.
@@ -100,9 +101,11 @@ Both judges return an integer from 1 to 5. The public score is `(raw - 1) / 4`.
 
 ### VBench metrics
 
-`Aesthetic Quality`, `Motion Smoothness`, and `Temporal Flickering` use their
-official VBench implementations and native `[0,1]` outputs. They are reported
-only on their routed subsets.
+`Aesthetic Quality`, `Motion Smoothness`, and `Temporal Flickering` use the
+official VBench implementations on the white-background MP4. To match the
+paper, the normalizer computes `alpha * rgb + (1 - alpha)` directly on
+encoded sRGB values in `[0, 1]` before video encoding. Each metric retains
+its native `[0, 1]` score and is reported only on its routed subset.
 
 ## 4. Frozen dependencies
 

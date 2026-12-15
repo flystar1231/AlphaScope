@@ -146,12 +146,12 @@ def render_aware_composite(
     alpha: np.ndarray,
     background: tuple[float, float, float] | np.ndarray,
 ) -> np.ndarray:
+    """Blend sRGB code values directly to match the paper's VBench previews."""
     bg = np.asarray(background, dtype=np.float32)
     if bg.ndim == 1:
         bg = bg.reshape(1, 1, 1, 3)
     return np.clip(alpha * rgb + (1.0 - alpha) * bg, 0.0, 1.0)
 
-    rendered = np.where(alpha <= 0.0, bg, np.where(alpha >= 1.0, rgb, rendered))
 
 def write_png_sequence(frames: np.ndarray, directory: Path) -> None:
     directory.mkdir(parents=True, exist_ok=True)
@@ -262,8 +262,8 @@ def normalized_generation(
         "rgb_transfer": "sRGB",
         "alpha_association": "straight_unassociated",
         "compositing_operator": "source_over",
-        "compositing_space": "linear_sRGB",
-        "rendered_preview_version": "linear_source_over",
+        "compositing_space": "numeric_sRGB",
+        "rendered_preview_version": "numeric_source_over",
     }
     return updated
 
@@ -290,8 +290,12 @@ def process_prompt(
 
     source_frame_count = int(generation.get("actual_frame_count") or generation.get("num_frames") or generation.get("frame_num") or len(paths))
     source_fps = float(generation.get("fps") or target_fps)
-    source_width = int(generation.get("width") or Image.open(paths[0]).width)
-    source_height = int(generation.get("height") or Image.open(paths[0]).height)
+    source_width = generation.get("width")
+    source_height = generation.get("height")
+    if not source_width or not source_height:
+        with Image.open(paths[0]) as first_frame:
+            source_width = source_width or first_frame.width
+            source_height = source_height or first_frame.height
     indices = frame_indices(source_frame_count, source_fps, target_frame_count, target_fps)
 
     rgb, alpha = load_normalized_frames(source_frames_dir, indices, target_width, target_height)

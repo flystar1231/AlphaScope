@@ -101,6 +101,8 @@ python generation/normalize_rgba_run.py \
   --output-dir work/normalized/main150/run-1/TransPixeler
 ```
 
+The normalizer blends encoded sRGB values directly for `rendered_white/` to match the archived VBench inputs. New runs record `compositing_space: numeric_sRGB` and `rendered_preview_version: numeric_source_over` under `generation.normalization`. Earlier versions of this script labeled the same operation as linear. The [evaluator](../eval/docs/evaluator.md#ta-and-naturalness) builds Qwen3-VL’s black/white views separately in linear light.
+
 Use a separate [CPU evaluation environment](../eval/requirements-cpu.txt) to score the first clip. From the AlphaScope root, run the following commands.
 
 ```sh
