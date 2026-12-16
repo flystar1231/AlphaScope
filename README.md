@@ -160,5 +160,3 @@ For the rendered video, [Qwen3-VL](eval/docs/evaluator.md#ta-and-naturalness) ju
 ```
 
 </details>
-
-The [Apache License 2.0](LICENSE) applies only to AlphaScope’s original source code. [Terms for prompts and model outputs](data/README.md#usage-terms)
