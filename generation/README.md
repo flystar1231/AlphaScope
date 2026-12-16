@@ -94,8 +94,11 @@ For the stability study, repeat the `main150` command with `ALPHASCOPE_RUN=2` an
 
 The normalizer reads `rgba_frames/<prompt_id>/*.png` and `metadata/<prompt_id>.json`. Use straight RGBA PNGs in zero-padded frame order and record the native frame rate under `generation.fps`. The output directory must be new or empty. This example converts the TransPixeler run to 16 frames at 8 fps and 720 × 480.
 
+Both [evaluation environments](../README.md#installation) include the normalizer dependencies. From the repository root, set up the CPU environment if you haven't already installed one.
+
 ```sh
-python -m pip install numpy Pillow imageio-ffmpeg
+bash eval/setup.sh cpu
+source work/envs/eval-cpu/bin/activate
 python generation/normalize_rgba_run.py \
   --source-dir work/native/main150/run-1/TransPixeler \
   --output-dir work/normalized/main150/run-1/TransPixeler
@@ -103,12 +106,9 @@ python generation/normalize_rgba_run.py \
 
 The normalizer blends encoded sRGB values directly for `rendered_white/` to match the archived VBench inputs. New runs record `compositing_space: numeric_sRGB` and `rendered_preview_version: numeric_source_over` under `generation.normalization`. Earlier versions of this script labeled the same operation as linear. The [evaluator](../eval/docs/evaluator.md#ta-and-naturalness) builds Qwen3-VL’s black/white views separately in linear light.
 
-Use a separate [CPU evaluation environment](../eval/requirements-cpu.txt) to score the first clip. From the AlphaScope root, run the following commands.
+Score the first clip in the same environment.
 
 ```sh
-python3.10 -m venv work/envs/evaluation
-source work/envs/evaluation/bin/activate
-python -m pip install -r eval/requirements-cpu.txt
 cd eval
 python -m metric.evaluate --run-dir ../work/normalized/main150/run-1/TransPixeler \
   --prompt-csv ../data/main150/prompts.csv --prompt-id rgba_full_0001 \

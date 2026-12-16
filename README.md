@@ -41,20 +41,30 @@
 
 ## 🔧 Installation
 
-Clone the repository with Git. Rebuilding the score tables requires only Python 3.10+ and its standard library.
+Rebuilding the score tables requires only Python 3.10+ and its standard library.
 
 ```sh
 git clone --depth 1 https://github.com/flystar1231/AlphaScope.git
 cd AlphaScope
 ```
 
-To score RGBA frames on CPU, install the dependencies for the five alpha metrics.
+To score videos, choose one [evaluation environment](eval/setup.sh). The script creates a virtual environment under `work/envs/` and checks the installed packages.
+
+**CPU · Five alpha metrics** — Python 3.10+ with `venv`. No model downloads required.
 
 ```sh
-python3 -m pip install -r eval/requirements-cpu.txt
+bash eval/setup.sh cpu
+source work/envs/eval-cpu/bin/activate
 ```
 
-The full evaluation also scores the rendered videos using Qwen3-VL and VBench. [GPU setup and model downloads](docs/reproduce.md#run-all-ten-metrics)
+**GPU · All ten metrics** — Linux x86_64, Python 3.10–3.12 and an NVIDIA driver compatible with CUDA 12.1. Omit `--download-models` to skip the Qwen3-VL and VBench weights (~18 GB).
+
+```sh
+bash eval/setup.sh gpu --download-models
+source work/envs/eval-gpu/bin/activate
+```
+
+[Run all ten metrics](docs/reproduce.md#run-all-ten-metrics) · [Regenerate baseline videos](generation/README.md#environment)
 
 <a name="usage"></a>
 
@@ -74,6 +84,8 @@ python3 analysis/leaderboards.py --cohort expanded300
 ### Evaluate your own videos
 
 Generate one clip for each prompt in [Standard 150](data/main150/prompts.csv) and keep the prompt IDs. Put the [normalized outputs](generation/README.md#normalize-and-evaluate) in `work/normalized/my-model/`. Each clip needs straight RGBA frames, a white-background MP4 and metadata. [Input directory structure](eval/docs/evaluator.md#2-input-contract)
+
+With either [environment](#installation) active, run the five alpha metrics. For all ten, use the GPU environment and replace the metrics and device arguments with `--metrics all --device cuda`.
 
 ```sh
 cd eval

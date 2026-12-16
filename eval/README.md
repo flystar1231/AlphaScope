@@ -1,5 +1,7 @@
 # AlphaScope evaluator
 
+[Install the CPU or GPU environment](../README.md#installation) · [Run all ten metrics](../docs/reproduce.md#run-all-ten-metrics)
+
 Score normalized RGBA outputs with `python -m metric.evaluate` from this directory. The input for each prompt is a sequence of straight RGBA frames, its white-background render and a metadata file. The evaluator selects applicable metrics from the prompt annotations. [Evaluate your own model](../docs/reproduce.md#evaluate-your-own-model) · [Rescore a baseline clip on CPU](../docs/reproduce.md#rescore-the-original-model-outputs)
 
 | Prompt set | Prompts and annotations | Configuration |

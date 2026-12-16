@@ -52,12 +52,13 @@ alphascope-main150/
     └── metadata/<prompt_id>.json
 ```
 
-Extract the archive and install the CPU dependencies.
+Extract the archive from the repository root. For the example below, use Python 3.10+ with `venv`. If you already have the [GPU environment](#run-all-ten-metrics) active, skip the two CPU setup lines.
 
 ```sh
 mkdir -p eval/media
 tar -xzf alphascope-main150.tar.gz -C eval/media --strip-components=1
-python3 -m pip install -r eval/requirements-cpu.txt
+bash eval/setup.sh cpu
+source work/envs/eval-cpu/bin/activate
 ```
 
 Score the rotating red apple from Wan-Alpha. This example reads its RGBA frames and computes interior temporal consistency and boundary halo incidence. BHI should round to **0.740125**.
@@ -71,12 +72,23 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 ## Run all ten metrics
 
-All five alpha metrics run on CPU. Use a compatible Torch/CUDA environment to run all ten metrics. This example uses the [archived Wan-Alpha outputs](#rescore-the-original-model-outputs). To score your own videos, substitute your normalized run directory and the matching prompt CSV. Run the commands from `eval/`.
+Use Linux x86_64, Python 3.10–3.12 with `venv` and an NVIDIA driver compatible with CUDA 12.1. From the repository root, install the [GPU dependencies](../eval/requirements.txt) and download the Qwen3-VL and VBench weights (about 18 GB).
 
 ```sh
-python3 -m pip install -r requirements.txt
-python3 -m pip install --no-deps vbench==0.1.5
-python3 metric/models/download_models.py --all
+bash eval/setup.sh gpu --download-models
+source work/envs/eval-gpu/bin/activate
+```
+
+The [setup script](../eval/setup.sh) installs PyTorch 2.4.0 and torchvision 0.19.0 with CUDA 12.1. It installs VBench 0.1.5 separately to keep Transformers 4.57.1 for Qwen3-VL. See the [recorded package versions](../data/evaluation_environment.json) for the repeated runs, Expanded 300 and paraphrases.
+
+To install packages only, omit `--download-models`. Download the weights later with `python eval/metric/models/download_models.py --all` in the activated environment.
+
+The script looks for a compatible Python on first setup and reuses the environment on later runs. To select an interpreter, prefix the setup command with `PYTHON_BIN=python3.10`. If your package mirror lacks a wheel, prefix the command with `PIP_INDEX_URL=https://pypi.org/simple` to use PyPI for that run.
+
+This example uses the [archived Wan-Alpha outputs](#rescore-the-original-model-outputs). To score your own videos, substitute your normalized run directory and the matching prompt CSV.
+
+```sh
+cd eval
 python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
   --prompt-csv ../data/main150/prompts.csv --metrics all --device cuda \
   --eval-name wan-alpha-main --eval-root ../work/evaluations
@@ -86,7 +98,7 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 Generate clips for the [Standard 150 prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. Use the [normalization command](../generation/README.md#normalize-and-evaluate) to produce 16 frames at 8 fps and 720 × 480. To regenerate a baseline, follow the [separate model setup](../generation/README.md).
 
-For normalized output at `work/normalized/my-model`, run the five alpha metrics with the command below from `eval/`. The routing annotations determine which metrics apply to each prompt.
+Activate either [evaluation environment](../README.md#installation). For normalized output at `work/normalized/my-model`, run the five alpha metrics with the command below from `eval/`. The routing annotations determine which metrics apply to each prompt.
 
 ```sh
 python3 -m metric.evaluate --run-dir ../work/normalized/my-model \
