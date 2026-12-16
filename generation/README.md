@@ -1,19 +1,14 @@
 # Regenerating baseline videos
 
-To reproduce the paper’s Standard 150 scores, [rescore the original model outputs](../docs/reproduce.md#rescore-the-original-model-outputs). To evaluate your own videos, start with [normalization](#normalize-and-evaluate). Only fresh baseline runs need the models below. The [static transfer guide](images/README.md) covers still images.
+To reproduce the paper’s Standard 150 scores, [rescore the original model outputs](../docs/reproduce.md#rescore-the-original-model-outputs). To evaluate your own videos, use the [benchmark environment](../eval/README.md). Only fresh baseline runs need the models below. The [static transfer guide](images/README.md) covers still images.
 
 ## Environment
 
-Run commands from the AlphaScope root on Linux with Git 2.39+, Python 3.10 and CUDA. The example uses the CUDA 12.1 build of PyTorch. Replace `transpixeler` with the name of the baseline you want to run.
+Run commands from the AlphaScope root on Linux x86_64 with Git 2.39+, Python 3.10 with `venv` and an NVIDIA driver compatible with CUDA 12.1. The commands below each set up **one** baseline.
 
-```sh
-python3.10 -m venv work/envs/transpixeler
-source work/envs/transpixeler/bin/activate
-python -m pip install --upgrade pip setuptools wheel
-python -m pip install torch==2.4.0 torchvision==0.19.0 --index-url https://download.pytorch.org/whl/cu121
-```
+`bash setup.sh reproduce --generator MODEL` prepares the CPU reproduction environment and a separate Python 3.10 environment under `work/envs/generation/MODEL/`. The [source installer](setup_models.py) checks out the requested upstream revision under `work/upstream/`. Rerunning setup reuses the environments and the pinned checkout.
 
-Choose one setup below. [setup_models.py](setup_models.py) checks out the pinned inference code under `work/upstream/`. Repeating the command reuses an existing checkout at the requested revision. Use `--check` to inspect source revisions offline.
+Keep the two environments separate. The generators use Transformers 4.49.0. [Scoring all ten metrics](../docs/reproduce.md#run-all-ten-metrics) uses Transformers 4.57.1 for Qwen3-VL. If you need all ten metrics, add `--gpu --download-models` to the setup command and use `work/envs/reproduce-gpu/` for scoring.
 
 ## Video checkpoints
 
@@ -24,8 +19,8 @@ The download commands place weights in `work/checkpoints/`. Review the upstream 
 One GPU. The [TransPixeler pipeline](https://github.com/wileewang/TransPixeler/tree/a704f8037f5ceb93770eb432f9db847ad5a49c27/CogVideoX) uses [CogVideoX-5b](https://huggingface.co/zai-org/CogVideoX-5b) and the [RGBA LoRA](https://huggingface.co/wileewang/TransPixar).
 
 ```sh
-python -m pip install -r generation/requirements.txt
-python generation/setup_models.py TransPixeler
+bash setup.sh reproduce --generator TransPixeler
+source work/envs/generation/TransPixeler/bin/activate
 huggingface-cli download zai-org/CogVideoX-5b \
   --revision 8fc5b281006c82b82d34fd2543d2f0ebb4e7e321 --local-dir work/checkpoints/CogVideoX-5b
 huggingface-cli download wileewang/TransPixar cogvideox_rgba_lora.safetensors \
@@ -40,8 +35,8 @@ Use `--model-path` for the base directory and `--lora-path` for the LoRA file.
 One GPU. [LayerFlow](https://github.com/SihuiJi/LayerFlow/tree/34e88a087ad5efdf0d0efb9832c0ae1efa39462c) uses the [RGBA generation checkpoint](https://huggingface.co/zjuJish/LayerFlow/tree/main/multi-layer-generation-rgba) and [CogVideoX-2b in SAT format](https://huggingface.co/yinaoxiong/LanDiff/tree/30628aaa0f310efc5edef56da095c8cbe859fa43/CogVideoX-2b-sat). The second checkpoint download selects the T5 files and SAT VAE from the LanDiff mirror.
 
 ```sh
-python -m pip install -r generation/requirements-layerflow.txt
-python generation/setup_models.py LayerFlow
+bash setup.sh reproduce --generator LayerFlow
+source work/envs/generation/LayerFlow/bin/activate
 huggingface-cli download zjuJish/LayerFlow --include 'multi-layer-generation-rgba/*' \
   --revision a8f4521c5eb9a6387dd9f31a2f9e0d80b881b921 --local-dir work/checkpoints/LayerFlow
 huggingface-cli download yinaoxiong/LanDiff \
@@ -54,12 +49,11 @@ bash generation/generate.sh LayerFlow main150 --limit 1
 
 ### Wan-Alpha
 
-Two GPUs. The [Wan-Alpha adapter](run_wan_alpha.py) uses [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B), the [decoder, video LoRA and Gaussian mask](https://huggingface.co/htdong/Wan-Alpha-v2.0/tree/2e99c4e4154db797d18c55d852752ec53c3e1328) and [Lightx2v](https://huggingface.co/Kijai/WanVideo_comfy/tree/main/Lightx2v). Install FlashAttention after PyTorch. A source build requires a matching CUDA toolkit with `nvcc`.
+Two GPUs. The [Wan-Alpha adapter](run_wan_alpha.py) uses [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B), the [decoder, video LoRA and Gaussian mask](https://huggingface.co/htdong/Wan-Alpha-v2.0/tree/2e99c4e4154db797d18c55d852752ec53c3e1328) and [Lightx2v](https://huggingface.co/Kijai/WanVideo_comfy/tree/main/Lightx2v). Setup installs FlashAttention after PyTorch. A source build requires a matching CUDA toolkit with `nvcc`.
 
 ```sh
-python -m pip install -r generation/requirements-wan.txt
-python -m pip install --no-build-isolation flash-attn==2.6.3
-python generation/setup_models.py Wan-Alpha
+bash setup.sh reproduce --generator Wan-Alpha
+source work/envs/generation/Wan-Alpha/bin/activate
 huggingface-cli download Wan-AI/Wan2.1-T2V-14B \
   --revision a064a6c71f5be440641209c07bf2a5ce7a2ff5e4 --local-dir work/checkpoints/Wan2.1-T2V-14B
 huggingface-cli download htdong/Wan-Alpha-v2.0 decoder.bin t2v.safetensors gauss_mask \
@@ -94,11 +88,10 @@ For the stability study, repeat the `main150` command with `ALPHASCOPE_RUN=2` an
 
 The normalizer reads `rgba_frames/<prompt_id>/*.png` and `metadata/<prompt_id>.json`. Use straight RGBA PNGs in zero-padded frame order and record the native frame rate under `generation.fps`. The output directory must be new or empty. This example converts the TransPixeler run to 16 frames at 8 fps and 720 × 480.
 
-Both [evaluation environments](../README.md#installation) include the normalizer dependencies. From the repository root, set up the CPU environment if you haven't already installed one.
+After generating the clips, switch back to the reproduction environment. This example uses the CPU setup above.
 
 ```sh
-bash eval/setup.sh cpu
-source work/envs/eval-cpu/bin/activate
+source work/envs/reproduce-cpu/bin/activate
 python generation/normalize_rgba_run.py \
   --source-dir work/native/main150/run-1/TransPixeler \
   --output-dir work/normalized/main150/run-1/TransPixeler
@@ -115,4 +108,4 @@ python -m metric.evaluate --run-dir ../work/normalized/main150/run-1/TransPixele
   --metrics ATC_interior BHI --device cpu --eval-name first-clip --eval-root ../work/evaluations
 ```
 
-Read `work/evaluations/runs/first-clip/summary.csv`. After generating the full catalog, normalize it to a fresh directory and [run all five alpha metrics](../docs/reproduce.md#evaluate-your-own-model). Use the matching prompt CSV and TSA configuration for Expanded 300 or the 81 rewrites.
+Read `work/evaluations/runs/first-clip/summary.csv`. After generating the full catalog, normalize it to a fresh directory and [run all five alpha metrics](../README.md#evaluate-your-own-videos). Use the matching prompt CSV and TSA configuration for Expanded 300 or the 81 rewrites.

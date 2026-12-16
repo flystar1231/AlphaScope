@@ -1,0 +1,8 @@
+# Paper reproduction adds plotting and fixes the numerical stack for TSA refitting.
+numpy==1.26.4
+scipy==1.15.3
+Pillow==10.4.0
+PyYAML==6.0.2
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+matplotlib==3.10.9

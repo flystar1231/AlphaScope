@@ -1,6 +1,19 @@
 # Reproducing AlphaScope
 
-Run commands from the repository root unless a block changes directories.
+To score your own model, follow the [benchmark guide](../eval/README.md). For the paper, run commands from the repository root unless a block changes directories.
+
+## Reproduction environment
+
+[Rebuild the paper tables](#rebuild-the-paper-tables) directly with Python 3.10+. To redraw figures, refit TSA or rescore the five alpha metrics, use Python 3.10–3.12 with `venv` and run the following commands.
+
+```sh
+bash setup.sh reproduce
+source work/envs/reproduce-cpu/bin/activate
+```
+
+The installer combines the [evaluator](../eval/requirements-cpu.txt) with [pinned analysis dependencies](../analysis/requirements.txt). Use the [GPU variant](#run-all-ten-metrics) for all ten metrics. Both variants work with the archived clips. Only [generating new baseline videos](../generation/README.md#environment) needs a separate generator environment.
+
+To select an interpreter on first setup, prefix the command with `PYTHON_BIN=python3.10`. If your package mirror lacks a wheel, prefix it with `PIP_INDEX_URL=https://pypi.org/simple` for that run.
 
 ## Rebuild the paper tables
 
@@ -25,11 +38,10 @@ For the 81 paraphrase pairs, we match the model, random seed and generation sett
 
 ### Rebuild the radar charts
 
-The [plotting script](../eval/tools/plot_model_comparison_radar.py) reads both leaderboards and plots the five alpha metrics on their original 0–1 scale. It writes the desktop and mobile PNGs to `docs/assets/`. To use the same typeface as the figures, pass `--font-dir` with a directory containing `Rubik-Regular.ttf` and `Rubik-Bold.ttf`. The default font is DejaVu Sans.
+The [plotting script](../eval/tools/plot_model_comparison_radar.py) reads both leaderboards and plots the five alpha metrics on their original 0–1 scale. The command below writes the desktop and mobile PNGs to `work/figures/`. To use the same typeface as the figures, pass `--font-dir` with a directory containing `Rubik-Regular.ttf` and `Rubik-Bold.ttf`. The default font is DejaVu Sans.
 
 ```sh
-python3 -m pip install matplotlib
-python3 eval/tools/plot_model_comparison_radar.py
+python3 eval/tools/plot_model_comparison_radar.py --output-dir work/figures
 ```
 
 To plot one run, pass a `comparison.csv` or `leaderboard.csv` path and optionally `--png` or `--svg` for the output file.
@@ -52,13 +64,11 @@ alphascope-main150/
     └── metadata/<prompt_id>.json
 ```
 
-Extract the archive from the repository root. For the example below, use Python 3.10+ with `venv`. If you already have the [GPU environment](#run-all-ten-metrics) active, skip the two CPU setup lines.
+Activate the [reproduction environment](#reproduction-environment) and extract the archive from the repository root.
 
 ```sh
 mkdir -p eval/media
 tar -xzf alphascope-main150.tar.gz -C eval/media --strip-components=1
-bash eval/setup.sh cpu
-source work/envs/eval-cpu/bin/activate
 ```
 
 Score the rotating red apple from Wan-Alpha. This example reads its RGBA frames and computes interior temporal consistency and boundary halo incidence. BHI should round to **0.740125**.
@@ -75,17 +85,15 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 Use Linux x86_64, Python 3.10–3.12 with `venv` and an NVIDIA driver compatible with CUDA 12.1. From the repository root, install the [GPU dependencies](../eval/requirements.txt) and download the Qwen3-VL and VBench weights (about 18 GB).
 
 ```sh
-bash eval/setup.sh gpu --download-models
-source work/envs/eval-gpu/bin/activate
+bash setup.sh reproduce --gpu --download-models
+source work/envs/reproduce-gpu/bin/activate
 ```
 
-The [setup script](../eval/setup.sh) installs PyTorch 2.4.0 and torchvision 0.19.0 with CUDA 12.1. It installs VBench 0.1.5 separately to keep Transformers 4.57.1 for Qwen3-VL. See the [recorded package versions](../data/evaluation_environment.json) for the repeated runs, Expanded 300 and paraphrases.
+The [setup script](../setup.sh) installs PyTorch 2.4.0 and torchvision 0.19.0 with CUDA 12.1. It installs VBench 0.1.5 separately to keep Transformers 4.57.1 for Qwen3-VL. See the [recorded package versions](../data/evaluation_environment.json) for the repeated runs, Expanded 300 and paraphrases.
 
 To install packages only, omit `--download-models`. Download the weights later with `python eval/metric/models/download_models.py --all` in the activated environment.
 
-The script looks for a compatible Python on first setup and reuses the environment on later runs. To select an interpreter, prefix the setup command with `PYTHON_BIN=python3.10`. If your package mirror lacks a wheel, prefix the command with `PIP_INDEX_URL=https://pypi.org/simple` to use PyPI for that run.
-
-This example uses the [archived Wan-Alpha outputs](#rescore-the-original-model-outputs). To score your own videos, substitute your normalized run directory and the matching prompt CSV.
+After [extracting the archive](#rescore-the-original-model-outputs), run the following from the repository root. Replace `Wan-Alpha` in the path and use a distinct `--eval-name` for each baseline.
 
 ```sh
 cd eval
@@ -96,18 +104,7 @@ python3 -m metric.evaluate --run-dir media/video/Wan-Alpha \
 
 ## Evaluate your own model
 
-Generate clips for the [Standard 150 prompt catalog](../data/main150/prompts.csv) and preserve each prompt ID. Use the [normalization command](../generation/README.md#normalize-and-evaluate) to produce 16 frames at 8 fps and 720 × 480. To regenerate a baseline, follow the [separate model setup](../generation/README.md).
-
-Activate either [evaluation environment](../README.md#installation). For normalized output at `work/normalized/my-model`, run the five alpha metrics with the command below from `eval/`. The routing annotations determine which metrics apply to each prompt.
-
-```sh
-python3 -m metric.evaluate --run-dir ../work/normalized/my-model \
-  --prompt-csv ../data/main150/prompts.csv \
-  --metrics ATC_interior ATC_boundary BHI TSA DASC --device cpu \
-  --eval-name my-model-alpha --eval-root ../work/evaluations
-```
-
-For Expanded 300, use `--prompt-csv ../data/expanded300/prompts.csv --config metric/config/expanded300.yaml`. For the 81 rewrites, use `--prompt-csv ../data/paraphrases81/prompts.csv --config metric/config/paraphrase81.yaml`. Each configuration selects the matching TSA anchors. [Expanded 300](../data/expanded300/prompts.csv) · [Original–rewrite pairs](../data/paraphrases81/pairs.csv) · [Generation records](../data/seeds.csv)
+See the [benchmark guide](../eval/README.md) for input preparation and scoring on Standard 150, Expanded 300 or the 81 paraphrases.
 
 ## Metric implementations
 
@@ -118,4 +115,4 @@ For Expanded 300, use `--prompt-csv ../data/expanded300/prompts.csv --config met
 | D.3 | TSA · transparency semantic alignment | [Semantic evidence](../eval/metric/metrics/tsa.py) · [Frozen scoring head](../eval/weights/tsa.json) |
 | D.4 | DASC · dynamic alpha semantic consistency | [Event scoring](../eval/metric/metrics/dasc.py) |
 
-To refit the TSA head from the 13-dimensional features and auxiliary training pairs, install the CPU requirements and run `python3 analysis/refit_tsa.py` from the repository root. It also checks all 90 held-out predictions. Run `python3 -m unittest discover -s tests` from `eval/` for the evaluator tests. [TSA calibration data](../data/tsa) · [Metric specification](../eval/docs/metrics.md) · [Evaluation protocol](../eval/docs/protocol.md)
+To refit the TSA head from the 13-dimensional features and auxiliary training pairs, activate either reproduction environment and run `python3 analysis/refit_tsa.py` from the repository root. It also checks all 90 held-out predictions. Run `python3 -m unittest discover -s tests` from `eval/` for the evaluator tests. [TSA calibration data](../data/tsa) · [Metric specification](../eval/docs/metrics.md) · [Evaluation protocol](../eval/docs/protocol.md)

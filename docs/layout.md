@@ -1,5 +1,7 @@
 # Repository guide
 
+[Setup](../setup.sh) creates a [benchmark environment](../eval/README.md) for scoring your own outputs or a [reproduction environment](reproduce.md) for the paper. Choose a generator only when you need new baseline videos.
+
 | Directory | Contents |
 | :--- | :--- |
 | [data](../data/) | Prompt text and annotations, TSA anchors, generation settings and sampling records. |
